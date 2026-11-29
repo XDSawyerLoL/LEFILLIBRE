@@ -1,117 +1,165 @@
 {
-  "updatedAt": "2026-11-29T07:16:56.449Z",
+  "updatedAt": "2026-11-29T16:25:18.336Z",
   "items": [
     {
-      "title": "« Compromis avant même d’être branché » : le botnet BADBOX est de retour, plus redoutable que jamais",
-      "url": "https://www.01net.com/actualites/compromis-avant-meme-detre-branche-le-botnet-badbox-est-de-retour-plus-redoutable-que-jamais.html",
-      "source": "01net",
-      "publishedAt": "2026-11-29T07:05:55.000Z",
-      "summary": "Le botnet BADBOX est à nouveau de retour en force. La troisième version du botnet a infecté des millions de box TV Android à prix cassé pour diffuser des publicités invisibles. Il s’agit de la plus grande fraude publicitaire jamais révélée, estiment des chercheurs en cybersécurité.",
-      "image": "https://www.01net.com/app/uploads/2026/11/android-TV-1344x756.jpg",
-      "category": "IA & Tech",
-      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/compromis-avant-meme-d-etre-branche-le-botnet-badbox-est-de-retour-plus--0961a821e7.html"
-    },
-    {
-      "title": "Le mathématicien qui parle aux machines: Levent Alpöge, entre génie, audace et controverse",
-      "url": "https://www.rfi.fr/fr/technologies/20261129-le-math%C3%A9maticien-qui-parle-aux-machines-levent-alp%C3%B6ge-entre-g%C3%A9nie-audace-et-controverse",
-      "source": "RFI",
-      "publishedAt": "2026-11-29T06:05:53.000Z",
-      "summary": "Chez Anthropic, son badge dit simplement « membre de l’équipe technique ». Dans les faits, Levent Alpöge orchestre des flottes d’agents IA pour attaquer des problèmes mathématiques que l’humanité n’a pas résolus depuis des siècles. Sa méthode, qu’il appelle « psychose IA », repose sur un dialogue intensif, presque obse",
-      "image": "https://s.rfi.fr/media/display/9b22ffb4-e9a6-11f1-921d-174dac1c1bf0/w:1024/p:16x9/2026-11-20T025444Z-497585379-RC22ROAP8UQ3-RTRMADP-3-AI-ANTHROPIC-AUSTRALIA.jpg",
-      "category": "IA & Tech",
-      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/le-mathematicien-qui-parle-aux-machines-levent-alpoge-entre-genie-audace-5fbe6e9320.html"
-    },
-    {
-      "title": "A son procès, le récit chaotique d'Emilie König sur son parcours jusqu'en Syrie",
-      "url": "https://www.france24.com/fr/france/20261129-a-son-proc%C3%A8s-le-r%C3%A9cit-chaotique-d-emilie-k%C3%B6nig-sur-son-parcours-jusqu-en-syrie",
-      "source": "France 24",
-      "publishedAt": "2026-11-29T07:14:36.000Z",
-      "summary": "Interrogée samedi pendant plus de cinq heures par le président de la cour d'assises spéciale de Paris, la plus médiatique des jihadistes françaises, Emilie König, a dû raconter son parcours de ses années de radicalisation islamiste jusqu'au jihad en Syrie.",
-      "image": "https://s.france24.com/media/display/02135648-ea8c-11f1-a691-174dac1c1bf0/w:1024/p:16x9/412d19f96e2dd5c65b8dc3f8693304bf08e83d4a.jpg",
-      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/a-son-proces-le-recit-chaotique-d-emilie-konig-sur-son-parcours-jusqu-en-cac65849f7.html"
-    },
-    {
-      "title": "Inde: examen sous tension d'un projet de redécoupage électoral du BJP au pouvoir",
-      "url": "https://www.rfi.fr/fr/asie-pacifique/20261129-inde-examen-sous-tension-d-un-projet-de-red%C3%A9coupage-%C3%A9lectoral-du-bjp-au-pouvoir",
-      "source": "RFI",
-      "publishedAt": "2026-11-29T06:46:45.000Z",
-      "summary": "Emballement politique en Inde ce week-end. Le gouvernement de Narendra Modi revient à la charge avec un projet sensible de redécoupage électoral. Un paquet législatif qui sera présenté ce lundi 30 novembre 2026, prévoit de doubler le nombre de députés et de réserver un tiers des sièges aux femmes. Mais l'opposition sou",
-      "image": "https://s.rfi.fr/media/display/31f3a0ee-98b5-11f1-8eda-005056bf30b7/w:1024/p:16x9/AP26227200550142.jpg",
-      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/inde-examen-sous-tension-d-un-projet-de-redecoupage-electoral-du-bjp-au--11b0f10c57.html"
-    },
-    {
-      "title": "Équateur: les élections locales se tiennent dans un climat d'extrême violence",
-      "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261129-%C3%A9quateur-les-%C3%A9lections-locales-se-tiennent-dans-un-climat-d-extr%C3%AAme-violence",
-      "source": "RFI",
-      "publishedAt": "2026-11-29T06:11:16.000Z",
-      "summary": "Des élections locales se tiennent ce dimanche 29 novembre en Équateur. Près de 14 millions d'électeurs sont appelés aux urnes pour élire 222 maires et 23 préfets. Que ce soit à Quito, la capitale, dans le port de Guayaquil ou dans les villes de Playas et Naranjal, certains candidats ont un point en commun : ils font l’",
-      "image": "https://s.rfi.fr/media/display/befb242e-ebb9-11f1-b12f-1991d4929b54/w:1024/p:16x9/AP25103621674587.jpg",
-      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/equateur-les-elections-locales-se-tiennent-dans-un-climat-d-extreme-viol-cd0840fc6f.html"
-    },
-    {
-      "title": "Au Liban du Sud, Beyrouth tente d'empêcher Israël «d'effacer ses crimes»",
-      "url": "https://www.rfi.fr/fr/moyen-orient/20261129-au-liban-du-sud-beyrouth-tente-d-emp%C3%AAcher-isra%C3%ABl-d-effacer-ses-crimes",
-      "source": "RFI",
-      "publishedAt": "2026-11-29T05:33:46.000Z",
-      "summary": "La ministre libanaise de l'Environnement, Tamara El Zein, a averti que le vol par l'armée israélienne des décombres des villages détruits au Liban-Sud menace d'effacer des preuves matérielles indispensables pour documenter les crimes de guerre et réclamer des réparations. Dans un document intitulé « Documentation scien",
-      "image": "https://s.rfi.fr/media/display/dfdc1eb4-697d-11f1-9334-005056a90284/w:1024/p:16x9/AP-Mohammed-Zaatari.jpg",
-      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/au-liban-du-sud-beyrouth-tente-d-empecher-israel-d-effacer-ses-crimes-8ec4674676.html"
-    },
-    {
-      "title": "Côte d'Ivoire: Charles Blé Goudé célèbre les quatre ans de son retour au pays lors d'un meeting à Yopougon",
-      "url": "https://www.rfi.fr/fr/afrique/20261129-c%C3%B4te-d-ivoire-charles-bl%C3%A9-goud%C3%A9-c%C3%A9l%C3%A8bre-les-quatre-ans-de-son-retour-au-pays-lors-d-un-meeting-%C3%A0-yopougon",
-      "source": "RFI",
-      "publishedAt": "2026-11-29T05:26:36.000Z",
-      "summary": "En Côte d’Ivoire, Charles Blé Goudé célèbre les quatre ans de son retour au pays, après son acquittement définitif par la Cour pénale internationale, où il était poursuivi notamment pour crimes contre l’humanité. Le président du Cojep, le Congrès panafricain pour la justice et l’égalité des peuples, a marqué cet annive",
-      "image": "https://s.rfi.fr/media/display/ea048b24-ebb4-11f1-9790-f9cf020caef6/w:1024/p:16x9/IMG-0425.jpg",
-      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/cote-d-ivoire-charles-ble-goude-celebre-les-quatre-ans-de-son-retour-au--e9aa63c467.html"
-    },
-    {
-      "title": "En Gagaouzie, une élection à grand enjeu pour la Moldavie, pays candidat à l'UE",
-      "url": "https://www.rfi.fr/fr/europe/20261129-en-gagaouzie-une-%C3%A9lection-%C3%A0-grand-enjeu-pour-la-moldavie-pays-candidat-%C3%A0-l-ue",
-      "source": "RFI",
-      "publishedAt": "2026-11-29T04:11:33.000Z",
-      "summary": "En Moldavie, les 50 000 électeurs de Gagaouzie sont attendus aux urnes pour élire leur prochain gouverneur. La région autonome, nichée au sud de la République de Moldavie, vote ce dimanche 29 novembre, lors du second tour des élections. Cette région moldave est historiquement proche de la Russie, les habitants y parlen",
-      "image": "https://s.rfi.fr/media/display/2416c416-eb61-11f1-949a-174dac1c1bf0/w:1024/p:16x9/2026-11-16T013616Z-751706616-RC2MLZ9VBUQU-RTRMADP-3-UKRAINE-CRISIS-MOLDOVA-GAGAUZIA.jpg",
-      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/en-gagaouzie-une-election-a-grand-enjeu-pour-la-moldavie-pays-candidat-a-5380e17e81.html"
-    },
-    {
-      "title": "La CEEAC confirme le départ du Rwanda de l’organisation régionale",
-      "url": "https://www.rfi.fr/fr/afrique/20261129-la-ceeac-confirme-le-d%C3%A9part-du-rwanda-de-l-organisation-r%C3%A9gionale",
-      "source": "RFI",
-      "publishedAt": "2026-11-29T04:01:46.000Z",
-      "summary": "C'est désormais officiel : le Rwanda ne fera plus partie de la Communauté économique des États de l'Afrique centrale (CEEAC). Kigali avait annoncé son retrait de l'organisation en juin 2025, l'accusant de pencher du côté de Kinshasa dans le conflit qui oppose les deux pays dans l'est de la RDC. Réunie ce vendredi en Gu",
-      "image": "https://s.rfi.fr/media/display/c6169dd8-a07d-11f1-bc54-005056bfb2b6/w:1024/p:16x9/2026-08-24T160020Z-982636459-RC225NA9UA35-RTRMADP-3-RWANDA-POLITICS.jpg",
-      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/la-ceeac-confirme-le-depart-du-rwanda-de-l-organisation-regionale-a450383c6d.html"
-    },
-    {
-      "title": "Guinée-Bissau: la Cédéao exprime sa «profonde préoccupation» après le report des élections de deux ans",
-      "url": "https://www.rfi.fr/fr/afrique/20261129-guin%C3%A9e-bissau-la-c%C3%A9d%C3%A9ao-exprime-sa-profonde-pr%C3%A9occupation-apr%C3%A8s-le-report-des-%C3%A9lections-de-deux-ans",
-      "source": "RFI",
-      "publishedAt": "2026-11-29T03:10:46.000Z",
-      "summary": "La Communauté économique des États de l'Afrique de l'Ouest (Cédéao) exprime sa « profonde préoccupation » à la suite de l’extension de la période de transition en Guinée-Bissau jusqu’au 26 novembre 2028. La junte au pouvoir depuis un an à Bissau a annoncé jeudi 26 novembre un report dans deux ans des élections présiden",
-      "image": "https://s.rfi.fr/media/display/ff67e7f2-da78-11f0-ac56-005056bf30b7/w:1024/p:16x9/inv-afrique-1.jpeg",
-      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/guinee-bissau-la-cedeao-exprime-sa-profonde-preoccupation-apres-le-repor-f441b26e8a.html"
-    },
-    {
-      "title": "Un million de satellites Starmind : Elon Musk lance une OPA stratosphérique sur l'espace",
-      "url": "https://www.france24.com/fr/am%C3%A9riques/20261129-million-satellites-starmind-elon-musk-lance-opa-stratosph%C3%A9rique-sur-espace",
-      "source": "France 24",
-      "publishedAt": "2026-11-29T05:37:47.000Z",
-      "summary": "Le feu vert accordé par les autorités américaines à Elon Musk pour mettre en orbite un million de satellites supplémentaires ne permettrait plus à l'humanité de voir les étoiles comme aujourd'hui. Ce projet, qui consiste à créer des centres de données dans l'espace, comporte des implications multiples dont il est encor",
-      "image": "https://s.france24.com/media/display/f42f2906-ea7e-11f1-a3e8-174dac1c1bf0/w:1024/p:16x9/musk-starmind.jpg",
-      "category": "IA & Tech",
-      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/un-million-de-satellites-starmind-elon-musk-lance-une-opa-stratospheriqu-0bf78a8c69.html"
-    },
-    {
-      "title": "90 heures de jeu sans charger, des clics réglables au millimètre : la Logitech G Pro X2 Superstrike n’a jamais été peu cher",
-      "url": "https://www.frandroid.com/marques/3344817_90-heures-de-jeu-sans-charger-des-clics-reglables-au-millimetre-la-logitech-g-pro-x2-superstrike-na-jamais-ete-peu-cher",
+      "title": "J’ai roulé 1 300 km en BMW i3 : la voiture électrique qui rend le thermique difficile à justifier",
+      "url": "https://www.frandroid.com/marques/bmw/3325197_jai-roule-1-300-km-en-bmw-i3-la-voiture-electrique-qui-rend-le-thermique-difficile-a-justifier",
       "source": "Frandroid",
-      "publishedAt": "2026-11-29T04:18:54.000Z",
-      "summary": "La Logitech G Pro X2 Superstrike est le fer de lance de la gamme esport de Logitech G, avec sa technologie de clic haptique HITS et son capteur HERO 2 à 44 000 DPI. Elle est disponible pour 99,99 euros au lieu de 149,99 euros chez Boulanger pour le Black Friday.",
-      "image": "https://img.frandroid.com/images.frandroid.com/wp-content/uploads/2026/11/pro-x2.jpg?resize=1200,675&key=9838da9f",
+      "publishedAt": "2026-11-29T15:01:00.000Z",
+      "summary": "Oubliez l'originale citadine de 2013 : la BMW i3 est de retour en 2026 et change tout. La version 100 % électrique de la célèbre Série 3 voit les choses en grand, avec une autonomie de 912 km et une recharge ultra-rapide. La reine des autoroutes ? Pas loin, comme nous avons pu le constater sur un essai de 1 300 km.",
+      "image": "https://img.frandroid.com/images.frandroid.com/wp-content/uploads/2026/11/dsc04045-4.jpg?resize=1200,675&key=67f7b070",
       "category": "IA & Tech",
-      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/90-heures-de-jeu-sans-charger-des-clics-reglables-au-millimetre-la-logit-f99b1ed85f.html"
+      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/j-ai-roule-1-300-km-en-bmw-i3-la-voiture-electrique-qui-rend-le-thermiqu-d8e6fb9f10.html"
+    },
+    {
+      "title": "Firefox consacre un quart de ses efforts aux failles, sept mois après les 271 trouvées par Mythos",
+      "url": "https://www.01net.com/actualites/firefox-consacre-un-quart-de-ses-efforts-aux-failles-sept-mois-apres-les-271-trouvees-par-mythos.html",
+      "source": "01net",
+      "publishedAt": "2026-11-29T13:06:51.000Z",
+      "summary": "Les modèles d'Anthropic et d'OpenAI déterrent les failles de Firefox par centaines. Résultat, la chasse aux bugs dévore une part record du temps de ses développeurs, et le patron du navigateur s'en félicite.",
+      "image": "https://www.01net.com/app/uploads/2026/09/Firefox-1344x756.jpg",
+      "category": "IA & Tech",
+      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/firefox-consacre-un-quart-de-ses-efforts-aux-failles-sept-mois-apres-les-3876d1103a.html"
+    },
+    {
+      "title": "Israël: la justice va demander la peine de mort contre un Palestinien accusé d'avoir tué un colon en Cisjordanie",
+      "url": "https://www.rfi.fr/fr/moyen-orient/20261129-isra%C3%ABl-la-justice-va-demander-la-peine-de-mort-contre-un-palestinien-accus%C3%A9-d-avoir-tu%C3%A9-un-colon-en-cisjordanie",
+      "source": "RFI",
+      "publishedAt": "2026-11-29T16:16:06.000Z",
+      "summary": "Les autorités israéliennes ont annoncé dimanche 29 novembre qu'elles allaient demander la peine de mort pour un Palestinien accusé d'avoir tué un colon franco-israélien en Cisjordanie occupée. C'est une première depuis l'entrée en vigueur d'une loi décriée adoptée fin mars permettant une telle mesure.",
+      "image": "https://s.rfi.fr/media/display/06875578-2cd0-11f1-9bd6-005056bfb2b6/w:1024/p:16x9/AP26089724754851.jpg",
+      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/israel-la-justice-va-demander-la-peine-de-mort-contre-un-palestinien-acc-c055c5ccc9.html"
+    },
+    {
+      "title": "Albanie : nouvelle manifestation et affrontements à Tirana",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20261129-albanie-nouvelle-manifestation-et-affrontements-%C3%A0-tirana",
+      "source": "France 24",
+      "publishedAt": "2026-11-29T16:14:55.000Z",
+      "summary": "La police albanaise a fait usage de gaz lacrymogènes et de canons à eau samedi à Tirana, lors d'une nouvelle manifestation antigouvernementale au cours de laquelle des jeunes hommes masqués ont mis le feu à au moins un bâtiment officiel.",
+      "image": "https://s.france24.com/media/display/6a24e860-ec0c-11f1-adad-174dac1c1bf0/w:1024/p:16x9/FR-20261129-150557-150751-CS.jpg",
+      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/albanie-nouvelle-manifestation-et-affrontements-a-tirana-f42c616187.html"
+    },
+    {
+      "title": "En Espagne, Pedro Sanchez joue son futur politique",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20261129-en-espagne-pedro-sanchez-joue-son-futur-politique",
+      "source": "France 24",
+      "publishedAt": "2026-11-29T16:09:14.000Z",
+      "summary": "Ce dimanche 29 novembre, le Premier ministre espagnol Pedro Sánchez joue son avenir politique lors d'élections législatives qu'il a lui-même convoquées. Les Espagnols interrogés affirment craindre \"un retour en arrière de plusieurs décennies\" avec une entrée de l'extrême droite au gouvernement.",
+      "image": "https://s.france24.com/media/display/290079a0-ec0f-11f1-94b4-81bc2b1dcd65/w:1024/p:16x9/capture-d8973c92.jpg",
+      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/en-espagne-pedro-sanchez-joue-son-futur-politique-c1f8185351.html"
+    },
+    {
+      "title": "États-Unis : un citoyen français ICE détenu pour l'ICE",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20261129-%C3%A9tats-unis-un-citoyen-fran%C3%A7ais-ice-d%C3%A9tenu-pour-l-ice",
+      "source": "France 24",
+      "publishedAt": "2026-11-29T16:06:00.000Z",
+      "summary": "Notre invitée, Léonore, est l'épouse d'Allan, un Français détenu par l'ICE (Immigration and Customs Enforcement), l'agence fédérale américaine chargée de faire appliquer les lois sur l'immigration et les douanes aux États-Unis. Elle appelle à sa libération.",
+      "image": "https://s.france24.com/media/display/661bed62-ec08-11f1-9dbb-174dac1c1bf0/w:1024/p:16x9/FR-20261129-141553-142612-CS.jpg",
+      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/etats-unis-un-citoyen-francais-ice-detenu-pour-l-ice-d05633d954.html"
+    },
+    {
+      "title": "Élections en Espagne en direct : participation record, la droite espère un retour au pouvoir",
+      "url": "https://www.france24.com/fr/europe/20261129-elections-legislatives-espagne-2026-direct-resultats",
+      "source": "France 24",
+      "publishedAt": "2026-11-29T16:02:03.000Z",
+      "summary": "Huit ans après son arrivée au pouvoir, le leader socialiste Pedro Sanchez a convoqué des élections législatives anticipées ce dimanche 29 novembre 2026. Crise du logement, grève générale, catastrophe ferroviaire d’Urda et affaires judiciaires visant son entourage ont marqué la campagne. Face à lui, Alberto Nuñez Feijoo",
+      "image": "https://s.france24.com/media/display/f6508bc0-ec0a-11f1-9e84-1991d4929b54/w:1024/p:16x9/AP26333419709229.jpg",
+      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/elections-en-espagne-en-direct-participation-record-la-droite-espere-un--6991769094.html"
+    },
+    {
+      "title": "Espagne : \"Nous risquons de revenir plusieurs décennies en arrière\"",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20261129-espagne-nous-risquons-de-revenir-plusieurs-d%C3%A9cennies-en-arri%C3%A8re",
+      "source": "France 24",
+      "publishedAt": "2026-11-29T15:56:58.000Z",
+      "summary": "Journée électorale en Espagne. Les élections législatives anticipées ont été convoquées par le Premier ministre Pedro Sanchez. Notre correspondante Maude Petit-Jové témoigne d'une forte participation à la mi-journée : 45,7 %, soit environ cinq points de plus qu'au même moment en 2023.",
+      "image": "https://s.france24.com/media/display/82579852-ec06-11f1-8376-81bc2b1dcd65/w:1024/p:16x9/FR-20261129-141052-141527-CS.jpg",
+      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/espagne-nous-risquons-de-revenir-plusieurs-decennies-en-arriere-b47334a598.html"
+    },
+    {
+      "title": "«C'est une question d'humanité»: en Malaisie, des manifestations de soutien à la Palestine",
+      "url": "https://www.rfi.fr/fr/asie-pacifique/20261129-c-est-une-question-d-humanit%C3%A9-en-malaisie-des-manifestations-de-soutien-%C3%A0-la-palestine",
+      "source": "RFI",
+      "publishedAt": "2026-11-29T15:53:28.000Z",
+      "summary": "En cette Journée internationale de solidarité avec le peuple palestinien, des manifestations de soutien sont organisées dans beaucoup de pays. C’est le cas en Malaisie, pays d’Asie du Sud-Est à majorité musulmane, où la solidarité envers la Palestine a une dimension historique. Par ailleurs, sur le plan diplomatique, K",
+      "image": "https://s.rfi.fr/media/display/84bf59a2-ec08-11f1-8b94-174dac1c1bf0/w:1024/p:16x9/malaisie-manifestation-soutien-palestine-nov26.jpeg",
+      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/c-est-une-question-d-humanite-en-malaisie-des-manifestations-de-soutien--6bc58d9979.html"
+    },
+    {
+      "title": "Israël : la rencontre Netanyahu-Eisenkot échoue à former un gouvernement",
+      "url": "https://fr.euronews.com/2026/11/29/israel-la-rencontre-netanyahu-eisenkot-echoue-a-former-un-gouvernement",
+      "source": "Euronews",
+      "publishedAt": "2026-11-29T15:51:27.000Z",
+      "summary": "Gadi Eisenkot, chargé de former un gouvernement, a rencontré le Premier ministre par intérim Benjamin Netanyahu pour tenter de trouver un accord sur une possible coalition, sans succès apparent, selon les médias.",
+      "image": "https://images.euronews.com/articles/stories/10/01/31/19/696x392_cmsv2_f86db291-2478-522d-a9cb-389f6a843e5d-10013119.jpg",
+      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/israel-la-rencontre-netanyahu-eisenkot-echoue-a-former-un-gouvernement-ff5aa7156b.html"
+    },
+    {
+      "title": "Grèce : plus d'un millier de migrants secourus au large de la Crète",
+      "url": "https://www.france24.com/fr/europe/20261129-gr%C3%A8ce-plus-de-1-000-migrants-sauvetage-large-de-la-cr%C3%AAte-m%C3%A9diterrann%C3%A9e",
+      "source": "France 24",
+      "publishedAt": "2026-11-29T15:33:01.000Z",
+      "summary": "Plus d'un millier de migrants ont été secourus ce week-end lors d'opérations de sauvetage menées au large de la Crète, et deux personnes ont été retrouvées mortes. La plus grande île de Grèce est devenue un point d'arrivée de nouvelles voies migratoires en provenance de Libye. Le ministre grec des Migrations a déclaré ",
+      "image": "https://s.france24.com/media/display/6dd32e8a-ec08-11f1-bf5d-1991d4929b54/w:1024/p:16x9/2026-11-29T114154Z-892825875-RC2MXOAQEIHK-RTRMADP-3-MIGRATION-GREECE.jpg",
+      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/grece-plus-d-un-millier-de-migrants-secourus-au-large-de-la-crete-b5fc3e78fc.html"
+    },
+    {
+      "title": "🔴 Législatives en Espagne : participation record à la mi-journée dans un scrutin décisif pour Pedro Sanchez",
+      "url": "https://www.france24.com/fr/europe/20261128-espagne-les-%C3%A9lecteurs-appel%C3%A9s-aux-urnes-ce-dimanche-pour-des-l%C3%A9gislatives-d%C3%A9cisives",
+      "source": "France 24",
+      "publishedAt": "2026-11-29T15:10:55.000Z",
+      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/legislatives-en-espagne-participation-record-a-la-mi-journee-dans-un-scr-465a83c0d5.html"
+    },
+    {
+      "title": "Élections législatives en Espagne : les enjeux du scrutin",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20261129-%C3%A9lections-l%C3%A9gislatives-en-espagne-les-enjeux-du-scrutin",
+      "source": "France 24",
+      "publishedAt": "2026-11-29T14:34:10.000Z",
+      "summary": "Les Espagnols ont commencé à voter ce dimanche 29 novembre pour des élections législatives appelées à accorder un nouveau mandat au Premier ministre socialiste Pedro Sanchez, l'un des derniers dirigeants de gauche en Europe, ou installer des conservateurs potentiellement amenés à gouverner avec l'extrême droite. Nous e",
+      "image": "https://s.france24.com/media/display/972239b4-ebf1-11f1-90c3-174dac1c1bf0/w:1024/p:16x9/FR-20261129-130647-131952-CS.jpg",
+      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/elections-legislatives-en-espagne-les-enjeux-du-scrutin-b823d86bc5.html"
+    },
+    {
+      "title": "Israël: fin des discussions entre Netanyahu et Eisenkot sans accord sur un gouvernement d'union",
+      "url": "https://www.rfi.fr/fr/moyen-orient/20261129-isra%C3%ABl-fin-des-discussions-entre-netanyahu-et-eisenkot-sans-accord-sur-un-gouvernement-d-union",
+      "source": "RFI",
+      "publishedAt": "2026-11-29T14:05:44.000Z",
+      "summary": "Des tractations ce dimanche 29 novembre entre Benyamin Netanyahu et son rival centriste Gadi Eisenkot se sont achevées sans annonce d'accord gouvernemental surmontant leurs « profondes divergences », malgré une concession de dernière minute du Premier ministre sortant qui lutte pour sa survie politique. Une manœuvre de",
+      "image": "https://s.rfi.fr/media/display/2f139fd0-ebfa-11f1-9151-f9cf020caef6/w:1024/p:16x9/AP26321816321547.jpg",
+      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/israel-fin-des-discussions-entre-netanyahu-et-eisenkot-sans-accord-sur-u-f5761af126.html"
+    },
+    {
+      "title": "Législatives en Espagne: «Le taux de participation va déterminer l'issue de ce scrutin»",
+      "url": "https://www.rfi.fr/fr/podcasts/invit%C3%A9-international/20261129-l%C3%A9gislatives-en-espagne-le-taux-de-participation-va-d%C3%A9terminer-l-issue-de-ce-scrutin",
+      "source": "RFI",
+      "publishedAt": "2026-11-29T13:31:25.000Z",
+      "summary": "C'est le jour J pour les élections législatives anticipées en Espagne. Les socialistes du Premier ministre sortant Pedro Sanchez sont à traine dans les sondages. S'oriente-t-on vers une « remontada » ou vers une victoire de l'opposition qui a plutôt le vent en poupe ? Le politologue Mathieu Petithomme, maître de confér",
+      "image": "https://s.rfi.fr/media/display/a639ae26-ebf8-11f1-ab0f-174dac1c1bf0/w:1024/p:16x9/Le-leader-du-parti-d-extr%C3%AAme-droite-espagnol-Vox-Santiago-Abascal.jpg",
+      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/legislatives-en-espagne-le-taux-de-participation-va-determiner-l-issue-d-8d4aa51e5a.html"
+    },
+    {
+      "title": "France: le corps de l'ancien ministre Robert Boulin exhumé pour être autopsié",
+      "url": "https://www.rfi.fr/fr/france/20261129-france-le-corps-de-l-ancien-ministre-robert-boulin-exhum%C3%A9-pour-%C3%AAtre-autopsi%C3%A9",
+      "source": "RFI",
+      "publishedAt": "2026-11-29T13:08:00.000Z",
+      "summary": "Le corps de l'ancien ministre français du Travail Robert Boulin, mort en 1979 dans des circonstances jamais élucidées, a été exhumé pour être autopsié. C'est ce qu'a annoncé dimanche le pôle « cold cases » du parquet de Nanterre. L'exhumation a eu lieu le 26 novembre et l'autopsie s'est déroulée le 27.",
+      "image": "https://s.rfi.fr/media/display/a1bd1fca-149d-11ea-9a53-005056bf7c53/w:1024/p:16x9/000_Par8270267_0.jpg",
+      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/france-le-corps-de-l-ancien-ministre-robert-boulin-exhume-pour-etre-auto-4fad23840f.html"
+    },
+    {
+      "title": "🔴 Israël : Eisenkot met fin aux discussions avec Netanyahu, faute d’accord sur la formation d’un gouvernement",
+      "url": "https://www.france24.com/fr/moyen-orient/20261129-isra%C3%ABl-nouveaux-pourparlers-entre-eisenkot-et-netanyahu-en-vue-d-une-coalition",
+      "source": "France 24",
+      "publishedAt": "2026-11-29T12:51:15.000Z",
+      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/israel-eisenkot-met-fin-aux-discussions-avec-netanyahu-faute-d-accord-su-341e0dbc3b.html"
+    },
+    {
+      "title": "Le corps de l'ancien ministre Robert Boulin exhumé pour être autopsié, 47 ans après sa mort",
+      "url": "https://www.france24.com/fr/france/20261129-corps-ancien-ministre-robert-boulin-exhum%C3%A9-pour-%C3%AAtre-autopsi%C3%A9-47-ans-apr%C3%A8s-sa-mort",
+      "source": "France 24",
+      "publishedAt": "2026-11-29T12:38:51.000Z",
+      "summary": "Quelque 47 ans après la mort non élucidée de Robert Boulin, le corps de l'ancien ministre du Travail a été exhumé, a annoncé dimanche le pôle \"cold cases\" du parquet de Nanterre. Son corps avait déjà été exhumé en 1983. Selon Me Didier Seban, l'avocat de la famille, \"le scénario de la mort de Robert Boulin se précise d",
+      "image": "https://s.france24.com/media/display/e7025dfe-ebf8-11f1-929a-f9cf020caef6/w:1024/p:16x9/87d8d8da6a8e5ea0a513ab10bc264a73a410d99d.jpg",
+      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/le-corps-de-l-ancien-ministre-robert-boulin-exhume-pour-etre-autopsie-47-4ad0fc3dd1.html"
     }
   ]
 }
