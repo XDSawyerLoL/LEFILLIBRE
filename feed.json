@@ -1,60 +1,176 @@
 {
-  "updatedAt": "2026-12-01T05:10:06.554Z",
+  "updatedAt": "2026-12-01T23:46:30.211Z",
   "items": [
     {
-      "title": "Ghana: le système bancaire perturbé par des cyberattaques",
-      "url": "https://www.rfi.fr/fr/afrique/20261201-ghana-le-syst%C3%A8me-bancaire-perturb%C3%A9-par-des-cyberattaques",
-      "source": "RFI",
-      "publishedAt": "2026-12-01T02:57:15.000Z",
-      "summary": "Au Ghana, applications bancaires et transferts Mobile money sont perturbés a cause de cyberattaques contre le système financier. Dans ce pays qui compte 27,1 millions de comptes Mobile money actifs en octobre, selon la Banque du Ghana, ces attaques ont des répercussions sur la population. Faute d’accès à Mobile money, ",
-      "image": "https://s.rfi.fr/media/display/ad7f182e-ed10-11f1-a4c8-7f8fe5b7a3f8/w:1024/p:16x9/AFP-20070704-Par1401018-v2001-HighRes-GhanaBankCurrency.jpg",
+      "title": "Nvidia, symbole de la guerre technologique entre les Etats-Unis et la Chine",
+      "url": "https://www.france24.com/fr/%C3%A9missions/info-%C3%A9co/20261201-nvidia-symbole-de-la-guerre-technologique-entre-les-etats-unis-et-la-chine",
+      "source": "France 24",
+      "publishedAt": "2026-12-01T23:03:49.000Z",
+      "summary": "Devant la Chambre des représentants, le cofondateur et dirigeant de Nvidia Jensen Huang doit dévoiler les dessous de sa relation extraconjugale avec Alice Huang, fondatrice et ex-dirigeante de Megaspeed. Installée à Singapour, l'entreprise aurait aidé Pékin à contourner les restrictions, contrôles et interdictions amér",
+      "image": "https://s.france24.com/media/display/62bc43aa-edda-11f1-a740-f9cf020caef6/w:1024/p:16x9/Jensen-Huang.png",
       "category": "IA & Tech",
-      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/ghana-le-systeme-bancaire-perturbe-par-des-cyberattaques-cdbf9218bc.html"
+      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/nvidia-symbole-de-la-guerre-technologique-entre-les-etats-unis-et-la-chi-b2d1db06f0.html"
     },
     {
-      "title": "Ukraine en direct : Volodymyr Zelensky a rencontré le commandant suprême de l'Otan en Europe",
-      "url": "https://www.france24.com/fr/europe/20261201-ukraine-russie-en-direct-volodymyr-zelensky-rencontre-commandant-supreme-otan-europe",
+      "title": "Guerre en Ukraine : des drones armés de lames menacent-ils vraiment le Kremlin ?",
+      "url": "https://www.france24.com/fr/%C3%A9missions/info-ou-intox/20261201-guerre-en-ukraine-des-drones-arm%C3%A9s-de-lames-menacent-ils-vraiment-le-kremlin",
       "source": "France 24",
-      "publishedAt": "2026-12-01T02:54:58.000Z",
-      "summary": "Le président ukrainien Volodymyr Zelensky a déclaré lundi qu'il avait discuté de propositions précises concernant les garanties de sécurité et le processus visant à mettre fin à la guerre en Ukraine avec le commandant suprême des forces alliées en Europe, ‌le général américain Alexus Grynkewich. Suivez notre direct.",
-      "image": "https://s.france24.com/media/display/05e35da6-ed32-11f1-8f61-2196f73d5710/w:1024/p:16x9/AP26325402031382.jpg",
-      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/ukraine-en-direct-volodymyr-zelensky-a-rencontre-le-commandant-supreme-d-d4a91a8210.html"
+      "publishedAt": "2026-12-01T22:45:42.000Z",
+      "summary": "Alors que les frappes de drones s'intensifient entre l'Ukraine et la Russie, une vidéo affirme que Kiev disposerait désormais d'engins volants \"à épée\", capables de déchiqueter un homme dans des attaques menées à 450 km/h. Des images en réalité générées par l'IA. De même, les images censées montrer l'utilisation par le",
+      "image": "https://s.france24.com/media/display/11d3a8be-edd7-11f1-9f2c-1991d4929b54/w:1024/p:16x9/Francais-2026-12-01T20-03-31-882Z.jpg",
+      "category": "IA & Tech",
+      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/guerre-en-ukraine-des-drones-armes-de-lames-menacent-ils-vraiment-le-kre-dc84660ac4.html"
     },
     {
-      "title": "Une cérémonie de parrainages républicains pour défendre les droits des livreurs ubérisés",
-      "url": "https://www.rfi.fr/fr/podcasts/reportage-france/20261201-une-c%C3%A9r%C3%A9monie-de-parrainages-r%C3%A9publicains-pour-d%C3%A9fendre-les-droits-des-livreurs-ub%C3%A9ris%C3%A9s",
+      "title": "Le Liban durcit sa position sur le Hezbollah, ses partisans bloquent des routes à Beyrouth",
+      "url": "https://www.france24.com/fr/moyen-orient/20261201-le-liban-durcit-sa-position-sur-le-hezbollah-ses-partisans-bloquent-les-routes-%C3%A0-beyrouth",
+      "source": "France 24",
+      "publishedAt": "2026-12-01T23:34:51.000Z",
+      "summary": "Le gouvernement libanais a intensifié la pression sur le Hezbollah. \"Le Conseil des ministres a décidé de renvoyer l'affaire des explosifs dits de Dahr el-Baïdar (saisis début octobre) devant le Conseil de justice\", a annoncé le ministre de l'Information Paul Morcos, mardi. Une décision condamnée par le Hezbollah, dont",
+      "image": "https://s.france24.com/media/display/e792a8aa-eddd-11f1-b262-1991d4929b54/w:1024/p:16x9/2026-12-01T183737Z-789376519-RC26ZOACNSQS-RTRMADP-3-LEBANON-SECURITY-CABINET-HEZBOLLAH.jpg",
+      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/le-liban-durcit-sa-position-sur-le-hezbollah-ses-partisans-bloquent-des--b17efc5f73.html"
+    },
+    {
+      "title": "Smic à 1502€, prime de Noël, gaz : ce qui change en décembre",
+      "url": "https://www.france24.com/fr/%C3%A9missions/les-cl%C3%A9s-de-l-info/20261201-smic-%C3%A0-1502%E2%82%AC-prime-de-no%C3%ABl-gaz-ce-qui-change-en-d%C3%A9cembre",
+      "source": "France 24",
+      "publishedAt": "2026-12-01T22:44:02.000Z",
+      "summary": "Le mois de décembre démarre et, comme chaque année, plusieurs nouveautés entrent en vigueur. Si certaines vont donner un coup de pouce au budget des ménages, d’autres pèseront sur les portefeuilles des Françaises et Français.",
+      "image": "https://s.france24.com/media/display/332e0634-edd8-11f1-bf05-1991d4929b54/w:1024/p:16x9/FR-20261201-213517-213826-CS.jpg",
+      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/smic-a-1502-prime-de-noel-gaz-ce-qui-change-en-decembre-3e33872576.html"
+    },
+    {
+      "title": "Smic à 1502€, prime de Noël, gaz : ce qui change en décembre",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20261201-smic-%C3%A0-1502%E2%82%AC-prime-de-no%C3%ABl-gaz-ce-qui-change-en-d%C3%A9cembre",
+      "source": "France 24",
+      "publishedAt": "2026-12-01T22:43:59.000Z",
+      "summary": "Le mois de décembre démarre et, comme chaque année, plusieurs nouveautés entrent en vigueur. Si certaines vont donner un coup de pouce au budget des ménages, d’autres pèseront sur les portefeuilles des Françaises et Français.",
+      "image": "https://s.france24.com/media/display/332e0634-edd8-11f1-bf05-1991d4929b54/w:1024/p:16x9/FR-20261201-213517-213826-CS.jpg",
+      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/smic-a-1502-prime-de-noel-gaz-ce-qui-change-en-decembre-8c99fb6041.html"
+    },
+    {
+      "title": "Plus de 100 morts dans le naufrage de bateaux de migrants au large de la Mauritanie",
+      "url": "https://www.france24.com/fr/%C3%A9missions/journal-de-l-afrique/20261201-plus-de-100-morts-dans-le-naufrage-de-bateaux-de-migrants-au-large-de-la-mauritanie",
+      "source": "France 24",
+      "publishedAt": "2026-12-01T21:44:53.000Z",
+      "summary": "Plus ​de ​100 personnes sont décédées au ​large ‌de ⁠la ‌Mauritanie dans ⁠le naufrage de ​bateaux transportant des ‌migrants. Le navire, en ​provenance ​du ​Sénégal, faisait ​route vers l'Europe. Les familles, notamment au Sénégal, tentent de reconnaître leurs proches disparus à partir de photos. C'est toute la communa",
+      "image": "https://s.france24.com/media/display/30aa30ba-edcc-11f1-8df1-2196f73d5710/w:1024/p:16x9/DL00025240-VOD-00062369.jpg",
+      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/plus-de-100-morts-dans-le-naufrage-de-bateaux-de-migrants-au-large-de-la-866118e7d6.html"
+    },
+    {
+      "title": "Attaques chimiques en Syrie : le Liban va livrer à la France l'ex-général Bassam al-Hassan",
+      "url": "https://www.france24.com/fr/france/20261201-attaques-chimiques-syrie-liban-va-livrer-france-g%C3%A9n%C3%A9ral-bassam-al-hassan-ancien-conseiller-bachar-al-assad",
+      "source": "France 24",
+      "publishedAt": "2026-12-01T21:02:32.000Z",
+      "summary": "L'ancien conseiller aux affaires stratégiques de l'ex-président syrien Bachar al-Assad va être remis par les autorités libanaises à la France, a affirmé mardi une source judiciaire à l'AFP. Arrêté la semaine dernière à Beyrouth, Bassam al-Hassan est visé par un mandat d'arrêt international depuis 2023 pour complicité d",
+      "image": "https://s.france24.com/media/display/9dbd3bc8-edc4-11f1-a00b-7f8fe5b7a3f8/w:1024/p:16x9/AFP-20191022-1LM794-v7-HighRes-CorrectionSyriaConflictIdlibAssad.jpg",
+      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/attaques-chimiques-en-syrie-le-liban-va-livrer-a-la-france-l-ex-general--fdc018d7da.html"
+    },
+    {
+      "title": "Free en panne ce soir ? Les signalements grimpent en flèche",
+      "url": "https://www.frandroid.com/marques/free/3349373_free-en-panne-ce-soir-les-signalements-grimpent-en-fleche",
+      "source": "Frandroid",
+      "publishedAt": "2026-12-01T20:43:58.000Z",
+      "summary": "Free affiche un pic de signalements de panne ce mardi 1er décembre au soir. Pour une partie des abonnés, ça peut vouloir dire une soirée sans box, sans réseau mobile ou sans télé, et l'opérateur n'a encore rien expliqué.",
+      "image": "https://img.frandroid.com/images.frandroid.com/wp-content/uploads/2026/06/panne-free.jpg?resize=1200,675&key=d3f90282",
+      "category": "IA & Tech",
+      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/free-en-panne-ce-soir-les-signalements-grimpent-en-fleche-97cb4f3583.html"
+    },
+    {
+      "title": "Accord LFI-Les Écologistes : les concessions sur l’international seront-elles respectées ?",
+      "url": "https://www.france24.com/fr/france/20261201-presidentielle-2027-accord-la-france-insoumise-les-ecologistes-doutes-concessions-jean-luc-melenchon-personnellement-engage-marine-tondelier",
+      "source": "France 24",
+      "publishedAt": "2026-12-01T20:02:58.000Z",
+      "summary": "L’accord annoncé lundi soir entre La France insoumise et Les Écologistes prévoit le retrait de Marine Tondelier au profit de Jean-Luc Mélenchon pour l’élection présidentielle de 2027. Au terme de douze jours de négociations, LFI a accepté plusieurs inflexions sur l’international. Mais certains doutent que le candidat i",
+      "image": "https://s.france24.com/media/display/70673e44-edb0-11f1-af5c-f3f429403790/w:1024/p:16x9/main-JLM-MT.png",
+      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/accord-lfi-les-ecologistes-les-concessions-sur-l-international-seront-el-059d6b747e.html"
+    },
+    {
+      "title": "Israël: face aux avancées de Gadi Eisenkot, Benyamin Netanyahu s’active et appelle à manifester",
+      "url": "https://www.rfi.fr/fr/moyen-orient/20261201-isra%C3%ABl-face-aux-avanc%C3%A9es-de-gadi-eisenkot-benyamin-netanyahu-s-active-et-appelle-%C3%A0-manifester",
       "source": "RFI",
-      "publishedAt": "2026-12-01T00:21:09.000Z",
-      "summary": "Ce lundi 30 novembre, Emmanuel Grégoire, maire de Paris, a organisé aux côtés de Barbara Gomes, adjointe au maire de Paris, une cérémonie de parrainage républicain de 37 livreurs ubérisés par des élu-es parisien-nes, ainsi qu’en présence de Bilal Diakhaté, président du collectif de livreurs parisiens, Youssouf Camara, ",
-      "image": "https://s.rfi.fr/media/display/d77e64a8-ed16-11f1-a5c0-f3f429403790/w:1024/p:16x9/IMG-6210.jpg",
-      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/une-ceremonie-de-parrainages-republicains-pour-defendre-les-droits-des-l-f637e8d396.html"
+      "publishedAt": "2026-12-01T18:47:53.000Z",
+      "summary": "Le centriste Gadi Eisenkot a annoncé mardi 1ᵉʳ décembre être « prêt pour la prochaine étape, la plus importante, pour former le 38ᵉ gouvernement d'Israël » après avoir conclu des accords de coalition avec l'ensemble des partis de son camp. Il pourrait soumettre un cabinet à l’approbation de la Knesset dans les jours qu",
+      "image": "https://s.rfi.fr/media/display/da98c79e-edb3-11f1-acff-f9cf020caef6/w:1024/p:16x9/2026-11-30T141149Z-1124489370-RC2EYOAR0XDU-RTRMADP-3-ISRAEL-POLITICS.jpg",
+      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/israel-face-aux-avancees-de-gadi-eisenkot-benyamin-netanyahu-s-active-et-2579329643.html"
     },
     {
-      "title": "Présidentielle 2027: Marine Tondelier annonce un «accord de coalition» avec LFI",
-      "url": "https://www.rfi.fr/fr/france/20261201-pr%C3%A9sidentielle-2027-marine-tondelier-annonce-un-accord-de-coalition-avec-lfi",
-      "source": "RFI",
-      "publishedAt": "2026-12-01T00:15:37.000Z",
-      "summary": "Au JT de France 2 lundi 30 novembre, Marine Tondelier a annoncé qu’un « accord de coalition » avait été trouvé avec la France insoumise pour soutenir Jean-Luc Mélenchon à la présidentielle.",
-      "image": "https://s.rfi.fr/media/display/338c2460-ed1c-11f1-a2e3-f3f429403790/w:1024/p:16x9/AFP-20261120-D86269T-v1-HighRes-France2027PoliticsElection.jpg",
-      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/presidentielle-2027-marine-tondelier-annonce-un-accord-de-coalition-avec-a7983402c3.html"
-    },
-    {
-      "title": "Emmanuel Macron appelle Donald Trump à ne pas \"s'ingérer\" dans la présidentielle française",
-      "url": "https://www.france24.com/fr/france/20261130-france-emmanuel-macron-appelle-donald-trump-pas-s-ingerer-presidentielle-francaise",
+      "title": "Philippe Ballard (RN) : \"Le RN est le seul parti à pouvoir avoir une majorité à l'Assemblée\"",
+      "url": "https://www.france24.com/fr/%C3%A9missions/mardi-politique/20261201-philippe-ballard-rn-seul-parti-pouvoir-avoir-majorit%C3%A9-assembl%C3%A9e",
       "source": "France 24",
-      "publishedAt": "2026-11-30T23:59:11.000Z",
-      "summary": "Interrogé par Politico lundi, le chef de l'État français Emmanuel Macron a estimé préférable que le président américain Donald Trump reste en dehors de l'élection présidentielle française.",
-      "image": "https://s.france24.com/media/display/10b61efe-6a41-11f1-a6df-005056bf30b7/w:1024/p:16x9/2026-06-16T133902Z-758617196-RC21VLA855VW-RTRMADP-3-G7-SUMMIT.jpg",
-      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/emmanuel-macron-appelle-donald-trump-a-ne-pas-s-ingerer-dans-la-presiden-41ea7d0789.html"
+      "publishedAt": "2026-12-01T18:34:13.000Z",
+      "summary": "À cinq mois de la présidentielle, le Rassemblement national, toujours en tête des intentions de vote, \"est le seul parti à pouvoir avoir une majorité à l'Assemblée nationale\", selon Philippe Ballard, député et porte-parole du parti. Au sujet de l'union des droites, le parlementaire estime qu'elle \"se fera dans les urne",
+      "image": "https://s.france24.com/media/display/d9dc4fb4-edaf-11f1-97de-f3f429403790/w:1024/p:16x9/capture-f1065b4d.jpg",
+      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/philippe-ballard-rn-le-rn-est-le-seul-parti-a-pouvoir-avoir-une-majorite-b7fed82c9a.html"
     },
     {
-      "title": "Fusillade de Fort Hood en 2009 : la justice américaine suspend l'exécution du tireur",
-      "url": "https://www.france24.com/fr/am%C3%A9riques/20261130-fusillade-fort-hood-2009-justice-americaine-suspend-execution-tireur-nidal-hasan",
+      "title": "Rappel des vélos électriques Angell : un vélo Cowboy neuf en échange et une participation financière qui fait bondir les clients",
+      "url": "https://www.frandroid.com/marques/angell/3348835_rappel-des-velos-electriques-angell-un-velo-cowboy-neuf-en-echange-et-une-participation-financiere-qui-fait-bondir-les-clients",
+      "source": "Frandroid",
+      "publishedAt": "2026-12-01T18:29:00.000Z",
+      "summary": "Les clients d'Angell qui avaient déclaré une créance après le rappel de leurs vélos viennent de recevoir un courrier du mandataire judiciaire. Ils ont trente jours pour choisir entre un Cowboy neuf, moyennant une participation financière calculée selon l'âge et le prix de leur vélo, et le maintien d'une créance alors s",
+      "image": "https://img.frandroid.com/images.frandroid.com/wp-content/uploads/2023/07/angell-rapide-s.jpg?resize=1200,675&key=8434bad3",
+      "category": "IA & Tech",
+      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/rappel-des-velos-electriques-angell-un-velo-cowboy-neuf-en-echange-et-un-34fec48395.html"
+    },
+    {
+      "title": "Saluts fascistes, chants franquistes : le vrai du faux des vidéos virales en Espagne",
+      "url": "https://www.france24.com/fr/europe/20261201-saluts-fascistes-chants-franquistes-vrai-faux-vid%C3%A9os-virales-espagne",
       "source": "France 24",
-      "publishedAt": "2026-11-30T23:29:39.000Z",
-      "summary": "L'exécution prévue jeudi de Nidal Hasan, condamné à mort pour la fusillade sur la base militaire de Fort Hood en 2009, a été suspendue lundi jusqu'à nouvel ordre par un juge fédéral américain qui donne à l'accusé jusqu'au 1er juin pour contester sa condamnation.",
-      "image": "https://s.france24.com/media/display/9fb0bf4a-ed15-11f1-a262-f9cf020caef6/w:1024/p:16x9/AP26328678871562.jpg",
-      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/fusillade-de-fort-hood-en-2009-la-justice-americaine-suspend-l-execution-0e0f2d8100.html"
+      "publishedAt": "2026-12-01T18:25:20.000Z",
+      "summary": "Après les résultats des élections générales de dimanche en Espagne donnant une majorité à une possible coalition de la droite et de l’extrême droite, des vidéos montrant des saluts nazis ont été partagées sur les réseaux sociaux par des utilisateurs inquiets.",
+      "image": "https://s.france24.com/media/display/fdd60034-edac-11f1-90ad-1991d4929b54/w:1024/p:16x9/neutre-16-9-7.jpg",
+      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/saluts-fascistes-chants-franquistes-le-vrai-du-faux-des-videos-virales-e-e8b336b3b5.html"
+    },
+    {
+      "title": "Le Canada piraté : les cyberattaques IA frappent désormais les gouvernements",
+      "url": "https://www.01net.com/actualites/le-canada-pirate-les-cyberattaques-ia-frappent-desormais-les-gouvernements.html",
+      "source": "01net",
+      "publishedAt": "2026-12-01T18:00:03.000Z",
+      "summary": "Le Canada a été victime d’une cyberattaque. Selon Ottawa, les pirates auraient utilisé des outils assistés par l’intelligence artificielle pour compromettre le portail de permis d’exportation. En Suisse et en France, d’autres signalements montrent que les cyberattaques animées par l'IA se multiplient.",
+      "image": "https://www.01net.com/app/uploads/2026/12/drapeau-canadien-1920x1280-1-1344x896.jpg",
+      "category": "IA & Tech",
+      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/le-canada-pirate-les-cyberattaques-ia-frappent-desormais-les-gouvernemen-7b6c144083.html"
+    },
+    {
+      "title": "Comment voir son YouTube Recap 2026 : 13 cartes, une gourde et un quiz à gratter",
+      "url": "https://www.frandroid.com/marques/google/3349395_comment-voir-son-youtube-recap-2026-13-cartes-une-gourde-et-un-quiz-a-gratter",
+      "source": "Frandroid",
+      "publishedAt": "2026-12-01T21:32:59.000Z",
+      "summary": "YouTube lance la deuxième édition de son Recap, le bilan personnalisé de tout ce qu'on a regardé en 2026.",
+      "image": "https://img.frandroid.com/images.frandroid.com/wp-content/uploads/2026/12/capture-decran-2026-12-01-a-222335.png?resize=1200,675&key=282cd61a",
+      "category": "IA & Tech",
+      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/comment-voir-son-youtube-recap-2026-13-cartes-une-gourde-et-un-quiz-a-gr-90bca62e80.html"
+    },
+    {
+      "title": "Android Drop de décembre : 7 nouveautés, pas seulement pour les Pixel",
+      "url": "https://www.frandroid.com/android/3349379_android-drop-de-decembre-7-nouveautes-pas-seulement-pour-les-pixel",
+      "source": "Frandroid",
+      "publishedAt": "2026-12-01T20:55:03.000Z",
+      "summary": "Le Drop Android de décembre sort enfin du cercle fermé des Pixel : le partage par simple contact débarque chez Xiaomi, Oppo et Motorola, Gemini prend la main sur vos e-mails dans Android Auto et un espace famille fait son apparition dans les réglages.",
+      "image": "https://img.frandroid.com/images.frandroid.com/wp-content/uploads/2026/12/imgi_79_maxresdefault.webp?resize=1200,675&key=2145e420",
+      "category": "IA & Tech",
+      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/android-drop-de-decembre-7-nouveautes-pas-seulement-pour-les-pixel-9f542eca2d.html"
+    },
+    {
+      "title": "SFR et Bouygues Telecom éteignent la 2G partout : dernière ligne droite",
+      "url": "https://www.frandroid.com/telecom/forfait-mobile/3349369_sfr-et-bouygues-telecom-eteignent-la-2g-partout-derniere-ligne-droite",
+      "source": "Frandroid",
+      "publishedAt": "2026-12-01T20:35:35.000Z",
+      "summary": "Depuis ce 1er décembre, Bouygues Telecom et SFR éteignent leurs dernières antennes 2G dans toute la métropole. Le 16 décembre, tout appareil qui ne sait parler que cette langue, du vieux mobile à clapet à la téléalarme d'un parent, deviendra muet.",
+      "image": "https://img.frandroid.com/images.frandroid.com/wp-content/uploads/2025/06/design-sans-titre-5.jpg?resize=1200,675&key=29e23201",
+      "category": "IA & Tech",
+      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/sfr-et-bouygues-telecom-eteignent-la-2g-partout-derniere-ligne-droite-f9bd83e0ee.html"
+    },
+    {
+      "title": "« On n’arrive plus à suivre » : Home Assistant se ferme aux nouvelles intégrations",
+      "url": "https://www.frandroid.com/produits-android/maison-connectee/3349363_on-narrive-plus-a-suivre-home-assistant-se-ferme-aux-nouvelles-integrations",
+      "source": "Frandroid",
+      "publishedAt": "2026-12-01T20:28:41.000Z",
+      "summary": "Depuis ce 1er décembre, Home Assistant n'accepte plus de nouvelles intégrations dans son cœur logiciel et les envoie vers sa Marketplace.",
+      "image": "https://img.frandroid.com/images.frandroid.com/wp-content/uploads/2026/12/image-20.png?resize=1200,675&key=c78326b3",
+      "category": "IA & Tech",
+      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/on-n-arrive-plus-a-suivre-home-assistant-se-ferme-aux-nouvelles-integrat-e76b42d3ae.html"
     }
   ]
 }
