@@ -1,144 +1,171 @@
 {
-  "updatedAt": "2026-12-06T08:11:31.861Z",
+  "updatedAt": "2026-12-06T17:04:50.031Z",
   "items": [
     {
-      "title": "Des fausses flammes à l’échappement : l’idée complètement folle de Mercedes pour ses voitures électriques",
-      "url": "https://www.01net.com/actualites/fausses-flammes-echappement-idee-completement-folle-mercedes-voitures-electriques.html",
-      "source": "01net",
-      "publishedAt": "2026-12-06T08:01:57.000Z",
-      "summary": "Les rupteurs en voiture électrique ? C’est déjà une réalité depuis quelques années. Certains trouveront alors la suite encore plus ridicule : les fausses flammes à l’échappement, c’est un projet signé Mercedes. A voir si l’idée fera son chemin en série…",
-      "image": "https://www.01net.com/app/uploads/2026/10/mercedes-amg-gt-suv-1-1344x896.jpg",
-      "category": "IA & Tech",
-      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/des-fausses-flammes-a-l-echappement-l-idee-completement-folle-de-mercede-9443b602f3.html"
-    },
-    {
-      "title": "« Espace de stockage insuffisant » : la technique pour récupérer plusieurs gigaoctets sans rien perdre",
-      "url": "https://www.frandroid.com/comment-faire/tutoriaux/tutoriels-smartphones/3351565_espace-de-stockage-insuffisant-la-technique-pour-recuperer-plusieurs-gigaoctets-sans-rien-perdre",
-      "source": "Frandroid",
-      "publishedAt": "2026-12-06T07:50:00.000Z",
-      "summary": "Votre smartphone Android affiche bientôt complet ? Remplacer quelques applications gourmandes par leur version web permet de récupérer plusieurs gigaoctets. Voici comment installer ces web apps sur votre écran d'accueil, et surtout quelles applications ne pas supprimer.",
-      "image": "https://img.frandroid.com/images.frandroid.com/wp-content/uploads/2026/12/pxl-20261203-174846328portrait3.jpg?resize=1200,675&key=7557ace9",
-      "category": "IA & Tech",
-      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/espace-de-stockage-insuffisant-la-technique-pour-recuperer-plusieurs-gig-033ccd688b.html"
-    },
-    {
-      "title": "Taraneh, Sevda, Najmeh… de plus en plus d'Iraniennes condamnées à mort pour motifs politiques",
-      "url": "https://www.france24.com/fr/moyen-orient/20261206-taraneh-sevda-najmeh-plus-plus-iraniennes-condamn%C3%A9es-mort-pour-motifs-politiques",
-      "source": "France 24",
-      "publishedAt": "2026-12-06T07:41:35.000Z",
-      "summary": "Au moins neuf Iraniennes âgées de 21 à 68 ans risquent la pendaison en Iran pour motifs politiques. À l'approche du premier anniversaire des manifestations de janvier 2026, les condamnations à mort se multiplient et les femmes ne sont pas épargnées. Les conditions de détention se durcissent et des aveux sont extorqués ",
-      "image": "https://s.france24.com/media/display/c81b1c5e-f004-11f1-9c45-bb901a9e300d/w:1024/p:16x9/AP26267512187559.jpg",
-      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/taraneh-sevda-najmeh-de-plus-en-plus-d-iraniennes-condamnees-a-mort-pour-94ff319010.html"
-    },
-    {
-      "title": "Irak: le Premier ministre promet le retour de déplacés à al-Awja, ville natale de Saddam Hussein",
-      "url": "https://www.rfi.fr/fr/moyen-orient/20261206-irak-le-premier-ministre-promet-le-retour-de-d%C3%A9plac%C3%A9s-%C3%A0-al-awja-ville-natale-de-saddam-hussein",
+      "title": "Protection des données: faut-il vraiment craindre les avancées de l'IA dans le domaine de la cryptographie?",
+      "url": "https://www.rfi.fr/fr/%C3%A9conomie/20261206-protection-des-donn%C3%A9es-faut-il-vraiment-craindre-les-avanc%C3%A9es-de-l-ia-dans-le-domaine-de-la-cryptographie",
       "source": "RFI",
-      "publishedAt": "2026-12-06T07:28:32.000Z",
-      "summary": "Samedi 5 décembre, le Premier ministre irakien a lancé son programme de retour des déplacés. L’objectif : permettre à 300 000 déplacés irakiens, la majorité depuis la guerre contre l’État islamique, de retourner dans leur village. Il a choisi al-Awja, dans la province de Salaheddine, pour son annonce. Ville natale de S",
-      "image": "https://s.rfi.fr/media/display/6d99bdde-f140-11f1-bed8-7347ce762d59/w:1024/p:16x9/2026-12-04T133607Z-538549040-RC211PAERUGA-RTRMADP-3-IRAQ-POLITICS.jpg",
-      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/irak-le-premier-ministre-promet-le-retour-de-deplaces-a-al-awja-ville-na-a99ec36df2.html"
+      "publishedAt": "2026-12-06T16:38:21.000Z",
+      "summary": "La publication d’articles de la firme Anthropic lundi sur la cryptographie et un message d’alerte de la NSA, mercredi 2 décembre, ont semé le trouble dans le monde du numérique. En alerte, le secteur de la tech a appelé à adopter un système de chiffrement plus avancé, dit « post-quantique ». Faut-il vraiment s'alarmer ",
+      "image": "https://s.rfi.fr/media/display/45aca682-f0ec-11f1-8a6c-6f4f4903fd92/w:1024/p:16x9/2026-11-20T163246Z-320438031-RC22ROALR140-RTRMADP-3-USA-IPO-ANTHROPIC.jpg",
+      "category": "IA & Tech",
+      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/protection-des-donnees-faut-il-vraiment-craindre-les-avancees-de-l-ia-da-4e9c46cfb9.html"
     },
     {
-      "title": "États-Unis : Nidal Hasan, auteur de la tuerie de Fort Hood, fusillé par un peloton d'exécution",
-      "url": "https://fr.euronews.com/2026/12/06/etats-unis-nidal-hasan-auteur-de-la-tuerie-de-fort-hood-fusille-par-un-peloton-dexecution",
+      "title": "Cet écran LG UltraGear 45″ à -700 € est hors norme : dalle OLED incurvée de 45″, 240 Hz et 0,03 ms pour combler les joueurs exigeants",
+      "url": "https://www.frandroid.com/bons-plans/3353739_cet-ecran-lg-ultragear-45-a-700-e-est-hors-norme-dalle-oled-incurvee-de-45-240-hz-et-003-ms-pour-combler-les-joueurs-exigeants",
+      "source": "Frandroid",
+      "publishedAt": "2026-12-06T16:27:00.000Z",
+      "summary": "Le LG UltraGear 45GX900A-B est un écran PC OLED incurvé taillé pour l'immersion et la fluidité. Sorti à 1 499,99 euros, il passe à 799,99 euros sur Amazon.",
+      "image": "https://img.frandroid.com/images.frandroid.com/wp-content/uploads/2026/12/lg-ultragear-45gx900a-b.jpg?resize=1200,675&key=26e5178e",
+      "category": "IA & Tech",
+      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/cet-ecran-lg-ultragear-45-a-700-est-hors-norme-dalle-oled-incurvee-de-45-4ca71784e9.html"
+    },
+    {
+      "title": "Raphaël Glucksmann : premier meeting à Paris, près de 10 000 personnes attendues",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20261206-rapha%C3%ABl-glucksmann-premier-meeting-%C3%A0-paris-pr%C3%A8s-de-10-000-personnes-attendues",
+      "source": "France 24",
+      "publishedAt": "2026-12-06T16:35:50.000Z",
+      "summary": "\"La France libre, forte et fraternelle\", c'est le slogan affiché pour le premier meeting de cette campagne présidentielle de Raphaël Glucksmann. Flore Simon nous en dit plus.",
+      "image": "https://s.france24.com/media/display/9d120a3a-f181-11f1-a007-39135063a4e7/w:1024/p:16x9/FR-20261206-150539-150730-CS.jpg",
+      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/raphael-glucksmann-premier-meeting-a-paris-pres-de-10-000-personnes-atte-e29ef71528.html"
+    },
+    {
+      "title": "États-Unis: à rebours de Trump, le directeur de la CIA affirme que la Russie n'est pas près de mettre fin à la guerre en Ukraine",
+      "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261206-%C3%A9tats-unis-%C3%A0-rebours-de-trump-le-directeur-de-la-cia-affirme-que-la-russie-n-est-pas-pr%C3%A8s-de-mettre-fin-%C3%A0-la-guerre-en-ukraine",
+      "source": "RFI",
+      "publishedAt": "2026-12-06T16:35:13.000Z",
+      "summary": "À rebours des positions du président étatsunien Donald Trump et de ses émissaires pour la paix sur la situation en Ukraine, le directeur de la CIA a estimé dans une interview samedi 5 décembre que Vladimir Poutine n'envisage pas une issue diplomatique à la guerre en Ukraine avant au moins le printemps prochain. Selon J",
+      "image": "https://s.rfi.fr/media/display/e33eae20-a201-11f1-abd0-005056a90284/w:1024/p:16x9/AP26134772296595.jpg",
+      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/etats-unis-a-rebours-de-trump-le-directeur-de-la-cia-affirme-que-la-russ-b9559c41ff.html"
+    },
+    {
+      "title": "Les Chypriotes turcs votent aux élections législatives et locales cruciales",
+      "url": "https://fr.euronews.com/2026/12/06/les-chypriotes-turcs-votent-aux-elections-parlementaires-et-locales-du-nord-de-chypre",
       "source": "Euronews",
-      "publishedAt": "2026-12-06T07:22:05.000Z",
-      "summary": "Nidal Hasan a été déclaré mort samedi à 13 h 17, heure locale, a indiqué l'armée américaine dans un communiqué. Le président Donald Trump a qualifié cette exécution d'\"acte de justice\".",
-      "image": "https://images.euronews.com/articles/stories/10/02/23/96/696x392_cmsv2_6b83294c-6d33-56d5-9c84-07f2debdfbca-10022396.jpg",
-      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/etats-unis-nidal-hasan-auteur-de-la-tuerie-de-fort-hood-fusille-par-un-p-57811089a3.html"
+      "publishedAt": "2026-12-06T14:38:50.000Z",
+      "summary": "Le vote intervient un an après que les Chypriotes turcs ont largement élu Tufan Erhürman président du territoire autoproclamé du nord de l'île. Erhürman, partisan de la réunification, veut reprendre les discussions avec les Chypriotes grecs.",
+      "image": "https://images.euronews.com/articles/stories/10/02/25/29/696x392_cmsv2_bb9f2662-44e6-5845-b363-f11c3c73e067-10022529.jpg",
+      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/les-chypriotes-turcs-votent-aux-elections-legislatives-et-locales-crucia-12b99a64ad.html"
     },
     {
-      "title": "Israël annonce avoir tué le chef militaire du Hamas à Gaza",
-      "url": "https://www.rfi.fr/fr/moyen-orient/20261206-isra%C3%ABl-annonce-avoir-tu%C3%A9-le-chef-militaire-du-hamas-%C3%A0-gaza",
-      "source": "RFI",
-      "publishedAt": "2026-12-06T06:21:22.000Z",
-      "summary": "Le gouvernement israélien a annoncé dimanche 6 décembre que son armée avait tué le chef militaire du Hamas lors d'une frappe à Gaza dans la nuit.L'armée « a frappé la nuit dernière à Gaza (...) Nafaz Sabih, chef de la branche militaire » du Hamas à Gaza, a indiqué le cabinet du Premier ministre Benyamin Netanyahu.",
-      "image": "https://s.rfi.fr/media/display/2570d12c-f13c-11f1-8007-bb901a9e300d/w:1024/p:16x9/AP26321586457201.jpg",
-      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/israel-annonce-avoir-tue-le-chef-militaire-du-hamas-a-gaza-6919ecd1ab.html"
-    },
-    {
-      "title": "France: 40 ans après la mort de Malik Oussekine, Paris rend hommage à l’étudiant «victime du racisme»",
-      "url": "https://www.rfi.fr/fr/france/20261206-france-40-ans-apr%C3%A8s-la-mort-de-malik-oussekine-paris-rend-hommage-%C3%A0-l-%C3%A9tudiant-victime-du-racisme",
-      "source": "RFI",
-      "publishedAt": "2026-12-06T06:17:52.000Z",
-      "summary": "Quarante ans après la mort de Malik Oussekine, le maire PS de Paris Emmanuel Grégoire rend hommage dimanche 6 décembre à ce jeune étudiant français d'origine algérienne tué par des policiers en marge de manifestations étudiantes, pour « honorer la mémoire d'une victime du racisme et des violences policières ». Dans la ",
-      "image": "https://s.rfi.fr/media/display/8313ddba-d120-11ec-89e3-005056bf30b7/w:1024/p:16x9/000_329P2U4.jpg",
-      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/france-40-ans-apres-la-mort-de-malik-oussekine-paris-rend-hommage-a-l-et-55912de1ca.html"
-    },
-    {
-      "title": "En direct : Israël annonce avoir tué le chef militaire du Hamas dans une frappe à Gaza",
-      "url": "https://www.france24.com/fr/moyen-orient/20261206-en-direct-israel-annonce-avoir-tue-chef-militaire-hamas-dans-frappe-gaza-guerre",
+      "title": "Israël : l'heure du choix pour Eisenkot, il \"pourrait présenter une coalition\"",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20261206-isra%C3%ABl-l-heure-du-choix-pour-eisenkot-il-pourrait-pr%C3%A9senter-une-coalition",
       "source": "France 24",
-      "publishedAt": "2026-12-06T06:14:58.000Z",
-      "summary": "Le chef de la branche militaire du Hamas à Gaza, Nafaza Sabih, a été tué lors d'une frappe israélienne dans la nuit de samedi à dimanche, a annoncé dimanche le cabinet du Premier ministre israélien Benjamin Netanyahu. Suivez notre direct.",
-      "image": "https://s.france24.com/media/display/0583da90-f13b-11f1-b330-7347ce762d59/w:1024/p:16x9/2026-12-05T094538Z-433647022-RC2I1PAZSKWW-RTRMADP-3-ISRAEL-PALESTINIANS-GAZA.jpg",
-      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/en-direct-israel-annonce-avoir-tue-le-chef-militaire-du-hamas-dans-une-f-771a48bb91.html"
+      "publishedAt": "2026-12-06T14:33:20.000Z",
+      "summary": "Ce dimanche 6 décembre, Gadi Eisenkot doit dire s'il souhaite poursuivre les tractations ou présenter un gouvernement. Notre invité, Charles Enderlin, fait le calcul : \"Eisenkot peut aujourd'hui annoncer qu'il est en mesure de présenter une coalition\", explique-t-il.",
+      "image": "https://s.france24.com/media/display/37c3861e-f171-11f1-8adb-7347ce762d59/w:1024/p:16x9/FR-20261206-130308-131932-CS.jpg",
+      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/israel-l-heure-du-choix-pour-eisenkot-il-pourrait-presenter-une-coalitio-ee68ed170d.html"
     },
     {
-      "title": "Gabon: «Un parti se mesure à la profondeur de ses racines», premier congrès de l'UDB à Libreville",
-      "url": "https://www.rfi.fr/fr/afrique/20261206-gabon-un-parti-se-mesure-%C3%A0-la-profondeur-de-ses-racines-premier-congr%C3%A8s-de-l-udb-%C3%A0-libreville",
-      "source": "RFI",
-      "publishedAt": "2026-12-06T06:08:42.000Z",
-      "summary": "Au Gabon, ouverture hier du congrès de l’Union démocratique des bâtisseurs (UDB), le parti au pouvoir. Dix-sept mois après sa création par l’actuel chef de l’État gabonais, Brice Clotaire Oligui Nguema, l’UDB est devenue la première force du pays qui contrôle la vie politique et toute l’administration gabonaise. Son pr",
-      "image": "https://s.rfi.fr/media/display/b5bebbbc-783a-11f0-98b5-005056a90284/w:1024/p:16x9/000-66BP7EQ-1.jpg",
-      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/gabon-un-parti-se-mesure-a-la-profondeur-de-ses-racines-premier-congres--500ce844aa.html"
-    },
-    {
-      "title": "Au Forum de Doha, le ministre iranien des Affaires étrangères en terrain sensible",
-      "url": "https://www.rfi.fr/fr/moyen-orient/20261206-au-forum-de-doha-le-ministre-iranien-des-affaires-%C3%A9trang%C3%A8res-en-terrain-sensible",
-      "source": "RFI",
-      "publishedAt": "2026-12-06T05:45:15.000Z",
-      "summary": "La guerre dans le Golfe était au cœur des discussions, samedi 5 décembre, au Forum de Doha. Le Qatar tient ce week-end ce rendez-vous diplomatique annuel réunissant de nombreux dirigeants du monde entier. Et l’une des interventions les plus attendues était celle du ministre iranien des Affaires étrangères, Abbas Araghc",
-      "image": "https://s.rfi.fr/media/display/0585a198-f133-11f1-89fc-7347ce762d59/w:1024/p:16x9/AP26339580746815.jpg",
-      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/au-forum-de-doha-le-ministre-iranien-des-affaires-etrangeres-en-terrain--f1b5e55546.html"
-    },
-    {
-      "title": "À Rome, Marine Le Pen mise sur Giorgia Meloni pour nouer des alliances européennes",
-      "url": "https://www.france24.com/fr/france/20261206-%C3%A0-rome-marine-le-pen-cherche-de-nouvelles-alliances-europ%C3%A9ennes",
+      "title": "Israël : annoncer un gouvernement ou poursuivre les tractations, l'heure du choix pour Eisenkot",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20261206-isra%C3%ABl-annoncer-un-gouvernement-ou-poursuivre-les-tractations-l-heure-du-choix-pour-eisenkot",
       "source": "France 24",
-      "publishedAt": "2026-12-06T04:35:39.000Z",
-      "summary": "Marine Le Pen doit rencontrer dimanche à Rome la Première ministre italienne, Giorgia Meloni, avec qui elle souhaite renforcer les alliances de la droite nationaliste européenne. Les deux dirigeantes, qui partagent des positions sur l'immigration et la sécurité, affichent toutefois des divergences sur la politique étra",
-      "image": "https://s.france24.com/media/display/7c5d7444-f12e-11f1-acbd-6f4f4903fd92/w:1024/p:16x9/b2c0e8e5a93f1fbaec2679733fc6d4711926d197.jpg",
-      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/a-rome-marine-le-pen-mise-sur-giorgia-meloni-pour-nouer-des-alliances-eu-dbfdfb7dbc.html"
+      "publishedAt": "2026-12-06T14:31:32.000Z",
+      "summary": "L'ancien général israélien Gadi Eisenkot doit annoncer dimanche 6 décembre s'il a réussi à former un gouvernement ou s'il a besoin d'un délai supplémentaire pour continuer les tractations, alors que la réponse de potentiels partenaires de coalition ultra-orthodoxes juifs se fait attendre.",
+      "image": "https://s.france24.com/media/display/40bab5c2-f170-11f1-8e99-dbc46eed09f8/w:1024/p:16x9/FR-20261206-130125-130306-CS.jpg",
+      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/israel-annoncer-un-gouvernement-ou-poursuivre-les-tractations-l-heure-du-b47b0b1a49.html"
     },
     {
-      "title": "Burkina Faso: le gouvernement reprend la main sur la filière coton",
-      "url": "https://www.rfi.fr/fr/afrique/20261206-burkina-faso-le-gouvernement-reprend-la-main-sur-la-fili%C3%A8re-coton",
+      "title": "El Niño, le plus puissant jamais observé, attendu à son pic en décembre-janvier (ONU)",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20261206-el-ni%C3%B1o-le-plus-puissant-jamais-observ%C3%A9-attendu-%C3%A0-son-pic-en-d%C3%A9cembre-janvier-onu",
+      "source": "France 24",
+      "publishedAt": "2026-12-06T14:30:21.000Z",
+      "summary": "Le phénomène climatique en cours El Niño, le plus puissant jamais observé, devrait atteindre son pic en décembre-janvier, avec 80 % de probabilité qu'il persiste jusqu'en mai, a averti l'ONU jeudi 3 décembre.",
+      "image": "https://s.france24.com/media/display/f117193a-f16e-11f1-b2c5-7347ce762d59/w:1024/p:16x9/FR-20261206-121158-121303-CS.jpg",
+      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/el-nino-le-plus-puissant-jamais-observe-attendu-a-son-pic-en-decembre-ja-89e41ca933.html"
+    },
+    {
+      "title": "L'Europe n'a pas l'intention de réaliser le blocus de Kaliningrad, assure Barrot en Lituanie",
+      "url": "https://www.france24.com/fr/europe/20261206-europe-pas-intention-r%C3%A9aliser-blocus-kaliningrad-assure-barrot-lituanie-france",
+      "source": "France 24",
+      "publishedAt": "2026-12-06T14:03:04.000Z",
+      "summary": "Le ministre français des Affaires étrangères Jean-Noël Barrot a démenti dimanche les allégations relayées \"dans la presse russe\" selon lesquelles les Européens auraient \"l'objectif de faire un blocus sur Kaliningrad\". Les tensions vont croissant autour de ce territoire annexé par l'URSS en 1945 et qui n'a pas de fronti",
+      "image": "https://s.france24.com/media/display/30c9f624-f179-11f1-9c51-6f4f4903fd92/w:1024/p:16x9/AFP-20261206-D9MT2PG-v1-HighRes-LithuaniaFranceDiplomacyPolitics.jpg",
+      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/l-europe-n-a-pas-l-intention-de-realiser-le-blocus-de-kaliningrad-assure-1f4fb99f83.html"
+    },
+    {
+      "title": "Quarante ans après la mort de Malik Oussekine, le racisme «reste très enkysté», estime Sarah Mazouz",
+      "url": "https://www.rfi.fr/fr/podcasts/invit%C3%A9-international/20261206-quarante-ans-apr%C3%A8s-la-mort-de-malik-oussekine-le-racisme-reste-tr%C3%A8s-enkyst%C3%A9-estime-sarah-mazouz",
       "source": "RFI",
-      "publishedAt": "2026-12-06T03:49:10.000Z",
-      "summary": "Alors que les zones de production jusqu'alors gérées par la Sofitex et la Socoma vont passer sous sa coupe, celui-ci entend aussi être à la manoeuvre sur la question des prix ainsi que sur toutes les étapes qui vont de la collecte à la délivrance des licences d'exportation. Objectif: augmenter la production de coton-gr",
-      "image": "https://s.rfi.fr/media/display/06f8fe52-0f8c-11ea-b0b2-005056bf7c53/w:1024/p:16x9/Coton_0.jpg",
-      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/burkina-faso-le-gouvernement-reprend-la-main-sur-la-filiere-coton-6a6ae25242.html"
+      "publishedAt": "2026-12-06T13:53:23.000Z",
+      "summary": "C'était il y a quarante ans, et un hommage lui est rendu ce dimanche... Dans la nuit du 5 au 6 décembre 1986, Malik Oussekine, étudiant de 22 ans, était tué par des policiers français en marge d'une mobilisation étudiante. Le jeune homme, qui ne participait pourtant pas aux manifestations, est pris en chasse puis passé",
+      "image": "https://s.rfi.fr/media/display/4cbf3182-d13a-11ec-b1e5-005056bfb2b6/w:1024/p:16x9/000_ARP1711148.jpg",
+      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/quarante-ans-apres-la-mort-de-malik-oussekine-le-racisme-reste-tres-enky-c5685cb273.html"
     },
     {
-      "title": "RDC: le chef de l'État procède à une réorganisation du haut commandement des FARDC",
-      "url": "https://www.rfi.fr/fr/afrique/20261206-rdc-le-chef-de-l-%C3%A9tat-proc%C3%A8de-%C3%A0-une-r%C3%A9organisation-du-haut-commandement-des-fardc",
+      "title": "Forum de Doha: «Ni guerre ni paix» dans le détroit d'Ormuz",
+      "url": "https://www.rfi.fr/fr/moyen-orient/20261206-forum-de-doha-ni-guerre-ni-paix-dans-le-d%C3%A9troit-d-ormuz",
       "source": "RFI",
-      "publishedAt": "2026-12-06T03:48:50.000Z",
-      "summary": "Félix Tshisekedi a notamment décidé de nommer trois adjoints au chef d’état-major général qui auront chacun sous leur autorité directe la responsabilité d’une vaste zone opérationnelle dans l'est du pays en proie à la violence. L'objectif de cette nouvelle architecture semble être de rapprocher le commandement militair",
-      "image": "https://s.rfi.fr/media/display/1394c6d2-c0d0-11ef-b7ec-005056bfb2b6/w:1024/p:16x9/2024-12-03T184538Z_1364556702_RC2ZSAA3F5M3_RTRMADP_3_CONGO-SECURITY.JPG",
-      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/rdc-le-chef-de-l-etat-procede-a-une-reorganisation-du-haut-commandement--8431d22f23.html"
+      "publishedAt": "2026-12-06T13:07:50.000Z",
+      "summary": "C’est l’un des sujets de préoccupation dans le monde, et logiquement l’un des dossiers évoqués au Forum de Doha, rendez-vous diplomatique réunissant des dirigeants du monde entier. L’ouverture du détroit d’Ormuz est l’un des objectifs de la médiation menée par le Qatar et le Pakistan entre l’Iran et les États-Unis. Dan",
+      "image": "https://s.rfi.fr/media/display/f2ff87e8-1c97-11f1-9b94-005056bfb2b6/w:1024/p:16x9/000-99GA3KE.jpg",
+      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/forum-de-doha-ni-guerre-ni-paix-dans-le-detroit-d-ormuz-b134449ea6.html"
     },
     {
-      "title": "Adieu les drones ? La Russie se tourne vers des pigeons dotés d’une puce cérébrale",
-      "url": "https://www.01net.com/actualites/drones-la-russie-finance-des-pigeons-dotes-dimplants-cerebraux.html",
+      "title": "Venezuela : le convoi de l'opposante Machado caillassé, Rodriguez appelle au calme",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20261206-venezuela-le-convoi-de-l-opposante-machado-caillass%C3%A9-rodriguez-appelle-au-calme",
+      "source": "France 24",
+      "publishedAt": "2026-12-06T12:25:14.000Z",
+      "summary": "Le convoi de la dirigeante d'opposition Maria Corina Machado a été caillassé samedi 5 décembre durant un déplacement dans l'ouest du Venezuela pour réclamer des élections libres dès 2027, la présidente Delcy Rodriguez appelant à la fin de la \"violence politique\".",
+      "image": "https://s.france24.com/media/display/a434aec0-f16e-11f1-898f-6f4f4903fd92/w:1024/p:16x9/FR-20261206-120932-121131-CS.jpg",
+      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/venezuela-le-convoi-de-l-opposante-machado-caillasse-rodriguez-appelle-a-d6e96d9449.html"
+    },
+    {
+      "title": "En Israël, Gadi Eisenkot doit annoncer un gouvernement ou solliciter un délai supplémentaire",
+      "url": "https://www.france24.com/fr/moyen-orient/20261206-en-isra%C3%ABl-eisenkot-doit-trancher-sur-la-formation-du-gouvernement",
+      "source": "France 24",
+      "publishedAt": "2026-12-06T11:15:29.000Z",
+      "summary": "L'ancien chef d'état-major israélien Gadi Eisenkot doit annoncer dimanche s'il est parvenu à former une coalition pour succéder à l'actuel Premier ministre Benjamin Netanyahu ou s'il demande deux semaines supplémentaires pour poursuivre les négociations.",
+      "image": "https://s.france24.com/media/display/a19765e4-e8dc-11f1-b584-95e072ff0a91/w:1024/p:16x9/8b19cb815f10de29173ca02930a418821b46af4a.jpg",
+      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/en-israel-gadi-eisenkot-doit-annoncer-un-gouvernement-ou-solliciter-un-d-d0a46b5611.html"
+    },
+    {
+      "title": "Marine Le Pen à Rome pour nouer de nouvelles alliances européennes",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20261206-marine-le-pen-%C3%A0-rome-pour-nouer-de-nouvelles-alliances-europ%C3%A9ennes",
+      "source": "France 24",
+      "publishedAt": "2026-12-06T11:13:43.000Z",
+      "summary": "Favorite de l'élection présidentielle française, Marine Le Pen rencontre dimanche à Rome la Première ministre italienne, Giorgia Meloni, à la recherche d'alliances dans la droite européenne en cas de victoire.",
+      "image": "https://s.france24.com/media/display/176c947e-f15c-11f1-b78f-6f4f4903fd92/w:1024/p:16x9/FR-20261206-100645-100808-CS.jpg",
+      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/marine-le-pen-a-rome-pour-nouer-de-nouvelles-alliances-europeennes-12230bbebb.html"
+    },
+    {
+      "title": "Liban : le Hezbollah assure qu'il continuera à manifester contre les autorités",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20261206-liban-le-hezbollah-assure-qu-il-continuera-%C3%A0-manifester-contre-les-autorit%C3%A9s",
+      "source": "France 24",
+      "publishedAt": "2026-12-06T11:08:14.000Z",
+      "summary": "Le président libanais Joseph Aoun a mis en garde dimanche 6 décembre contre une escalade des tensions après plusieurs jours de manifestations de partisans du Hezbollah, qui, selon lui, sont sorties de leur \"cadre pacifique\".",
+      "image": "https://s.france24.com/media/display/d6178fb0-f15b-11f1-99c3-dbc46eed09f8/w:1024/p:16x9/FR-20261206-100441-100620-CS.jpg",
+      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/liban-le-hezbollah-assure-qu-il-continuera-a-manifester-contre-les-autor-687f409982.html"
+    },
+    {
+      "title": "Gadi Eisenkot : un gouvernement attendu pour aujourd'hui",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20261206-gadi-eisenkot-un-gouvernement-attendu-pour-aujourd-hui",
+      "source": "France 24",
+      "publishedAt": "2026-12-06T11:05:01.000Z",
+      "summary": "Heures cruciales pour Gadi Eisenkot : ce dimanche 6 décembre, il a jusqu'à 23 heures, heure de Paris, pour dire s'il est prêt à soumettre un gouvernement à un vote de confiance au Parlement israélien. Ces quatre semaines de tractations ont été délicates et pourraient le contraindre à former un gouvernement minoritaire,",
+      "image": "https://s.france24.com/media/display/824d2534-f15b-11f1-b964-7347ce762d59/w:1024/p:16x9/FR-20261206-100110-100426-CS.jpg",
+      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/gadi-eisenkot-un-gouvernement-attendu-pour-aujourd-hui-d8cf4496af.html"
+    },
+    {
+      "title": "Fini les turbulences en avion ? L’IA s’invite dans le cockpit pour rendre les vols plus agréables",
+      "url": "https://www.01net.com/actualites/fini-les-turbulences-en-avion-lia-sinvite-dans-le-cockpit-pour-rendre-les-vols-plus-agreables.html",
       "source": "01net",
-      "publishedAt": "2026-12-06T07:00:13.000Z",
-      "summary": "Des pigeons guidés par une puce dans le cerveau proposeraient déjà leurs services de photographie aérienne en Russie, au tarif d'un drone professionnel. L'idée a pourtant plus d'un siècle, et son financement intrigue autant que ses oiseaux.",
-      "image": "https://www.01net.com/app/uploads/2026/11/Canva1920_12801-1344x896.jpeg",
+      "publishedAt": "2026-12-06T16:01:00.000Z",
+      "summary": "L’intelligence artificielle pourrait permettre de mieux anticiper les turbulences aériennes en analysant les nombreuses données collectées pendant les vols. Si des technologies prometteuses existent déjà, prédire ces phénomènes complexes avec une grande précision reste encore un défi majeur.",
+      "image": "https://www.01net.com/app/uploads/2026/12/avion-1344x896.jpg",
       "category": "IA & Tech",
-      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/adieu-les-drones-la-russie-se-tourne-vers-des-pigeons-dotes-d-une-puce-c-42402cbffe.html"
+      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/fini-les-turbulences-en-avion-l-ia-s-invite-dans-le-cockpit-pour-rendre--0c6242a6cd.html"
     },
     {
-      "title": "Lumière, reflets, matériaux : comment le DLSS 5 transforme le rendu des jeux vidéo [Sponso]",
-      "url": "https://www.frandroid.com/produits-android/console/3352021_lumiere-reflets-materiaux-comment-le-dlss-5-transforme-le-rendu-des-jeux-video",
+      "title": "Intel reconnaît un bug matériel sur quatre générations de processeurs Core, et il ne sera jamais corrigé",
+      "url": "https://www.frandroid.com/marques/intel/3354591_intel-reconnait-un-bug-materiel-sur-quatre-generations-de-processeurs-core-et-il-ne-sera-jamais-corrige",
       "source": "Frandroid",
-      "publishedAt": "2026-12-06T06:47:00.000Z",
-      "summary": "La crédibilité visuelle d’un jeu vidéo ne tient pas uniquement à la finesse de ses textures ou à la complexité de ses modèles 3D. Avec le DLSS 5, Nvidia s’intéresse davantage au comportement de la lumière et des matériaux. Une technologie dont War Thunder et Where Winds Meet offrent deux exemples très différents.",
-      "image": "https://img.frandroid.com/images.frandroid.com/wp-content/uploads/2026/12/nvidia-dlss-5-geforce-rtx-zorah-comparison-001-on.jpg?resize=1200,675&key=36bf7353",
+      "publishedAt": "2026-12-06T15:45:00.000Z",
+      "summary": "C'est le genre de ligne que les fabricants préfèrent glisser discrètement en bas d'un document technique : Intel vient de reconnaître un bug d'Hyper-Threading sur quatre familles de processeurs Core. Sans correction prévue dans le silicium, des millions de PC (dont certains encore vendus neufs) vont dépendre d'une mise",
+      "image": "https://img.frandroid.com/images.frandroid.com/wp-content/uploads/2026/12/image-82.png?resize=1200,675&key=330ff591",
       "category": "IA & Tech",
-      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/lumiere-reflets-materiaux-comment-le-dlss-5-transforme-le-rendu-des-jeux-f5d8116c11.html"
+      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/intel-reconnait-un-bug-materiel-sur-quatre-generations-de-processeurs-co-5e6186c7fc.html"
     }
   ]
 }
