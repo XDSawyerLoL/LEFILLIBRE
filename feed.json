@@ -1,106 +1,170 @@
 {
-  "updatedAt": "2026-12-08T04:43:48.905Z",
+  "updatedAt": "2026-12-08T15:58:04.435Z",
   "items": [
     {
-      "title": "La production automobile du Maroc est-elle menacée par les voitures chinoises?",
-      "url": "https://www.rfi.fr/fr/podcasts/afrique-%C3%A9conomie/20261207-la-production-automobile-du-maroc-est-elle-menac%C3%A9e-par-les-voitures-chinoises",
-      "source": "RFI",
-      "publishedAt": "2026-12-07T23:00:42.000Z",
-      "summary": "À la faveur d’une offensive commerciale très musclée, les voitures chinoises ont enregistré en l’espace de deux ans seulement une hausse spectaculaire de leurs ventes sur le marché marocain. Niveau d’équipement, technologies avancées et prix défiant toute concurrence, elles bousculent les constructeurs européens, insta",
-      "image": "https://s.rfi.fr/media/display/be647fca-f270-11f1-9f7c-dbc46eed09f8/w:1024/p:16x9/AP24129425183261.jpg",
+      "title": "Votre vieille GeForce pourrait revivre grâce à ce pilote open source",
+      "url": "https://www.01net.com/actualites/votre-vieille-geforce-pourrait-un-jour-revivre-grace-a-ce-pilote-open-source.html",
+      "source": "01net",
+      "publishedAt": "2026-12-08T15:48:38.000Z",
+      "summary": "Après une première version pour Linux, les créateurs de nvdriver préparent un pilote open source pour les cartes graphiques Nvidia sous Windows, sans les restrictions logicielles du constructeur. Le projet n'en est toutefois qu'à ses débuts.",
+      "image": "https://www.01net.com/app/uploads/2025/12/test-MSI-GeForce-RTX5070Ti-Ventus-3X-OC-1344x896.jpg",
       "category": "IA & Tech",
-      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/la-production-automobile-du-maroc-est-elle-menacee-par-les-voitures-chin-ecca093c0e.html"
+      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/votre-vieille-geforce-pourrait-revivre-grace-a-ce-pilote-open-source-c002101577.html"
     },
     {
-      "title": "Microsoft à nouveau accusé de permettre à Israël de surveiller massivement les Palestiniens",
-      "url": "https://www.rfi.fr/fr/europe/20261207-microsoft-%C3%A0-nouveau-accus%C3%A9-de-permettre-%C3%A0-isra%C3%ABl-de-surveiller-massivement-les-palestiniens",
-      "source": "RFI",
-      "publishedAt": "2026-12-07T22:44:09.000Z",
-      "summary": "Deux ONG réclament à Microsoft l'arrêt du stockage de données privées de Palestiniens dans des data centers en Irlande et aux Pays-Bas. Elles dénoncent, ce lundi 7 décembre, ce qu'elles qualifient de « complicité dans la politique d'apartheid d'Israël ».",
-      "image": "https://s.rfi.fr/media/display/7c4611f6-f27c-11f1-96a6-dbc46eed09f8/w:1024/p:16x9/AP25043626501451.jpg",
+      "title": "La crise de la RAM fait grimper les prix, mais ce MSI Stealth 16 AI+ avec RTX 5080 perd 950 €",
+      "url": "https://www.frandroid.com/bons-plans/3357335_la-crise-de-la-ram-fait-grimper-les-prix-mais-ce-msi-stealth-16-ai-avec-rtx-5080-perd-950-e",
+      "source": "Frandroid",
+      "publishedAt": "2026-12-08T15:09:43.000Z",
+      "summary": "Le MSI Stealth 16 AI+ B3WI-080FRY réunit une RTX 5080, un écran OLED 240 Hz et un châssis en aluminium de moins de 2 kg. Boulanger le propose à 3 999 euros au lieu de 4 949 euros.",
+      "image": "https://img.frandroid.com/images.frandroid.com/wp-content/uploads/2026/12/msi-stealth-16-ai-b3wi-080fr-2.jpg?resize=1200,675&key=266681b5",
       "category": "IA & Tech",
-      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/microsoft-a-nouveau-accuse-de-permettre-a-israel-de-surveiller-massiveme-c45b90b794.html"
+      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/la-crise-de-la-ram-fait-grimper-les-prix-mais-ce-msi-stealth-16-ai-avec--b26feaf6f5.html"
     },
     {
-      "title": "Chypre veut rejoindre le projet de «hub de retour» pour migrants au Rwanda porté par cinq pays européens",
-      "url": "https://www.rfi.fr/fr/europe/20261208-chypre-veut-rejoindre-le-projet-de-hub-de-retour-pour-migrants-au-rwanda-port%C3%A9-par-cinq-pays-europ%C3%A9ens",
-      "source": "RFI",
-      "publishedAt": "2026-12-08T04:00:51.000Z",
-      "summary": "Trois semaines après que cinq pays européens ont annoncé la création du tout premier centre de retour pour migrants expulsés d'Europe au Rwanda, un sixième État veut rejoindre le dispositif : Chypre. Nicosie a officiellement fait acte de candidature. Mais son entrée dans le groupe des pays participants n'est pas encore",
-      "image": "https://s.rfi.fr/media/display/84e01b10-f2bb-11f1-9e18-dbc46eed09f8/w:1024/p:16x9/AP26303556826162.jpg",
-      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/chypre-veut-rejoindre-le-projet-de-hub-de-retour-pour-migrants-au-rwanda-cc091a5614.html"
-    },
-    {
-      "title": "Allemagne: aux portes du pouvoir en Saxe-Anhalt, l'extrême droite défie le «cordon sanitaire» au parlement régional",
-      "url": "https://www.rfi.fr/fr/europe/20261208-allemagne-aux-portes-du-pouvoir-en-saxe-anhalt-l-extr%C3%AAme-droite-d%C3%A9fie-le-cordon-sanitaire-au-parlement-r%C3%A9gional",
-      "source": "RFI",
-      "publishedAt": "2026-12-08T03:28:26.000Z",
-      "summary": "Toute l'Allemagne a les yeux rivés sur Magdebourg, la capitale du petit Land de Saxe-Anhalt ce mardi 8 décembre 2026. Le parlement doit élire le chef du gouvernement de ce Land où l'extrême-droite a réalisé un score historique lors des élections régionales de septembre. Ulrich Siegmund, candidat du parti d'extrême droi",
-      "image": "https://s.rfi.fr/media/display/5cbe1206-f2af-11f1-988d-bb901a9e300d/w:1024/p:16x9/2026-12-07T142212Z-283248580-RC203PAOQNHC-RTRMADP-3-GERMANY-POLITICS-SAXONY-ANHALT.jpg",
-      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/allemagne-aux-portes-du-pouvoir-en-saxe-anhalt-l-extreme-droite-defie-le-5db0c21a33.html"
-    },
-    {
-      "title": "Procès Bolloré: un premier jour «mouvementé», la défense plaide la nullité de la procédure",
-      "url": "https://www.rfi.fr/fr/france/20261208-proc%C3%A8s-bollor%C3%A9-apr%C3%A8s-un-d%C3%A9marrage-mouvement%C3%A9-la-d%C3%A9fense-plaide-la-nullit%C3%A9-de-la-proc%C3%A9dure",
-      "source": "RFI",
-      "publishedAt": "2026-12-08T01:42:23.000Z",
-      "summary": "Le procès des affaires africaines de Vincent Bolloré et de deux anciens cadres de son groupe s'est ouvert ce lundi 7 décembre 2026 à Paris. Le milliardaire ultraconservateur comparait jusqu'au 17 décembre pour des soupçons de « corruption d'agent public », en l'occurence l'ancien président togolais Faure Gnassingbé. De",
-      "image": "https://s.rfi.fr/media/display/6439fd88-f2a5-11f1-866a-dbc46eed09f8/w:1024/p:16x9/AFP-20261207-D9QM6YY-v3-HighRes-FranceJusticeTrialPoliticsTransportCorruptionMe.jpg",
-      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/proces-bollore-un-premier-jour-mouvemente-la-defense-plaide-la-nullite-d-da3b68f665.html"
-    },
-    {
-      "title": "Présidentielle 2027: de l'hostilité à sa défense, les candidats répondent sur leurs relations avec la presse",
-      "url": "https://www.rfi.fr/fr/france/20261208-pr%C3%A9sidentielle-2027-de-l-hostilit%C3%A9-%C3%A0-sa-d%C3%A9fense-les-candidats-r%C3%A9pondent-sur-leurs-relations-avec-la-presse",
-      "source": "RFI",
-      "publishedAt": "2026-12-08T00:36:55.000Z",
-      "summary": "Comment les candidats qui aspirent à devenir président de la République en mai 2027 conçoivent-ils les relations avec la presse ? Sur fond d'attaques récurrentes contre les médias, huit candidats à la présidentielle ont passé lundi 7 décembre un grand oral devant l'Association de la presse présidentielle (APP), dont le",
-      "image": "https://s.rfi.fr/media/display/bbea91f4-f28d-11f1-9bc8-39135063a4e7/w:1024/p:16x9/AFP-20261207-D9PQ37Z-v1-HighRes-France2027PoliticsElection.jpg",
-      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/presidentielle-2027-de-l-hostilite-a-sa-defense-les-candidats-repondent--c2e5e9cd2c.html"
-    },
-    {
-      "title": "L'Allemagne va fournir des renseignements à l'Ukraine pour mieux frapper les cibles militaires en Russie",
-      "url": "https://www.rfi.fr/fr/europe/20261208-l-allemagne-va-fournir-des-renseignements-%C3%A0-l-ukraine-pour-mieux-frapper-les-cibles-militaires-en-russie",
-      "source": "RFI",
-      "publishedAt": "2026-12-08T00:13:21.000Z",
-      "summary": "L'Allemagne s'apprête à franchir un nouveau cap dans son soutien à l'Ukraine. Selon une enquête de la chaîne de télévision régionale WDR, Berlin envisage de fournir à Kiev des renseignements pour frapper des cibles militaires directement sur le territoire russe. Un changement de doctrine rendu possible par une réforme ",
-      "image": "https://s.rfi.fr/media/display/41447358-f296-11f1-be6f-39135063a4e7/w:1024/p:16x9/AP26286509959367.jpg",
-      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/l-allemagne-va-fournir-des-renseignements-a-l-ukraine-pour-mieux-frapper-8d4935c31e.html"
-    },
-    {
-      "title": "Syrie : 2 ans après Assad, qu'est-ce qui a vraiment changé ?",
-      "url": "https://www.france24.com/fr/%C3%A9missions/les-cl%C3%A9s-de-l-info/20261207-syrie-2-ans-apr%C3%A8s-assad-qu-est-ce-qui-a-vraiment-chang%C3%A9",
+      "title": "🔴 PLFSS : le gouvernement engage, par un 49.3, sa responsabilité sur la première partie du projet de loi",
+      "url": "https://www.france24.com/fr/france/20261208-france-premier-49-3-attendu-assemblee-nationale-sur-budget-securite-sociale",
       "source": "France 24",
-      "publishedAt": "2026-12-07T23:37:14.000Z",
-      "summary": "Le 8 décembre 2024, après treize ans de guerre civile, une coalition de groupes armés entre dans la capitale, Damas. Le président Assad fuit alors en Russie. L’homme qui a mené l’offensive, Ahmed al-Charaa, devient quelques semaines plus tard président de transition. Depuis, son gouvernement a repris la main sur une pl",
-      "image": "https://s.france24.com/media/display/c8881d20-f295-11f1-ac84-6f4f4903fd92/w:1024/p:16x9/DL00026484-VOD-00064244-CS2340.jpg",
-      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/syrie-2-ans-apres-assad-qu-est-ce-qui-a-vraiment-change-375aba3ae0.html"
+      "publishedAt": "2026-12-08T15:47:23.000Z",
+      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/plfss-le-gouvernement-engage-par-un-49-3-sa-responsabilite-sur-la-premie-212e902670.html"
     },
     {
-      "title": "Le Royaume-Uni privera les moins de 16 ans de réseaux sociaux dès le 26 mai 2027",
-      "url": "https://www.france24.com/fr/europe/20261207-royaume-uni-privera-adolescents-moins-de-16-ans-reseaux-sociaux-26-mai-2027",
+      "title": "Législatives au Cameroun : quel avenir pour le MRC ?",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20261208-l%C3%A9gislatives-au-cameroun-quel-avenir-pour-le-mrc",
       "source": "France 24",
-      "publishedAt": "2026-12-07T23:35:35.000Z",
-      "summary": "Les réseaux sociaux qui proposent \"un fil infini\" ou des fonctionnalités \"persuasives\" incitant à rester connecté seront interdits aux moins de 16 ans à partir du 26 mai 2027, a annoncé lundi le gouvernement britannique. Les plateformes devront mettre en place \"des contrôles d'âge hautement efficaces\" sous peine de lou",
-      "image": "https://s.france24.com/media/display/c58d3e84-f295-11f1-9e7f-7347ce762d59/w:1024/p:16x9/AP26341456370923.jpg",
-      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/le-royaume-uni-privera-les-moins-de-16-ans-de-reseaux-sociaux-des-le-26--0503bc8055.html"
+      "publishedAt": "2026-12-08T15:24:40.000Z",
+      "summary": "Au Cameroun, la publication des listes de candidats retenus pour les élections législatives est en cours. L’un des principaux enjeux est de savoir si les candidats liés au MRC pourront participer au scrutin, dans un contexte politique très suivi à Yaoundé. Les précisions de notre correspondant Marcel Amoko.",
+      "image": "https://s.france24.com/media/display/25a9e1c2-f319-11f1-86f6-bb901a9e300d/w:1024/p:16x9/FR-20261208-153444-153632-CS.jpg",
+      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/legislatives-au-cameroun-quel-avenir-pour-le-mrc-c605bcf455.html"
     },
     {
-      "title": "La Corée du Nord lance une application pour le financement participatif des navires de guerre",
-      "url": "https://www.rfi.fr/fr/asie-pacifique/20261207-la-cor%C3%A9e-du-nord-lance-une-application-pour-le-financement-participatif-des-navires-de-guerre",
-      "source": "RFI",
-      "publishedAt": "2026-12-07T23:29:45.000Z",
-      "summary": "La Corée du Nord se lance dans le crowdfunding pour financer son armement. Selon l'agence de presse sud-coréenne Yonhap, une application mobile de dons permettrait désormais à la population nord-coréenne de contribuer à la construction de navires de guerre, sur fond d'ambition militaire navale du dirigeant Kim Jong-un.",
-      "image": "https://s.rfi.fr/media/display/704d0864-f295-11f1-9cbc-6f4f4903fd92/w:1024/p:16x9/2026-11-11T223822Z-1970366717-RC2XLOA033VU-RTRMADP-3-NORTHKOREA-MILITARY-NAVY.jpg",
-      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/la-coree-du-nord-lance-une-application-pour-le-financement-participatif--f7441e9154.html"
+      "title": "Au Nigeria, les violences dans l’État de Plateau relancent le débat sur l’insécurité",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20261208-au-nigeria-les-violences-dans-l-%C3%A9tat-de-plateau-relancent-le-d%C3%A9bat-sur-l-ins%C3%A9curit%C3%A9",
+      "source": "France 24",
+      "publishedAt": "2026-12-08T15:21:41.000Z",
+      "summary": "Au centre du Nigeria, plusieurs villages de l’État de Plateau ont été attaqués par des hommes armés à la fin de la semaine dernière, poussant des milliers d’habitants à fuir. À l’approche de l’élection présidentielle prévue en janvier, l’insécurité s’impose comme l’un des thèmes majeurs de la campagne. Récit de Ludovic",
+      "image": "https://s.france24.com/media/display/5755bfbc-f318-11f1-8de1-bb901a9e300d/w:1024/p:16x9/FR-20261208-153256-153443-CS.jpg",
+      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/au-nigeria-les-violences-dans-l-etat-de-plateau-relancent-le-debat-sur-l-e9da12ce40.html"
     },
     {
-      "title": "«On n'acceptera des miettes»: les étudiants mobilisés à Nanterre s'indignent face aux annonces du gouvernement",
-      "url": "https://www.rfi.fr/fr/podcasts/reportage-france/20261207-on-n-acceptera-des-miettes-les-%C3%A9tudiants-mobilis%C3%A9s-%C3%A0-nanterre-s-indignent-face-aux-annonces-du-gouvernement",
+      "title": "En Israël, Eisenkot courtise les ultra-orthodoxes sur la question de la conscription",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20261208-en-isra%C3%ABl-eisenkot-courtise-les-ultra-orthodoxes-sur-la-question-de-la-conscription",
+      "source": "France 24",
+      "publishedAt": "2026-12-08T15:19:04.000Z",
+      "summary": "Pour tenter de former son gouvernement, Gadi Eisenkot négocie depuis plusieurs semaines avec le Judaïsme unifié de la Torah, parti ultra-orthodoxe qui détient sept sièges à la Knesset. Au cœur des tractations, la question sensible de l’exemption du service militaire pour les ultra-orthodoxes, alors que les besoins de l",
+      "image": "https://s.france24.com/media/display/20362c5c-f317-11f1-9140-bb901a9e300d/w:1024/p:16x9/FR-20261208-151955-152138-CS.jpg",
+      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/en-israel-eisenkot-courtise-les-ultra-orthodoxes-sur-la-question-de-la-c-6b77af6713.html"
+    },
+    {
+      "title": "L’AfD prend la tête de la Saxe-Anhalt, une première dans l’Allemagne d’après-guerre",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20261208-l-afd-prend-la-t%C3%AAte-de-la-saxe-anhalt-une-premi%C3%A8re-dans-l-allemagne-d-apr%C3%A8s-guerre",
+      "source": "France 24",
+      "publishedAt": "2026-12-08T15:12:42.000Z",
+      "summary": "Un peu plus de trois mois après la victoire de l’AfD aux élections régionales, Ulrich Siegmund a été élu mardi ministre-président de Saxe-Anhalt au second tour par le Parlement régional. C’est la première fois depuis la fondation de la République fédérale d’Allemagne en 1949 qu’un responsable d’extrême droite prend la ",
+      "image": "https://s.france24.com/media/display/8880291e-f319-11f1-9526-6f4f4903fd92/w:1024/p:16x9/AP26342520991806.jpg",
+      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/l-afd-prend-la-tete-de-la-saxe-anhalt-une-premiere-dans-l-allemagne-d-ap-f9e954e0d4.html"
+    },
+    {
+      "title": "Guinée-Bissau : l'ex-président Embalo candidat ? \"Absolument et je vais gagner au premier tour\"",
+      "url": "https://www.france24.com/fr/%C3%A9missions/en-t%C3%AAte-%C3%A0-t%C3%AAte/20261208-guin%C3%A9e-bissau-l-ex-pr%C3%A9sident-embalo-candidat-absolument-et-je-vais-gagner-au-premier-tour",
+      "source": "France 24",
+      "publishedAt": "2026-12-08T15:08:03.000Z",
+      "summary": "Dans un entretien exclusif accordé à France 24, l'ex-président de Guinée-Bissau, Umaro Sissoco Embalo, renversé par une junte il y a un an, se dit candidat à la présidentielle de 2028, qu'il compte \"gagner au premier tour\". Il dément avoir orchestré un \"faux coup d'État\" pour mieux revenir. \"Si je pouvais le faire, je ",
+      "image": "https://s.france24.com/media/display/c8903f7e-f30c-11f1-95de-39135063a4e7/w:1024/p:16x9/FR-NW-PKG-CLEAN-EN-TETE-A-TETE-Umaro-Sissoco-Embal%C3%B3-AUBIN-Sophian.jpg",
+      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/guinee-bissau-l-ex-president-embalo-candidat-absolument-et-je-vais-gagne-b199ed1bef.html"
+    },
+    {
+      "title": "États-Unis : la députée Alexandria Ocasio-Cortez annonce sa candidature au Sénat en 2028",
+      "url": "https://www.france24.com/fr/am%C3%A9riques/20261208-%C3%A9tats-unis-la-d%C3%A9put%C3%A9e-alexandria-ocasio-cortez-annonce-sa-candidature-au-s%C3%A9nat-en-2028",
+      "source": "France 24",
+      "publishedAt": "2026-12-08T14:40:25.000Z",
+      "summary": "Figure majeure de la gauche américaine, ancienne serveuse devenue députée, Alexandria Ocasio-Cortez a annoncé mardi sa candidature pour un poste au Sénat en 2028. Elle met ainsi fin à des rumeurs qui lui prêtaient une ambition présidentielle dès cette année-là.",
+      "image": "https://s.france24.com/media/display/d9e3b714-f312-11f1-9560-7347ce762d59/w:1024/p:16x9/2026-11-18T151221Z-1307651146-RC2DQOA6EGA5-RTRMADP-3-USA-CONGRESS-DEMOCRATS.jpg",
+      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/etats-unis-la-deputee-alexandria-ocasio-cortez-annonce-sa-candidature-au-1c023598f3.html"
+    },
+    {
+      "title": "Derrière l'image : une directive européenne pour protéger les coursiers",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20261208-derri%C3%A8re-l-image-une-directive-europ%C3%A9enne-pour-prot%C3%A9ger-les-coursiers",
+      "source": "France 24",
+      "publishedAt": "2026-12-08T14:10:20.000Z",
+      "summary": "Précarité, temps de travail excessif, épuisement : partout en Europe, les livreurs à vélo travaillant pour des plateformes comme Uber Eats, Deliveroo ou Glovo restent particulièrement vulnérables. Une directive européenne doit mieux encadrer leurs conditions de travail et renforcer leur protection sociale. Décryptage a",
+      "image": "https://s.france24.com/media/display/03f8a210-f310-11f1-a841-39135063a4e7/w:1024/p:16x9/FR-20261208-143006-144444-CS.jpg",
+      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/derriere-l-image-une-directive-europeenne-pour-proteger-les-coursiers-653fe51eeb.html"
+    },
+    {
+      "title": "Au Gabon, le parti d’Oligui Nguema consolide sa place avant les prochaines élections",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20261208-au-gabon-le-parti-d-oligui-nguema-consolide-sa-place-avant-les-prochaines-%C3%A9lections",
+      "source": "France 24",
+      "publishedAt": "2026-12-08T14:07:49.000Z",
+      "summary": "L’Union démocratique des bâtisseurs, le parti du président Brice Clotaire Oligui Nguema, a achevé son premier congrès au Gabon. Le chef de l’État a annoncé une vaste campagne d’adhésion à partir du début de l’année 2027, après l’absorption ou la fusion d’une dizaine de formations politiques en l’espace de quinze jours.",
+      "image": "https://s.france24.com/media/display/dc79420a-f30d-11f1-95d3-7347ce762d59/w:1024/p:16x9/FR-20261207-224901-225035-CS.jpg",
+      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/au-gabon-le-parti-d-oligui-nguema-consolide-sa-place-avant-les-prochaine-2b3b68b30d.html"
+    },
+    {
+      "title": "Pour répondre au pari d’un Youtuber, Elon Musk accélère le lancement du Cybercab",
+      "url": "https://www.01net.com/actualites/pour-repondre-au-pari-dun-youtuber-elon-musk-accelere-le-lancement-du-cybercab.html",
+      "source": "01net",
+      "publishedAt": "2026-12-08T14:02:48.000Z",
+      "summary": "Les premiers Cybercab sortent en partie pour tenir un pari entre Elon Musk et un vidéaste américain. Le contrat de vente laisse l'assurance, et tout le reste, à la charge de l'acheteur.",
+      "image": "https://www.01net.com/app/uploads/2026/11/tesla-cybercab-2-1344x896.jpg",
+      "category": "IA & Tech",
+      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/pour-repondre-au-pari-d-un-youtuber-elon-musk-accelere-le-lancement-du-c-ea9730be3d.html"
+    },
+    {
+      "title": "Budget de la Sécurité sociale : Lecornu se prépare à engager le gouvernement avec le 49.3",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20261208-budget-de-la-s%C3%A9curit%C3%A9-sociale-lecornu-se-pr%C3%A9pare-%C3%A0-engager-le-gouvernement-avec-le-49-3",
+      "source": "France 24",
+      "publishedAt": "2026-12-08T14:02:21.000Z",
+      "summary": "Faute d'accord en commission mixte paritaire, le gouvernement se prépare à recourir à l'article 49.3 pour faire adopter le budget de la Sécurité sociale sans vote. Au total, sept recours au 49.3 pourraient être nécessaires pour adopter les deux budgets, celui de l'État et celui de la Sécurité sociale, avec à chaque foi",
+      "image": "https://s.france24.com/media/display/3704de10-f30d-11f1-bac7-7347ce762d59/w:1024/p:16x9/FR-20261208-140828-141125-CS.jpg",
+      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/budget-de-la-securite-sociale-lecornu-se-prepare-a-engager-le-gouverneme-eb85acb893.html"
+    },
+    {
+      "title": "Syrie : quel bilan pour la reconstruction économique et sociale ?",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20261208-syrie-quel-bilan-pour-la-reconstruction-%C3%A9conomique-et-sociale",
+      "source": "France 24",
+      "publishedAt": "2026-12-08T14:00:22.000Z",
+      "summary": "Deux ans après la chute du régime de Bachar al-Assad, la Syrie reste confrontée à une reconstruction économique et sociale particulièrement difficile. Les attentes suscitées par le changement de pouvoir ont-elles commencé à se concrétiser ? Quel bilan dresser de la situation du pays, entre infrastructures détruites, éc",
+      "image": "https://s.france24.com/media/display/75d5f8a2-f30f-11f1-a9f3-6f4f4903fd92/w:1024/p:16x9/capture-f7f8bb63.jpg",
+      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/syrie-quel-bilan-pour-la-reconstruction-economique-et-sociale-0a1d41e4a7.html"
+    },
+    {
+      "title": "N26 (2026) : la néobanque allemande est-elle toujours une valeur sûre ? Notre avis",
+      "url": "https://www.frandroid.com/services/banque-en-ligne/701298_n26-2026-la-neobanque-allemande-est-elle-toujours-une-valeur-sure-notre-avis",
+      "source": "Frandroid",
+      "publishedAt": "2026-12-08T13:47:08.000Z",
+      "summary": "Faisant partie des premières néobanques d’Europe, N26 a connu ces dernières années un succès fulgurant en bousculant les habitudes de millions d’usagers et détient sa propre licence bancaire depuis 2016. Elle dispose de nombreux avantages par rapport aux banques traditionnelles. Voici notre avis complet.",
+      "image": "https://img.frandroid.com/images.frandroid.com/wp-content/uploads/2024/07/avis-n26.jpg?resize=1200,675&key=f4e116af",
+      "category": "IA & Tech",
+      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/n26-2026-la-neobanque-allemande-est-elle-toujours-une-valeur-sure-notre--b8191a2676.html"
+    },
+    {
+      "title": "États-Unis: en cas de «shutdown», Donald Trump menace de retirer des troupes américaines d'Europe et d'Asie",
+      "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261208-%C3%A9tats-unis-en-cas-de-shutdown-donald-trump-menace-de-retirer-des-troupes-am%C3%A9ricaines-d-europe-et-d-asie",
       "source": "RFI",
-      "publishedAt": "2026-12-07T23:16:52.000Z",
-      "summary": "Après deux mois et demi de mobilisation lycéenne et étudiante, le Premier ministre français a tenté lundi 7 décembre de répondre à la colère de la jeunesse lors d’une conférence de presse. Parmi les annonces de Sébastien Lecornu : 2 milliards d’euros de crédits supplémentaires pour l’enseignement supérieur et l’éducati",
-      "image": "https://s.rfi.fr/media/display/bdc795e0-f287-11f1-9c74-7347ce762d59/w:1024/p:16x9/AFP-20261207-D9QW3P3-v1-HighRes-FrancePoliticsGovernmentEducation.jpg",
-      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/on-n-acceptera-des-miettes-les-etudiants-mobilises-a-nanterre-s-indignen-66e271d270.html"
+      "publishedAt": "2026-12-08T13:40:08.000Z",
+      "summary": "Aux États-Unis, le gouvernement aura-t-il un budget à Noël ? Le Congrès a jusqu’au vendredi 11 décembre pour trouver un accord sur le financement de l’administration fédérale, et notamment du département de la Défense. Mais les démocrates, forts de leur victoire lors des élections de mi-mandat, se montrent fermes dans ",
+      "image": "https://s.rfi.fr/media/display/8a4eeb72-ea8b-11f1-b230-f9cf020caef6/w:1024/p:16x9/AP26331143416527.jpg",
+      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/etats-unis-en-cas-de-shutdown-donald-trump-menace-de-retirer-des-troupes-aa629dcf95.html"
+    },
+    {
+      "title": "Présidentielle 2027 : peut-on se fier à l’IA pour s’informer sur le programme des candidats ?",
+      "url": "https://www.france24.com/fr/france/20261208-pr%C3%A9sidentielle-2027-peut-on-se-fier-%C3%A0-ia-pour-informer-programme-candidats-chatbot",
+      "source": "France 24",
+      "publishedAt": "2026-12-08T13:27:07.000Z",
+      "summary": "Les robots conversationnels, comme ChatGPT ou Perplexity, sont de plus en plus utilisés par les Français pour s'informer et la tentation est forte de les interroger sur les programmes des candidats à l'élection présidentielle de 2027. Mais plusieurs études soulignent des biais dans les réponses des chatbots.",
+      "image": "https://s.france24.com/media/display/b84ee86a-f305-11f1-876b-6f4f4903fd92/w:1024/p:16x9/main-presidentielle-programmes-IA-v2.png",
+      "category": "IA & Tech",
+      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/presidentielle-2027-peut-on-se-fier-a-l-ia-pour-s-informer-sur-le-progra-d929ebc4d3.html"
+    },
+    {
+      "title": "L’AfD prend la tête de la Saxe-Anhalt, une première pour l'extrême droite depuis 1945",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20261208-l-afd-prend-la-t%C3%AAte-de-la-saxe-anhalt-une-premi%C3%A8re-pour-l-extr%C3%AAme-droite-depuis-1945",
+      "source": "France 24",
+      "publishedAt": "2026-12-08T13:23:40.000Z",
+      "summary": "Ulrich Siegmund a été élu ministre-président de Saxe-Anhalt au second tour avec 44 voix sur 83, faisant de l’AfD le premier parti d’extrême droite à diriger un Land allemand depuis la Seconde Guerre mondiale. Le vote, à bulletin secret, montre que cinq élus extérieurs à l’AfD lui ont apporté leur soutien. Les précision",
+      "image": "https://s.france24.com/media/display/30cff238-f307-11f1-8231-6f4f4903fd92/w:1024/p:16x9/e4310b159a42df1f0d0fcb4cb21473d4e3b2cafc.jpg",
+      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/l-afd-prend-la-tete-de-la-saxe-anhalt-une-premiere-pour-l-extreme-droite-58c780f4b1.html"
     }
   ]
 }
