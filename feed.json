@@ -1,170 +1,104 @@
 {
-  "updatedAt": "2026-12-08T15:58:04.435Z",
+  "updatedAt": "2026-12-09T01:40:07.321Z",
   "items": [
     {
-      "title": "Votre vieille GeForce pourrait revivre grâce à ce pilote open source",
-      "url": "https://www.01net.com/actualites/votre-vieille-geforce-pourrait-un-jour-revivre-grace-a-ce-pilote-open-source.html",
-      "source": "01net",
-      "publishedAt": "2026-12-08T15:48:38.000Z",
-      "summary": "Après une première version pour Linux, les créateurs de nvdriver préparent un pilote open source pour les cartes graphiques Nvidia sous Windows, sans les restrictions logicielles du constructeur. Le projet n'en est toutefois qu'à ses débuts.",
-      "image": "https://www.01net.com/app/uploads/2025/12/test-MSI-GeForce-RTX5070Ti-Ventus-3X-OC-1344x896.jpg",
-      "category": "IA & Tech",
-      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/votre-vieille-geforce-pourrait-revivre-grace-a-ce-pilote-open-source-c002101577.html"
-    },
-    {
-      "title": "La crise de la RAM fait grimper les prix, mais ce MSI Stealth 16 AI+ avec RTX 5080 perd 950 €",
-      "url": "https://www.frandroid.com/bons-plans/3357335_la-crise-de-la-ram-fait-grimper-les-prix-mais-ce-msi-stealth-16-ai-avec-rtx-5080-perd-950-e",
-      "source": "Frandroid",
-      "publishedAt": "2026-12-08T15:09:43.000Z",
-      "summary": "Le MSI Stealth 16 AI+ B3WI-080FRY réunit une RTX 5080, un écran OLED 240 Hz et un châssis en aluminium de moins de 2 kg. Boulanger le propose à 3 999 euros au lieu de 4 949 euros.",
-      "image": "https://img.frandroid.com/images.frandroid.com/wp-content/uploads/2026/12/msi-stealth-16-ai-b3wi-080fr-2.jpg?resize=1200,675&key=266681b5",
-      "category": "IA & Tech",
-      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/la-crise-de-la-ram-fait-grimper-les-prix-mais-ce-msi-stealth-16-ai-avec--b26feaf6f5.html"
-    },
-    {
-      "title": "🔴 PLFSS : le gouvernement engage, par un 49.3, sa responsabilité sur la première partie du projet de loi",
-      "url": "https://www.france24.com/fr/france/20261208-france-premier-49-3-attendu-assemblee-nationale-sur-budget-securite-sociale",
+      "title": "L'Afghanistan dit avoir lancé des frappes aériennes de représailles sur le Pakistan",
+      "url": "https://www.france24.com/fr/asie-pacifique/20261208-afghanistan-lance-frappes-aeriennes-sur-pakistan-defense-represailles-renseignements",
       "source": "France 24",
-      "publishedAt": "2026-12-08T15:47:23.000Z",
-      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/plfss-le-gouvernement-engage-par-un-49-3-sa-responsabilite-sur-la-premie-212e902670.html"
+      "publishedAt": "2026-12-08T23:52:24.000Z",
+      "summary": "Le ministère afghan de la Défense a annoncé mercredi avoir mené des frappes aériennes contre le Pakistan, \"en représailles au bombardement brutal de la province afghane de Nimroz\". L'attaque a ciblé un site lié aux services de renseignement pakistanais et des installations militaires, faisant plusieurs morts et blessés",
+      "image": "https://s.france24.com/media/display/62755fb6-f362-11f1-8346-39135063a4e7/w:1024/p:16x9/2026-12-08T103832Z-346502658-RC2M3PA57BAT-RTRMADP-3-AFGHANISTAN-PAKISTAN.jpg",
+      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/l-afghanistan-dit-avoir-lance-des-frappes-aeriennes-de-represailles-sur--d3babdf2cd.html"
     },
     {
-      "title": "Législatives au Cameroun : quel avenir pour le MRC ?",
-      "url": "https://www.france24.com/fr/vid%C3%A9o/20261208-l%C3%A9gislatives-au-cameroun-quel-avenir-pour-le-mrc",
-      "source": "France 24",
-      "publishedAt": "2026-12-08T15:24:40.000Z",
-      "summary": "Au Cameroun, la publication des listes de candidats retenus pour les élections législatives est en cours. L’un des principaux enjeux est de savoir si les candidats liés au MRC pourront participer au scrutin, dans un contexte politique très suivi à Yaoundé. Les précisions de notre correspondant Marcel Amoko.",
-      "image": "https://s.france24.com/media/display/25a9e1c2-f319-11f1-86f6-bb901a9e300d/w:1024/p:16x9/FR-20261208-153444-153632-CS.jpg",
-      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/legislatives-au-cameroun-quel-avenir-pour-le-mrc-c605bcf455.html"
-    },
-    {
-      "title": "Au Nigeria, les violences dans l’État de Plateau relancent le débat sur l’insécurité",
-      "url": "https://www.france24.com/fr/vid%C3%A9o/20261208-au-nigeria-les-violences-dans-l-%C3%A9tat-de-plateau-relancent-le-d%C3%A9bat-sur-l-ins%C3%A9curit%C3%A9",
-      "source": "France 24",
-      "publishedAt": "2026-12-08T15:21:41.000Z",
-      "summary": "Au centre du Nigeria, plusieurs villages de l’État de Plateau ont été attaqués par des hommes armés à la fin de la semaine dernière, poussant des milliers d’habitants à fuir. À l’approche de l’élection présidentielle prévue en janvier, l’insécurité s’impose comme l’un des thèmes majeurs de la campagne. Récit de Ludovic",
-      "image": "https://s.france24.com/media/display/5755bfbc-f318-11f1-8de1-bb901a9e300d/w:1024/p:16x9/FR-20261208-153256-153443-CS.jpg",
-      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/au-nigeria-les-violences-dans-l-etat-de-plateau-relancent-le-debat-sur-l-e9da12ce40.html"
-    },
-    {
-      "title": "En Israël, Eisenkot courtise les ultra-orthodoxes sur la question de la conscription",
-      "url": "https://www.france24.com/fr/vid%C3%A9o/20261208-en-isra%C3%ABl-eisenkot-courtise-les-ultra-orthodoxes-sur-la-question-de-la-conscription",
-      "source": "France 24",
-      "publishedAt": "2026-12-08T15:19:04.000Z",
-      "summary": "Pour tenter de former son gouvernement, Gadi Eisenkot négocie depuis plusieurs semaines avec le Judaïsme unifié de la Torah, parti ultra-orthodoxe qui détient sept sièges à la Knesset. Au cœur des tractations, la question sensible de l’exemption du service militaire pour les ultra-orthodoxes, alors que les besoins de l",
-      "image": "https://s.france24.com/media/display/20362c5c-f317-11f1-9140-bb901a9e300d/w:1024/p:16x9/FR-20261208-151955-152138-CS.jpg",
-      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/en-israel-eisenkot-courtise-les-ultra-orthodoxes-sur-la-question-de-la-c-6b77af6713.html"
-    },
-    {
-      "title": "L’AfD prend la tête de la Saxe-Anhalt, une première dans l’Allemagne d’après-guerre",
-      "url": "https://www.france24.com/fr/vid%C3%A9o/20261208-l-afd-prend-la-t%C3%AAte-de-la-saxe-anhalt-une-premi%C3%A8re-dans-l-allemagne-d-apr%C3%A8s-guerre",
-      "source": "France 24",
-      "publishedAt": "2026-12-08T15:12:42.000Z",
-      "summary": "Un peu plus de trois mois après la victoire de l’AfD aux élections régionales, Ulrich Siegmund a été élu mardi ministre-président de Saxe-Anhalt au second tour par le Parlement régional. C’est la première fois depuis la fondation de la République fédérale d’Allemagne en 1949 qu’un responsable d’extrême droite prend la ",
-      "image": "https://s.france24.com/media/display/8880291e-f319-11f1-9526-6f4f4903fd92/w:1024/p:16x9/AP26342520991806.jpg",
-      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/l-afd-prend-la-tete-de-la-saxe-anhalt-une-premiere-dans-l-allemagne-d-ap-f9e954e0d4.html"
-    },
-    {
-      "title": "Guinée-Bissau : l'ex-président Embalo candidat ? \"Absolument et je vais gagner au premier tour\"",
-      "url": "https://www.france24.com/fr/%C3%A9missions/en-t%C3%AAte-%C3%A0-t%C3%AAte/20261208-guin%C3%A9e-bissau-l-ex-pr%C3%A9sident-embalo-candidat-absolument-et-je-vais-gagner-au-premier-tour",
-      "source": "France 24",
-      "publishedAt": "2026-12-08T15:08:03.000Z",
-      "summary": "Dans un entretien exclusif accordé à France 24, l'ex-président de Guinée-Bissau, Umaro Sissoco Embalo, renversé par une junte il y a un an, se dit candidat à la présidentielle de 2028, qu'il compte \"gagner au premier tour\". Il dément avoir orchestré un \"faux coup d'État\" pour mieux revenir. \"Si je pouvais le faire, je ",
-      "image": "https://s.france24.com/media/display/c8903f7e-f30c-11f1-95de-39135063a4e7/w:1024/p:16x9/FR-NW-PKG-CLEAN-EN-TETE-A-TETE-Umaro-Sissoco-Embal%C3%B3-AUBIN-Sophian.jpg",
-      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/guinee-bissau-l-ex-president-embalo-candidat-absolument-et-je-vais-gagne-b199ed1bef.html"
-    },
-    {
-      "title": "États-Unis : la députée Alexandria Ocasio-Cortez annonce sa candidature au Sénat en 2028",
-      "url": "https://www.france24.com/fr/am%C3%A9riques/20261208-%C3%A9tats-unis-la-d%C3%A9put%C3%A9e-alexandria-ocasio-cortez-annonce-sa-candidature-au-s%C3%A9nat-en-2028",
-      "source": "France 24",
-      "publishedAt": "2026-12-08T14:40:25.000Z",
-      "summary": "Figure majeure de la gauche américaine, ancienne serveuse devenue députée, Alexandria Ocasio-Cortez a annoncé mardi sa candidature pour un poste au Sénat en 2028. Elle met ainsi fin à des rumeurs qui lui prêtaient une ambition présidentielle dès cette année-là.",
-      "image": "https://s.france24.com/media/display/d9e3b714-f312-11f1-9560-7347ce762d59/w:1024/p:16x9/2026-11-18T151221Z-1307651146-RC2DQOA6EGA5-RTRMADP-3-USA-CONGRESS-DEMOCRATS.jpg",
-      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/etats-unis-la-deputee-alexandria-ocasio-cortez-annonce-sa-candidature-au-1c023598f3.html"
-    },
-    {
-      "title": "Derrière l'image : une directive européenne pour protéger les coursiers",
-      "url": "https://www.france24.com/fr/vid%C3%A9o/20261208-derri%C3%A8re-l-image-une-directive-europ%C3%A9enne-pour-prot%C3%A9ger-les-coursiers",
-      "source": "France 24",
-      "publishedAt": "2026-12-08T14:10:20.000Z",
-      "summary": "Précarité, temps de travail excessif, épuisement : partout en Europe, les livreurs à vélo travaillant pour des plateformes comme Uber Eats, Deliveroo ou Glovo restent particulièrement vulnérables. Une directive européenne doit mieux encadrer leurs conditions de travail et renforcer leur protection sociale. Décryptage a",
-      "image": "https://s.france24.com/media/display/03f8a210-f310-11f1-a841-39135063a4e7/w:1024/p:16x9/FR-20261208-143006-144444-CS.jpg",
-      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/derriere-l-image-une-directive-europeenne-pour-proteger-les-coursiers-653fe51eeb.html"
-    },
-    {
-      "title": "Au Gabon, le parti d’Oligui Nguema consolide sa place avant les prochaines élections",
-      "url": "https://www.france24.com/fr/vid%C3%A9o/20261208-au-gabon-le-parti-d-oligui-nguema-consolide-sa-place-avant-les-prochaines-%C3%A9lections",
-      "source": "France 24",
-      "publishedAt": "2026-12-08T14:07:49.000Z",
-      "summary": "L’Union démocratique des bâtisseurs, le parti du président Brice Clotaire Oligui Nguema, a achevé son premier congrès au Gabon. Le chef de l’État a annoncé une vaste campagne d’adhésion à partir du début de l’année 2027, après l’absorption ou la fusion d’une dizaine de formations politiques en l’espace de quinze jours.",
-      "image": "https://s.france24.com/media/display/dc79420a-f30d-11f1-95d3-7347ce762d59/w:1024/p:16x9/FR-20261207-224901-225035-CS.jpg",
-      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/au-gabon-le-parti-d-oligui-nguema-consolide-sa-place-avant-les-prochaine-2b3b68b30d.html"
-    },
-    {
-      "title": "Pour répondre au pari d’un Youtuber, Elon Musk accélère le lancement du Cybercab",
-      "url": "https://www.01net.com/actualites/pour-repondre-au-pari-dun-youtuber-elon-musk-accelere-le-lancement-du-cybercab.html",
-      "source": "01net",
-      "publishedAt": "2026-12-08T14:02:48.000Z",
-      "summary": "Les premiers Cybercab sortent en partie pour tenir un pari entre Elon Musk et un vidéaste américain. Le contrat de vente laisse l'assurance, et tout le reste, à la charge de l'acheteur.",
-      "image": "https://www.01net.com/app/uploads/2026/11/tesla-cybercab-2-1344x896.jpg",
-      "category": "IA & Tech",
-      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/pour-repondre-au-pari-d-un-youtuber-elon-musk-accelere-le-lancement-du-c-ea9730be3d.html"
-    },
-    {
-      "title": "Budget de la Sécurité sociale : Lecornu se prépare à engager le gouvernement avec le 49.3",
-      "url": "https://www.france24.com/fr/vid%C3%A9o/20261208-budget-de-la-s%C3%A9curit%C3%A9-sociale-lecornu-se-pr%C3%A9pare-%C3%A0-engager-le-gouvernement-avec-le-49-3",
-      "source": "France 24",
-      "publishedAt": "2026-12-08T14:02:21.000Z",
-      "summary": "Faute d'accord en commission mixte paritaire, le gouvernement se prépare à recourir à l'article 49.3 pour faire adopter le budget de la Sécurité sociale sans vote. Au total, sept recours au 49.3 pourraient être nécessaires pour adopter les deux budgets, celui de l'État et celui de la Sécurité sociale, avec à chaque foi",
-      "image": "https://s.france24.com/media/display/3704de10-f30d-11f1-bac7-7347ce762d59/w:1024/p:16x9/FR-20261208-140828-141125-CS.jpg",
-      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/budget-de-la-securite-sociale-lecornu-se-prepare-a-engager-le-gouverneme-eb85acb893.html"
-    },
-    {
-      "title": "Syrie : quel bilan pour la reconstruction économique et sociale ?",
-      "url": "https://www.france24.com/fr/vid%C3%A9o/20261208-syrie-quel-bilan-pour-la-reconstruction-%C3%A9conomique-et-sociale",
-      "source": "France 24",
-      "publishedAt": "2026-12-08T14:00:22.000Z",
-      "summary": "Deux ans après la chute du régime de Bachar al-Assad, la Syrie reste confrontée à une reconstruction économique et sociale particulièrement difficile. Les attentes suscitées par le changement de pouvoir ont-elles commencé à se concrétiser ? Quel bilan dresser de la situation du pays, entre infrastructures détruites, éc",
-      "image": "https://s.france24.com/media/display/75d5f8a2-f30f-11f1-a9f3-6f4f4903fd92/w:1024/p:16x9/capture-f7f8bb63.jpg",
-      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/syrie-quel-bilan-pour-la-reconstruction-economique-et-sociale-0a1d41e4a7.html"
-    },
-    {
-      "title": "N26 (2026) : la néobanque allemande est-elle toujours une valeur sûre ? Notre avis",
-      "url": "https://www.frandroid.com/services/banque-en-ligne/701298_n26-2026-la-neobanque-allemande-est-elle-toujours-une-valeur-sure-notre-avis",
-      "source": "Frandroid",
-      "publishedAt": "2026-12-08T13:47:08.000Z",
-      "summary": "Faisant partie des premières néobanques d’Europe, N26 a connu ces dernières années un succès fulgurant en bousculant les habitudes de millions d’usagers et détient sa propre licence bancaire depuis 2016. Elle dispose de nombreux avantages par rapport aux banques traditionnelles. Voici notre avis complet.",
-      "image": "https://img.frandroid.com/images.frandroid.com/wp-content/uploads/2024/07/avis-n26.jpg?resize=1200,675&key=f4e116af",
-      "category": "IA & Tech",
-      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/n26-2026-la-neobanque-allemande-est-elle-toujours-une-valeur-sure-notre--b8191a2676.html"
-    },
-    {
-      "title": "États-Unis: en cas de «shutdown», Donald Trump menace de retirer des troupes américaines d'Europe et d'Asie",
-      "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261208-%C3%A9tats-unis-en-cas-de-shutdown-donald-trump-menace-de-retirer-des-troupes-am%C3%A9ricaines-d-europe-et-d-asie",
+      "title": "Israël: deux rabbins nonagénaires tiennent la clé du futur gouvernement Eisenkot",
+      "url": "https://www.rfi.fr/fr/moyen-orient/20261208-isra%C3%ABl-deux-rabbins-nonag%C3%A9naires-tiennent-la-cl%C3%A9-du-futur-gouvernement-eisenkot",
       "source": "RFI",
-      "publishedAt": "2026-12-08T13:40:08.000Z",
-      "summary": "Aux États-Unis, le gouvernement aura-t-il un budget à Noël ? Le Congrès a jusqu’au vendredi 11 décembre pour trouver un accord sur le financement de l’administration fédérale, et notamment du département de la Défense. Mais les démocrates, forts de leur victoire lors des élections de mi-mandat, se montrent fermes dans ",
-      "image": "https://s.rfi.fr/media/display/8a4eeb72-ea8b-11f1-b230-f9cf020caef6/w:1024/p:16x9/AP26331143416527.jpg",
-      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/etats-unis-en-cas-de-shutdown-donald-trump-menace-de-retirer-des-troupes-aa629dcf95.html"
+      "publishedAt": "2026-12-08T23:31:18.000Z",
+      "summary": "Gadi Eisenkot accélère les négociations avec une partie des ultra-orthodoxes pour pouvoir soumettre rapidement un gouvernement au vote de la Knesset. Au cœur des tractations : l'exemption du service militaire pour les étudiants en religion. Le dernier mot revient à deux rabbins de 96 et 90 ans, figures spirituelles du ",
+      "image": "https://s.rfi.fr/media/display/083dfa5c-f35e-11f1-b57a-bb901a9e300d/w:1024/p:16x9/Montage-rabbins-Lando-Hirsch.jpg",
+      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/israel-deux-rabbins-nonagenaires-tiennent-la-cle-du-futur-gouvernement-e-fe549b5527.html"
     },
     {
-      "title": "Présidentielle 2027 : peut-on se fier à l’IA pour s’informer sur le programme des candidats ?",
-      "url": "https://www.france24.com/fr/france/20261208-pr%C3%A9sidentielle-2027-peut-on-se-fier-%C3%A0-ia-pour-informer-programme-candidats-chatbot",
+      "title": "Mariage : la fin du devoir conjugal ?",
+      "url": "https://www.france24.com/fr/%C3%A9missions/les-cl%C3%A9s-de-l-info/20261208-mariage-la-fin-du-devoir-conjugal",
       "source": "France 24",
-      "publishedAt": "2026-12-08T13:27:07.000Z",
-      "summary": "Les robots conversationnels, comme ChatGPT ou Perplexity, sont de plus en plus utilisés par les Français pour s'informer et la tentation est forte de les interroger sur les programmes des candidats à l'élection présidentielle de 2027. Mais plusieurs études soulignent des biais dans les réponses des chatbots.",
-      "image": "https://s.france24.com/media/display/b84ee86a-f305-11f1-876b-6f4f4903fd92/w:1024/p:16x9/main-presidentielle-programmes-IA-v2.png",
-      "category": "IA & Tech",
-      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/presidentielle-2027-peut-on-se-fier-a-l-ia-pour-s-informer-sur-le-progra-d929ebc4d3.html"
+      "publishedAt": "2026-12-08T23:24:27.000Z",
+      "summary": "Le 26 novembre dernier, députés et sénateurs se sont accordés sur un texte de compromis en commission mixte paritaire sur le devoir conjugal. Ils doivent désormais définitivement voter le texte. L'examen à l'Assemblée nationale est prévu ce mercredi 9 décembre. Le texte va modifier l'article 215 du code civil en précis",
+      "image": "https://s.france24.com/media/display/d96892a6-f35c-11f1-bfaa-dbc46eed09f8/w:1024/p:16x9/DL00026444-VOD-00064245-CS2340.jpg",
+      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/mariage-la-fin-du-devoir-conjugal-0d59771ab5.html"
     },
     {
-      "title": "L’AfD prend la tête de la Saxe-Anhalt, une première pour l'extrême droite depuis 1945",
-      "url": "https://www.france24.com/fr/vid%C3%A9o/20261208-l-afd-prend-la-t%C3%AAte-de-la-saxe-anhalt-une-premi%C3%A8re-pour-l-extr%C3%AAme-droite-depuis-1945",
+      "title": "Moyen-Orient en direct : la colère du Hezbollah éclate dans la rue au Liban",
+      "url": "https://www.france24.com/fr/moyen-orient/20261208-moyen-orient-en-direct-colere-hezbollah-rue-liban-paralysie-greve-generale-arabie-saoudite-yemen-houthis-iran-israel",
       "source": "France 24",
-      "publishedAt": "2026-12-08T13:23:40.000Z",
-      "summary": "Ulrich Siegmund a été élu ministre-président de Saxe-Anhalt au second tour avec 44 voix sur 83, faisant de l’AfD le premier parti d’extrême droite à diriger un Land allemand depuis la Seconde Guerre mondiale. Le vote, à bulletin secret, montre que cinq élus extérieurs à l’AfD lui ont apporté leur soutien. Les précision",
-      "image": "https://s.france24.com/media/display/30cff238-f307-11f1-8231-6f4f4903fd92/w:1024/p:16x9/e4310b159a42df1f0d0fcb4cb21473d4e3b2cafc.jpg",
-      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/l-afd-prend-la-tete-de-la-saxe-anhalt-une-premiere-pour-l-extreme-droite-58c780f4b1.html"
+      "publishedAt": "2026-12-08T23:22:09.000Z",
+      "summary": "Les partisans du Hezbollah sont appelés à faire une grève générale et à manifester mercredi à travers le Liban, après que le président libanais eut promis de poursuivre la procédure judiciaire concernant des explosifs saisis. Mardi soir, certains ont brûlé des pneus et affronté la police dans les rues de Beyrouth. Un p",
+      "image": "https://s.france24.com/media/display/232a78c2-f35e-11f1-81f9-6f4f4903fd92/w:1024/p:16x9/2026-12-08T202714Z-1425463416-RC2U3PAIRW0E-RTRMADP-3-LEBANON-SECURITY-HEZBOLLAH-PROTESTS.jpg",
+      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/moyen-orient-en-direct-la-colere-du-hezbollah-eclate-dans-la-rue-au-liba-bf746bce88.html"
+    },
+    {
+      "title": "Roumanie: à Bucarest, un parc au nom de Donald Trump sera inauguré en 2027",
+      "url": "https://www.rfi.fr/fr/podcasts/reportage-international/20261208-roumanie-%C3%A0-bucarest-un-parc-au-nom-de-donald-trump-sera-inaugur%C3%A9-en-2027",
+      "source": "RFI",
+      "publishedAt": "2026-12-08T23:06:41.000Z",
+      "summary": "Dans le pays le plus pro-Trump de l’Union européenne, ce parc doit célébrer l’amitié roumano-étatsunienne. Le projet est initié par le maire social-démocrate qui a souhaité faire un cadeau au président étatsunien pour le 250ᵉ anniversaire de l’indépendance des États-Unis. Les États-Unis sont en effet le principal parte",
+      "image": "https://s.rfi.fr/media/display/12a4dab0-f345-11f1-a958-bb901a9e300d/w:1024/p:16x9/pj-gal-szabo-ufpm60NuTXo-unsplash.jpg",
+      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/roumanie-a-bucarest-un-parc-au-nom-de-donald-trump-sera-inaugure-en-2027-cf0cc88a60.html"
+    },
+    {
+      "title": "À Nanterre, Emmaüs propose des cours gratuits pour apprendre à tenir son budget",
+      "url": "https://www.rfi.fr/fr/podcasts/reportage-france/20261208-%C3%A0-nanterre-emma%C3%BCs-propose-des-cours-gratuits-pour-apprendre-%C3%A0-tenir-son-budget",
+      "source": "RFI",
+      "publishedAt": "2026-12-08T23:05:42.000Z",
+      "summary": "À quatre mois quasiment de l’élection présidentielle en France, le pouvoir d’achat s’impose toujours comme l’une des priorités pour les Français qui ont du mal à boucler les fins de mois. Pour y faire face, des initiatives existent. À Nanterre, près de Paris, l’association Emmaüs propose des cours gratuits à des ménage",
+      "image": "https://s.rfi.fr/media/display/f8be57cc-f33d-11f1-97a5-6f4f4903fd92/w:1024/p:16x9/photos-reportage-1.jpeg",
+      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/a-nanterre-emmaus-propose-des-cours-gratuits-pour-apprendre-a-tenir-son--c4616da27e.html"
+    },
+    {
+      "title": "«Nous avons toujours été des nomades», souligne l'artiste anglo-nigérian Yinka Shonibare",
+      "url": "https://www.rfi.fr/fr/podcasts/invit%C3%A9-culture/20261208-nous-avons-toujours-%C3%A9t%C3%A9-des-nomades-souligne-l-artiste-anglo-nig%C3%A9rian-yinka-shonibare",
+      "source": "RFI",
+      "publishedAt": "2026-12-08T23:01:42.000Z",
+      "summary": "Il est considéré comme une star en Angleterre, comme une référence au Nigeria, et il fait désormais partie des collections permanentes du musée du quai Branly. Le plasticien anglo-nigérian Yinka Shonibare a accepté de vendre au musée parisien l'une de ses œuvres les plus emblématiques, « Refugee Astronaut XII », une sc",
+      "image": "https://s.rfi.fr/media/display/23577798-f325-11f1-aeae-bb901a9e300d/w:1024/p:16x9/yinka-shonibare.png",
+      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/nous-avons-toujours-ete-des-nomades-souligne-l-artiste-anglo-nigerian-yi-5826ce7479.html"
+    },
+    {
+      "title": "En Allemagne, l'extrême droite à la tête d'une région: ce que change l'élection en Saxe-Anhalt",
+      "url": "https://www.rfi.fr/fr/europe/20261208-l-extr%C3%AAme-droite-aux-commandes-d-un-land-ce-que-change-l-%C3%A9lection-en-saxe-anhalt",
+      "source": "RFI",
+      "publishedAt": "2026-12-08T22:58:59.000Z",
+      "summary": "L'élection d'Ulrich Siegmund à la tête de la Saxe-Anhalt, mardi 8 décembre, a provoqué un choc en Allemagne. L'AfD peut désormais appliquer une partie de son programme radical. Le chancelier Friedrich Merz en sort fragilisé, tandis qu'à Magdebourg, la rue se divise entre partisans et opposants.",
+      "image": "https://s.rfi.fr/media/display/9fca41ca-f357-11f1-8f09-bb901a9e300d/w:1024/p:16x9/2026-12-08T184908Z-1694585596-RC2S3PAGH971-RTRMADP-3-GERMANY-POLITICS-SAXONY-ANHALT-PROTESTS-CANDLES.jpg",
+      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/en-allemagne-l-extreme-droite-a-la-tete-d-une-region-ce-que-change-l-ele-542bd2427a.html"
+    },
+    {
+      "title": "En Côte d'Ivoire, la cheffe de la diplomatie européenne défend des relations «sur mesure» avec les pays de l'AES",
+      "url": "https://www.rfi.fr/fr/afrique/20261208-en-c%C3%B4te-d-ivoire-la-cheffe-de-la-diplomatie-europ%C3%A9enne-d%C3%A9fend-des-relations-sur-mesure-avec-les-pays-de-l-aes",
+      "source": "RFI",
+      "publishedAt": "2026-12-08T22:37:23.000Z",
+      "summary": "La cheffe de la diplomatie européenne était en Côte d'Ivoire mardi 8 décembre. Kaja Kallas a été reçue par le chef de l’État, Alassane Ouattara. Un entretien pour parler coopération bilatérale et sécurité sous-régionale. Kaja Kallas s’est aussi exprimée sur le dossier de l’Alliance des États du Sahel, qui fait débat au",
+      "image": "https://s.rfi.fr/media/display/046a1142-e907-11f1-b569-c131ae9bfe9c/w:1024/p:16x9/KAJA-KALLAS-UNION-EUROPEENNE-DIPLOMATIE.jpg",
+      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/en-cote-d-ivoire-la-cheffe-de-la-diplomatie-europeenne-defend-des-relati-a7f1d7dfe1.html"
+    },
+    {
+      "title": "Législatives au Cameroun : Maurice Kamto sera candidat à Yaoundé",
+      "url": "https://www.france24.com/fr/%C3%A9missions/journal-de-l-afrique/20261208-l%C3%A9gislatives-au-cameroun-maurice-kamto-sera-candidat-%C3%A0-yaound%C3%A9",
+      "source": "France 24",
+      "publishedAt": "2026-12-08T22:28:09.000Z",
+      "summary": "Au Cameroun, Maurice Kamto, l’ancien président du Mouvement pour la renaissance du Cameroun sera candidat à l’élection législatives du 7 février 2027. Son parti avait boycotté les élections législatives et municipales de 2020, ce qui l’avait empêché d’être candidat à l’élection présidentielle d’octobre 2025. C'est donc",
+      "image": "https://s.france24.com/media/display/2f5970fc-f355-11f1-bc36-bb901a9e300d/w:1024/p:16x9/capture-e3f641c3.jpg",
+      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/legislatives-au-cameroun-maurice-kamto-sera-candidat-a-yaounde-2622a17cf9.html"
+    },
+    {
+      "title": "Au Liban, le Hezbollah appelle à la grève générale, le gouvernement durcit le ton",
+      "url": "https://www.france24.com/fr/moyen-orient/20261208-au-liban-le-hezbollah-reconduit-son-appel-%C3%A0-la-gr%C3%A8ve-et-aux-manifestations-contre-le-gouvernement",
+      "source": "France 24",
+      "publishedAt": "2026-12-08T20:40:45.000Z",
+      "summary": "Alors que le mouvement dure déjà depuis plus d'une semaine, les partisans du Hezbollah ont été appelés, mardi, à faire grève et à manifester de nouveau contre le gouvernement, mercredi. Celui-ci venait de décider qu'il recourrait à la plus haute juridiction dédiée aux atteintes à la sécurité de l'État concernant l'affa",
+      "image": "https://s.france24.com/media/display/3ede4a44-f345-11f1-b028-dbc46eed09f8/w:1024/p:16x9/AP26342644136645.jpg",
+      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/au-liban-le-hezbollah-appelle-a-la-greve-generale-le-gouvernement-durcit-58f0b0af03.html"
     }
   ]
 }
