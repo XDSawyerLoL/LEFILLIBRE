@@ -1,118 +1,170 @@
 {
-  "updatedAt": "2026-12-10T04:34:19.117Z",
+  "updatedAt": "2026-12-10T20:11:51.094Z",
   "items": [
     {
-      "title": "Nvidia : Jensen Huang a réduit son salaire à 1 dollar et renoncé à 189 millions de dollars d'actions",
-      "url": "https://www.france24.com/fr/%C3%A9co-tech/20261210-nvidia-jensen-huang-reduit-salaire-1-dollar-renonce-189-millions-dollars-actions",
-      "source": "France 24",
-      "publishedAt": "2026-12-10T02:16:06.000Z",
-      "summary": "Revenu à la tête du géant des puces Nvidia le 23 novembre après un scandale d'espionnage, Jensen Huang a accepté d'abaisser sa rémunération à un dollar par an, et a renoncé à tout programme d'actions jusqu'à fin janvier 2028, selon un document rendu public mercredi.",
-      "image": "https://s.france24.com/media/display/58b4c598-f43e-11f1-abf4-79671445f994/w:1024/p:16x9/AP26337580286360.jpg",
-      "category": "IA & Tech",
-      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/nvidia-jensen-huang-a-reduit-son-salaire-a-1-dollar-et-renonce-a-189-mil-bb4f7d210f.html"
-    },
-    {
-      "title": "Rivian transforme son R2 en robotaxi pour Uber, mais il faudra attendre 2028",
-      "url": "https://www.frandroid.com/marques/rivian/3359291_rivian-transforme-son-r2-en-robotaxi-pour-uber-mais-il-faudra-attendre-2028",
+      "title": "Sony débranche aujourd’hui l’application PlayStation Plus sur PC : voici comment sauver vos parties avant la coupure",
+      "url": "https://www.frandroid.com/marques/3360991_sony-debranche-aujourdhui-lapplication-playstation-plus-sur-pc-voici-comment-sauver-vos-parties-avant-la-coupure",
       "source": "Frandroid",
-      "publishedAt": "2026-12-09T23:21:51.000Z",
-      "summary": "Rivian transforme son SUV R2 en taxi autonome réservé à Uber, avec un lancement prévu en 2028 à San Francisco et Miami, puis dans 25 villes, Europe comprise.",
-      "image": "https://img.frandroid.com/images.frandroid.com/wp-content/uploads/2026/12/image-151.png?resize=1200,675&key=dec4b145",
+      "publishedAt": "2026-12-10T18:16:58.000Z",
+      "summary": "Sony coupe l'application PlayStation Plus pour PC, qui permettait aux abonnés Premium de jouer en streaming sans console.",
+      "image": "https://img.frandroid.com/images.frandroid.com/wp-content/uploads/2026/12/playstation-games-on-pc-featured-image-01-en-16apr24.jpg?resize=1200,675&key=1369082b",
       "category": "IA & Tech",
-      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/rivian-transforme-son-r2-en-robotaxi-pour-uber-mais-il-faudra-attendre-2-ce98d0c359.html"
+      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/sony-debranche-aujourd-hui-l-application-playstation-plus-sur-pc-voici-c-5c28d62a1f.html"
     },
     {
-      "title": "Alger et Brazzaville concrétisent leur collaboration dans les hydrocarbures",
-      "url": "https://www.rfi.fr/fr/afrique/20261210-alger-et-brazzaville-concr%C3%A9tisent-leur-collaboration-dans-les-hydrocarbures",
-      "source": "RFI",
-      "publishedAt": "2026-12-10T03:31:20.000Z",
-      "summary": "Le ministre des Hydrocarbures du Congo-Brazzaville était en visite en Algérie. Au programme de sa visite de plusieurs jours : le renforcement de la coopération entre les deux pays dans le domaine des hydrocarbures.",
-      "image": "https://s.rfi.fr/media/display/b1d9d4c6-7c9f-11ed-8813-005056a90284/w:1024/p:16x9/AP18040499430331.jpg",
-      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/alger-et-brazzaville-concretisent-leur-collaboration-dans-les-hydrocarbu-e8fdbbcd69.html"
-    },
-    {
-      "title": "La Guinée veut renégocier son partenariat minier avec la Chine",
-      "url": "https://www.rfi.fr/fr/afrique/20261210-la-guin%C3%A9e-veut-ren%C3%A9gocier-son-partenariat-minier-avec-la-chine",
-      "source": "RFI",
-      "publishedAt": "2026-12-10T03:30:52.000Z",
-      "summary": "La Guinée veut revoir les termes de son partenariat minier avec la Chine. En 2017, sous la présidence d’Alpha Condé, Conakry avait conclu avec Pékin un accord-cadre de 20 milliards de dollars pour financer ses infrastructures en contrepartie d’un accès à ses ressources minières. Près de dix ans plus tard, le bilan est ",
-      "image": "https://s.rfi.fr/media/display/56fe4978-c473-11f0-8b28-005056bfb2b6/w:1024/p:16x9/2025-11-12T132509Z-1454322725-RC2RPHAK8F6Z-RTRMADP-3-GUINEA-SWF-MININGREVENUES.jpg",
-      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/la-guinee-veut-renegocier-son-partenariat-minier-avec-la-chine-4fcd976827.html"
-    },
-    {
-      "title": "En direct : l'Ukraine au menu de la conférence annuelle de Vladimir Poutine",
-      "url": "https://www.france24.com/fr/europe/20261210-en-direct-ukraine-russie-conference-annuelle-vladimir-poutine-zelensky",
-      "source": "France 24",
-      "publishedAt": "2026-12-10T01:17:43.000Z",
-      "summary": "Le président russe Vladimir Poutine tient jeudi sa grande conférence traditionnelle de fin d'année, alors que les Russes se préparent à passer une cinquième période des fêtes en temps de guerre, sans aucun cessez-le-feu en vue en Ukraine et alors que les incertitudes économiques se font croissantes en Russie. Suivez no",
-      "image": "https://s.france24.com/media/display/43f2e3f8-f437-11f1-9f2d-f11af202405b/w:1024/p:16x9/AP26343411374949.jpg",
-      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/en-direct-l-ukraine-au-menu-de-la-conference-annuelle-de-vladimir-poutin-ba8332409f.html"
-    },
-    {
-      "title": "Partage de messages antisémites sur Facebook : l'équipe de Jean-Luc Mélenchon plaide \"des erreurs\"",
-      "url": "https://www.france24.com/fr/france/20261210-france-presidentielle-jean-luc-melenchon-mediapart-partage-messages-antisemites-facebook-erreurs",
-      "source": "France 24",
-      "publishedAt": "2026-12-10T00:29:02.000Z",
-      "summary": "Mediapart affirme mercredi qu'au moins six messages antisémites ou complotistes ont été partagés sur les deux comptes Facebook du candidat à la présidentielle française Jean-Luc Mélenchon. L'équipe du prétendant insoumis plaide des \"erreurs\".",
-      "image": "https://s.france24.com/media/display/0c06c344-f430-11f1-941b-af8654021c81/w:1024/p:16x9/AP26311602599887.jpg",
-      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/partage-de-messages-antisemites-sur-facebook-l-equipe-de-jean-luc-melenc-64b3815c1b.html"
-    },
-    {
-      "title": "Union européenne: la Commission veut réduire les dépendances à l'importation",
-      "url": "https://www.rfi.fr/fr/europe/20261209-union-europ%C3%A9enne-la-commission-veut-r%C3%A9duire-les-d%C3%A9pendances-%C3%A0-l-importation",
-      "source": "RFI",
-      "publishedAt": "2026-12-09T23:49:24.000Z",
-      "summary": "La Commission européenne propose aux Vingt-Sept de lui donner les outils économiques, commerciaux et politiques pour faire face aux guerres et aux tensions commerciales. Elle cible notamment les produits dont l'approvisionnement dépend trop de quelques fournisseurs.",
-      "image": "https://s.rfi.fr/media/display/dfdce406-551a-11f1-8e74-005056bf30b7/w:1024/p:16x9/AP25177392830577-1.jpg",
-      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/union-europeenne-la-commission-veut-reduire-les-dependances-a-l-importat-e005587a4c.html"
-    },
-    {
-      "title": "Le président colombien dénonce un attentat meurtrier contre son hélicoptère",
-      "url": "https://www.france24.com/fr/am%C3%A9riques/20261209-le-pr%C3%A9sident-colombien-d%C3%A9nonce-un-attentat-meurtrier-contre-son-h%C3%A9licopt%C3%A8re",
-      "source": "France 24",
-      "publishedAt": "2026-12-09T23:37:39.000Z",
-      "summary": "Un drone s'est abattu sur une maison près de la zone d'atterrissage de l'hélicoptère du président colombien, mercredi près de la frontière avec l'Équateur, où sévissent plusieurs groupes armés. Abelardo de la Espriella dénonce un \"attentat terroriste\" qui a fait un mort et un blessé en état critique.",
-      "image": "https://s.france24.com/media/display/85550ffa-f429-11f1-8b46-f7e012e49acf/w:1024/p:16x9/aa53675769aed2eec03a04f970af6435b1b8be52.jpg",
-      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/le-president-colombien-denonce-un-attentat-meurtrier-contre-son-helicopt-f5001bfd00.html"
-    },
-    {
-      "title": "Israël: à la veille du vote de confiance, Eisenkot dévoile ses futurs ministres",
-      "url": "https://www.rfi.fr/fr/moyen-orient/20261209-isra%C3%ABl-%C3%A0-la-veille-du-vote-de-confiance-eisenkot-d%C3%A9voile-ses-futurs-ministres",
-      "source": "RFI",
-      "publishedAt": "2026-12-09T23:00:00.000Z",
-      "summary": "L'ancien général Gadi Eisenkot a dévoilé ce mercredi 9 décembre, à la veille du vote de confiance de la Knesset, les contours d'un gouvernement aux sensibilités politiques très différentes. Le Premier ministre sortant, Benyamin Netanyahu, a de son côté réaffirmé qu'Israël devait faire tomber le régime iranien.",
-      "image": "https://s.rfi.fr/media/display/73f68972-f420-11f1-9ef7-f7e012e49acf/w:1024/p:16x9/AP26343396271613.jpg",
-      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/israel-a-la-veille-du-vote-de-confiance-eisenkot-devoile-ses-futurs-mini-6c354b661b.html"
-    },
-    {
-      "title": "Carney appelle à la création d'un \"conseil international de stabilité technologique\"",
-      "url": "https://www.france24.com/fr/info-en-continu/20261209-carney-appelle-%C3%A0-la-cr%C3%A9ation-d-un-conseil-international-de-stabilit%C3%A9-technologique",
-      "source": "France 24",
-      "publishedAt": "2026-12-09T22:35:42.000Z",
-      "summary": "Le Premier ministre canadien Mark Carney a appelé mercredi à la création d'un \"conseil international de stabilité technologique\" dans un contexte de risques croissants posés par le développement de l'intelligence artificielle (IA) et de multiplication des cyberattaques facilitées par l'IA.",
-      "image": "https://s.france24.com/media/display/ddaabe10-f420-11f1-bf84-f11af202405b/w:1024/p:16x9/a15b5ad28d225e4bd4d4a49192f355ab00be5b8f.jpg",
-      "category": "IA & Tech",
-      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/carney-appelle-a-la-creation-d-un-conseil-international-de-stabilite-tec-0fc46fc9d2.html"
-    },
-    {
-      "title": "TF1 et M6 retentent la fusion : qu’est ce qui a changé depuis le premier échec de 2022 ?",
-      "url": "https://www.frandroid.com/culture-tech/3359321_tf1-et-m6-retentent-la-fusion-quest-ce-qui-a-change-depuis-le-premier-echec-de-2022",
+      "title": "L’imprimante Qidi Q2 perd 120 € pour découvrir l’impression 3D avec un caisson chauffé",
+      "url": "https://www.frandroid.com/bons-plans/3360511_limprimante-qidi-q2-perd-120-e-pour-decouvrir-limpression-3d-avec-un-caisson-chauffe",
       "source": "Frandroid",
-      "publishedAt": "2026-12-09T23:07:22.000Z",
-      "summary": "Bouygues, TF1 et RTL Group ont signé ce mercredi 9 décembre 2026 un protocole d'accord pour que TF1 rachète M6, valorisé 1,9 milliard d'euros. Un premier projet de fusion avait été abandonné en 2022, face aux exigences de l'Autorité de la concurrence.",
-      "image": "https://img.frandroid.com/images.frandroid.com/wp-content/uploads/2026/12/nouvelle-tentative-fusion-tf1-m6.png?resize=1200,675&key=3f86ee94",
+      "publishedAt": "2026-12-10T17:24:00.000Z",
+      "summary": "La Qidi Q2 est une imprimante 3D fermée, avec laquelle vous allez pouvoir matérialiser toutes vos envies. Elle se retrouve à 379 euros sur Joybuy au lieu de 499 euros.",
+      "image": "https://img.frandroid.com/images.frandroid.com/wp-content/uploads/2026/12/qidi-q2-2.jpg?resize=1200,675&key=56160093",
       "category": "IA & Tech",
-      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/tf1-et-m6-retentent-la-fusion-qu-est-ce-qui-a-change-depuis-le-premier-e-4812e0c195.html"
+      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/l-imprimante-qidi-q2-perd-120-pour-decouvrir-l-impression-3d-avec-un-cai-eb35004b4d.html"
     },
     {
-      "title": "7 250 mAh en Chine, 6 120 mAh chez nous : pourquoi le Xiaomi 18 perd près d’un sixième de sa batterie en passant la frontière",
-      "url": "https://www.frandroid.com/marques/xiaomi/3359305_7-250-mah-en-chine-6-120-mah-chez-nous-pourquoi-le-xiaomi-18-perd-pres-dun-sixieme-de-sa-batterie-en-passant-la-frontiere",
-      "source": "Frandroid",
-      "publishedAt": "2026-12-09T22:47:04.000Z",
-      "summary": "Alors que Xiaomi officialise une batterie massive de 7&nbsp;250&nbsp;mAh pour le Xiaomi&nbsp;18 en Chine, la version destinée à l'Europe devrait se contenter de 6&nbsp;120&nbsp;mAh. Une cure d'amaigrissement sévère qui ferait reculer le futur compact par rapport au Xiaomi&nbsp;17 qu'il remplace.",
-      "image": "https://img.frandroid.com/images.frandroid.com/wp-content/uploads/2026/12/image-154.png?resize=1200,675&key=5066733c",
+      "title": "La Knesset se réunit avant le vote de confiance au gouvernement de Gadi Eisenkot",
+      "url": "https://fr.euronews.com/2026/12/10/la-knesset-se-reunit-avant-le-vote-de-confiance-au-gouvernement-de-gadi-eisenkot",
+      "source": "Euronews",
+      "publishedAt": "2026-12-10T19:21:54.000Z",
+      "summary": "Le parlement israélien devrait voter dans la soirée en faveur d'un gouvernement dirigé par Gadi Eisenkot, qui mettrait fin au mandat de Benjamin Netanyahu. Le scrutin intervient après des semaines de pourparlers de coalition.",
+      "image": "https://images.euronews.com/articles/stories/10/02/92/97/696x392_cmsv2_c3ee2af1-2380-57ae-8e5e-4a4ba8221533-10029297.jpg",
+      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/la-knesset-se-reunit-avant-le-vote-de-confiance-au-gouvernement-de-gadi--6f360bb8e6.html"
+    },
+    {
+      "title": "Allemagne : fraîchement investie, l'extrême-droite s'attaque à l'audiovisuel public en Saxe-Anhalt",
+      "url": "https://www.france24.com/fr/europe/20261210-allemagne-fra%C3%AEchement-investie-l-extr%C3%AAme-droite-s-attaque-%C3%A0-l-audiovisuel-public-en-saxe-anhalt",
+      "source": "France 24",
+      "publishedAt": "2026-12-10T18:41:37.000Z",
+      "summary": "Deux jours seulement après l'accession au pouvoir du leader d'extrême-droite Ulrich Siegmund en Saxe-Anhalt, son parti l'Alternative pour l'Allemagne (AfD) a déposé une motion visant à résilier les contrats avec les médias publics, appliquant une promesse de campagne. L'association des journalistes allemands dénonce un",
+      "image": "https://s.france24.com/media/display/d56e3202-f4d1-11f1-a90b-79671445f994/w:1024/p:16x9/AP26342435314460.jpg",
+      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/allemagne-fraichement-investie-l-extreme-droite-s-attaque-a-l-audiovisue-8d59e62bf0.html"
+    },
+    {
+      "title": "L'Union Européenne va légiférer pour mettre fin à l'élevage des poules en cage",
+      "url": "https://www.france24.com/fr/%C3%A9missions/%C3%A9l%C3%A9ment-terre-la-quotidienne/20261210-l-union-europ%C3%A9enne-va-l%C3%A9gif%C3%A9rer-pour-mettre-fin-%C3%A0-l-%C3%A9levage-des-poules-en-cage",
+      "source": "France 24",
+      "publishedAt": "2026-12-10T18:32:32.000Z",
+      "summary": "La Commission Européenne a proposé d'interdire d'ici 12 ans l'élevage de poules pondeuses en cages. Un tiers des poules pondeuses sont toujours élevées en cage dans l'UE, avec des disparités importantes selon les pays. La Commission Européenne a été contrainte d'agir par la Cour de Justice de l'Union Européenne. Elle a",
+      "image": "https://s.france24.com/media/display/b8858108-f4c3-11f1-8ec9-af8654021c81/w:1024/p:16x9/capture-9853d7db.jpg",
+      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/l-union-europeenne-va-legiferer-pour-mettre-fin-a-l-elevage-des-poules-e-77019fb5df.html"
+    },
+    {
+      "title": "Angola: le MPLA, parti au pouvoir, désigne Manuel Homem comme candidat à la présidentielle de 2027",
+      "url": "https://www.rfi.fr/fr/afrique/20261210-angola-le-mpla-parti-au-pouvoir-d%C3%A9signe-manuel-homem-comme-candidat-%C3%A0-la-pr%C3%A9sidentielle-de-2027",
+      "source": "RFI",
+      "publishedAt": "2026-12-10T18:16:53.000Z",
+      "summary": "C’est désormais officiel : le MPLA a choisi son candidat pour tenter de conserver le pouvoir en Angola. Il s’agit de Manuel Homem, actuel ministre de l’Intérieur. À 47 ans, il est appelé à prendre la relève de l’actuel président João Lourenço, qui ne peut pas briguer un troisième mandat. Le président angolais a par ail",
+      "image": "https://s.rfi.fr/media/display/6b7a52f2-f4b0-11f1-a104-efe0e62d6892/w:1024/p:16x9/manuel-homem-mpla.jpeg",
+      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/angola-le-mpla-parti-au-pouvoir-designe-manuel-homem-comme-candidat-a-la-ef5c36e464.html"
+    },
+    {
+      "title": "Le ministre estonien: guerres russe et iranienne liées, 2027 pourrait être plus dangereux",
+      "url": "https://fr.euronews.com/2026/12/10/le-ministre-estonien-guerres-russe-et-iranienne-liees-2027-pourrait-etre-plus-dangereux",
+      "source": "Euronews",
+      "publishedAt": "2026-12-10T18:15:35.000Z",
+      "summary": "Le ministre estonien des Affaires étrangères a rejoint des dirigeants européens au Doha Forum pour renforcer le partenariat avec le Golfe, alors qu'en l'absence de fin aux guerres iranienne et russe, 2027 pourrait être une année encore \"plus dangereuse\" pour le monde.",
+      "image": "https://images.euronews.com/articles/stories/10/02/41/36/696x392_cmsv2_4d928954-d001-520c-a859-837e03da0f7e-10024136.jpg",
+      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/le-ministre-estonien-guerres-russe-et-iranienne-liees-2027-pourrait-etre-390620e30c.html"
+    },
+    {
+      "title": "À Bali, Prabowo présente une refonte massive de l’économie indonésienne au New Asia Forum",
+      "url": "https://fr.euronews.com/2026/12/10/a-bali-prabowo-presente-une-refonte-massive-de-leconomie-indonesienne-au-new-asia-forum",
+      "source": "Euronews",
+      "publishedAt": "2026-12-10T18:07:32.000Z",
+      "summary": "Lors d'un forum à Bali, le président indonésien promet de réduire le secteur public, de vendre des hôtels et d'ouvrir les infrastructures aux investisseurs privés. Derrière se trouve Danantara, le fonds au cœur d'une refonte majeure de l'économie.",
+      "image": "https://images.euronews.com/articles/stories/10/02/85/19/696x392_cmsv2_1145d8a0-34c2-5703-889f-7e00c9170d8e-10028519.jpg",
+      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/a-bali-prabowo-presente-une-refonte-massive-de-l-economie-indonesienne-a-5765249170.html"
+    },
+    {
+      "title": "Gadi Eisenkot promet d'être ferme face aux ennemis d'Israël et de «guérir» sa société fracturée",
+      "url": "https://www.rfi.fr/fr/moyen-orient/20261210-gadi-eisenkot-promet-d-%C3%AAtre-ferme-face-aux-ennemis-d-isra%C3%ABl-et-de-gu%C3%A9rir-sa-soci%C3%A9t%C3%A9-fractur%C3%A9e",
+      "source": "RFI",
+      "publishedAt": "2026-12-10T18:04:10.000Z",
+      "summary": "Sauf coup de théâtre, l'ex-chef d'état-major âgé de 66 ans, qui dirige une coalition hétéroclite regroupant des partis allant de la gauche à la droite nationaliste, doit obtenir jeudi soir la confiance du Parlement et succéder à Benjamin Netanyahu, dont le long règne a divisé le pays.",
+      "image": "https://s.rfi.fr/media/display/9730cea6-f4bc-11f1-8a5c-f11af202405b/w:1024/p:16x9/2026-12-10T161730Z-809674867-RC225PA9S6SQ-RTRMADP-3-ISRAEL-POLITICS.jpg",
+      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/gadi-eisenkot-promet-d-etre-ferme-face-aux-ennemis-d-israel-et-de-guerir-50e6e60f38.html"
+    },
+    {
+      "title": "Colombie : après l'attaque au drone contre le président, les autorités accusent la guérilla des FARC",
+      "url": "https://fr.euronews.com/2026/12/10/colombie-apres-lattaque-au-drone-contre-le-president-les-autorites-a-la-recherche-des-aute",
+      "source": "Euronews",
+      "publishedAt": "2026-12-10T17:53:20.000Z",
+      "summary": "L'attentat contre le président colombien à Pasto a déjà fait deux morts. Les autorités enquêtent sur l'implication possible des FARC, tandis que les États-Unis offrent leur aide pour retrouver les responsables.",
+      "image": "https://images.euronews.com/articles/stories/10/02/91/74/696x392_cmsv2_a29e4e07-59c7-55d2-b243-a7c319f38ab3-10029174.jpg",
+      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/colombie-apres-l-attaque-au-drone-contre-le-president-les-autorites-accu-7906c91645.html"
+    },
+    {
+      "title": "Russie: face à la presse et aux Russes, Vladimir Poutine réaffirme ses objectifs en Ukraine",
+      "url": "https://www.rfi.fr/fr/europe/20261210-russie-face-%C3%A0-la-presse-et-aux-russes-vladimir-poutine-r%C3%A9affirme-ses-objectifs-en-ukraine",
+      "source": "RFI",
+      "publishedAt": "2026-12-10T17:27:24.000Z",
+      "summary": "Contrairement à 2025 et pour le 25ᵉ anniversaire de ce rendez-vous retransmis en direct où journalistes et simples citoyens sont appelés à interroger le président russe, la sobriété cette année était de mise.",
+      "image": "https://s.rfi.fr/media/display/7fd14214-f4a7-11f1-b8b1-af8654021c81/w:1024/p:16x9/AP26344488096774.jpg",
+      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/russie-face-a-la-presse-et-aux-russes-vladimir-poutine-reaffirme-ses-obj-5e6f914036.html"
+    },
+    {
+      "title": "REPLAY : Benjamin Netanyahu s'adresse à la Knesset avant le vote sur le gouvernement Eisenkot",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20261210-replay-benjamin-netanyahu-s-adresse-%C3%A0-la-knesset-avant-le-vote-sur-le-gouvernement-eisenkot",
+      "source": "France 24",
+      "publishedAt": "2026-12-10T17:19:14.000Z",
+      "summary": "Revivez la prise de parole du Premier ministre israélien Benjamin Netanyahu à la Knesset le jeudi 10 décembre 2026 alors que Gadi Eisenkot a réussi à trouver un accord de coalition pour former un gouvernement.",
+      "image": "https://s.france24.com/media/display/d9c2638a-f4ba-11f1-98b3-f11af202405b/w:1024/p:16x9/FR-20261210-170355-173622-CS.jpg",
+      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/replay-benjamin-netanyahu-s-adresse-a-la-knesset-avant-le-vote-sur-le-go-a77312d374.html"
+    },
+    {
+      "title": "Liban : à Beyrouth, peu d’espoir de changement avec Eisenkot à la tête du gouvernement israélien",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20261210-liban-%C3%A0-beyrouth-peu-d-espoir-de-changement-avec-eisenkot-%C3%A0-la-t%C3%AAte-du-gouvernement-isra%C3%A9lien",
+      "source": "France 24",
+      "publishedAt": "2026-12-10T17:08:02.000Z",
+      "summary": "L’éventuelle arrivée de Gadi Eisenkot au pouvoir en Israël est plutôt bien accueillie à Beyrouth, mais elle ne devrait pas entraîner de changement majeur dans les relations entre les deux pays. « Personne ne s’attend à un changement radical de la politique d’Israël envers le Liban », souligne Serge Berberi, corresponda",
+      "image": "https://s.france24.com/media/display/dfeb9212-f4b1-11f1-8d7e-af8654021c81/w:1024/p:16x9/FR-20261210-160901-161331-CS.jpg",
+      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/liban-a-beyrouth-peu-d-espoir-de-changement-avec-eisenkot-a-la-tete-du-g-d00fba1309.html"
+    },
+    {
+      "title": "REPLAY : discours de Gadi Eisenkot à la Knesset avant le vote de confiance",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20261210-replay-discours-de-gadi-eisenkot-%C3%A0-la-knesset-avant-le-vote-de-confiance",
+      "source": "France 24",
+      "publishedAt": "2026-12-10T17:05:05.000Z",
+      "summary": "Revivez le discours de Gadi Eisenkot le jeudi 10 décembre 2026 à la Knesset avant le vote de confiance des députés.",
+      "image": "https://s.france24.com/media/display/f2dba264-f4b5-11f1-810c-79671445f994/w:1024/p:16x9/FR-20261210-163622-170136-CS.jpg",
+      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/replay-discours-de-gadi-eisenkot-a-la-knesset-avant-le-vote-de-confiance-e1478eb9f0.html"
+    },
+    {
+      "title": "Gaza: cinq morts en lien avec les intempéries",
+      "url": "https://www.rfi.fr/fr/moyen-orient/20261210-gaza-cinq-morts-en-lien-avec-les-intemp%C3%A9ries",
+      "source": "RFI",
+      "publishedAt": "2026-12-10T16:56:00.000Z",
+      "summary": "Les intempéries ont fait cinq morts jeudi 10 décembre à Gaza, dont un nouveau-né victime d'hypothermie et quatre autres personnes tuées dans des effondrements provoqués par de fortes pluies et des vents violents, ont annoncé le ministère de la Santé et les secours.",
+      "image": "https://s.rfi.fr/media/display/53d94004-f4ba-11f1-9609-79671445f994/w:1024/p:16x9/AFP-20261210-E23A69F-v1-HighRes-PalestinianIsraelConflictGaza.jpg",
+      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/gaza-cinq-morts-en-lien-avec-les-intemperies-e69c4637f1.html"
+    },
+    {
+      "title": "Israël : Eisenkot promet de \"guérir\" une société divisée",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20261210-isra%C3%ABl-eisenkot-promet-de-gu%C3%A9rir-une-soci%C3%A9t%C3%A9-divis%C3%A9e",
+      "source": "France 24",
+      "publishedAt": "2026-12-10T16:55:11.000Z",
+      "summary": "Lors de son discours devant la Knesset avant le vote de confiance sur son gouvernement, Gadi Eisenkot a affirmé jeudi vouloir assurer l'existence d'Israël en tant qu'État \"juif, démocratique, égalitaire, libéral et fort\", en mettant l'accent sur la solidarité au sein d'une société profondément divisée.",
+      "image": "https://s.france24.com/media/display/44aba9be-f4ba-11f1-b6e8-f11af202405b/w:1024/p:16x9/MINIA-ISRAEL-2.jpg",
+      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/israel-eisenkot-promet-de-guerir-une-societe-divisee-6bc0b27470.html"
+    },
+    {
+      "title": "Intelligence artificielle : Macron évoque l'entrée dans le \"cinquième âge de la guerre\"",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20261210-intelligence-artificielle-macron-%C3%A9voque-l-entr%C3%A9e-dans-le-cinqui%C3%A8me-%C3%A2ge-de-la-guerre",
+      "source": "France 24",
+      "publishedAt": "2026-12-10T15:58:12.000Z",
+      "summary": "Emmanuel Macron a appelé jeudi 10 décembre à accélérer la transformation des armées françaises face à l'essor de l'intelligence artificielle et de la robotisation. Lors d'un discours devant l'École de guerre à Paris, le président français a évoqué l'entrée dans un \"cinquième âge de la guerre\", marqué par la généralisat",
+      "image": "https://s.france24.com/media/display/4b0faff6-f4b2-11f1-9aed-af8654021c81/w:1024/p:16x9/MINIA-MACRON.jpg",
       "category": "IA & Tech",
-      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/7-250-mah-en-chine-6-120-mah-chez-nous-pourquoi-le-xiaomi-18-perd-pres-d-549e1104b2.html"
+      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/intelligence-artificielle-macron-evoque-l-entree-dans-le-cinquieme-age-d-94ef38b95a.html"
+    },
+    {
+      "title": "Soudan: les États-Unis accentuent la pression sur les belligérants",
+      "url": "https://www.rfi.fr/fr/afrique/20261210-soudan-les-%C3%A9tats-unis-accentuent-la-pression-sur-les-bellig%C3%A9rants",
+      "source": "RFI",
+      "publishedAt": "2026-12-10T15:53:55.000Z",
+      "summary": "Les États-Unis souhaitent obtenir un cessez-le-feu de 90 jours afin de permettre l'acheminement de l’aide humanitaire à une population en proie à une guerre atroce qui dure depuis plus de 43 mois. Le secrétaire d'État américain, Marco Rubio, a affirmé ce mercredi 9 décembre que Washington multiplie les contacts avec de",
+      "image": "https://s.rfi.fr/media/display/a0339034-f4b1-11f1-9f79-f11af202405b/w:1024/p:16x9/AP26343765905480.jpg",
+      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/soudan-les-etats-unis-accentuent-la-pression-sur-les-belligerants-ba007256d7.html"
     }
   ]
 }
