@@ -1,168 +1,118 @@
 {
-  "updatedAt": "2026-12-09T13:37:11.318Z",
+  "updatedAt": "2026-12-10T04:34:19.117Z",
   "items": [
     {
-      "title": "Google dévoile Nano Banana 3, l’IA qui veut rendre Photoshop obsolète",
-      "url": "https://www.01net.com/actualites/google-devoile-nano-banana-3-lia-qui-veut-rendre-photoshop-obsolete.html",
-      "source": "01net",
-      "publishedAt": "2026-12-09T13:30:38.000Z",
-      "summary": "Google a dévoilé Nano Banana 3, son nouveau modèle d’IA qui permet de retoucher des images avec davantage de précision, d’isoler des éléments et de travailler sur des calques distincts. Déployé mondialement dès aujourd’hui, il vient notamment concurrencer les dernières avancées d’OpenAI dans la génération et la retouch",
-      "image": "https://www.01net.com/app/uploads/2026/12/Google-Nano-Banana-1344x896.jpg",
+      "title": "Nvidia : Jensen Huang a réduit son salaire à 1 dollar et renoncé à 189 millions de dollars d'actions",
+      "url": "https://www.france24.com/fr/%C3%A9co-tech/20261210-nvidia-jensen-huang-reduit-salaire-1-dollar-renonce-189-millions-dollars-actions",
+      "source": "France 24",
+      "publishedAt": "2026-12-10T02:16:06.000Z",
+      "summary": "Revenu à la tête du géant des puces Nvidia le 23 novembre après un scandale d'espionnage, Jensen Huang a accepté d'abaisser sa rémunération à un dollar par an, et a renoncé à tout programme d'actions jusqu'à fin janvier 2028, selon un document rendu public mercredi.",
+      "image": "https://s.france24.com/media/display/58b4c598-f43e-11f1-abf4-79671445f994/w:1024/p:16x9/AP26337580286360.jpg",
       "category": "IA & Tech",
-      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/google-devoile-nano-banana-3-l-ia-qui-veut-rendre-photoshop-obsolete-2610e440c6.html"
+      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/nvidia-jensen-huang-a-reduit-son-salaire-a-1-dollar-et-renonce-a-189-mil-bb4f7d210f.html"
     },
     {
-      "title": "Planète 9 introuvable, pourtant Claude et un astrophysicien ont déniché un voisin de Pluton",
-      "url": "https://www.frandroid.com/culture-tech/intelligence-artificielle/anthropic-claude-ai/3358459_planete-9-introuvable-pourtant-claude-et-un-astrophysicien-ont-deniche-un-voisin-de-pluton",
+      "title": "Rivian transforme son R2 en robotaxi pour Uber, mais il faudra attendre 2028",
+      "url": "https://www.frandroid.com/marques/rivian/3359291_rivian-transforme-son-r2-en-robotaxi-pour-uber-mais-il-faudra-attendre-2028",
       "source": "Frandroid",
-      "publishedAt": "2026-12-09T13:30:27.000Z",
-      "summary": "En moins de cinq heures et à partir d'une seule consigne, l'IA Claude Fable 5.2 a repéré un corps glacé de 700 à 900&nbsp;km au-delà de Neptune, caché dans des images publiques de la NASA. Si la découverte attend encore son tampon officiel, elle prouve qu'un chercheur seul armé d'une IA peut désormais rivaliser avec le",
-      "image": "https://img.frandroid.com/images.frandroid.com/wp-content/uploads/2026/12/espace.jpg?resize=1200,675&key=524d8733",
+      "publishedAt": "2026-12-09T23:21:51.000Z",
+      "summary": "Rivian transforme son SUV R2 en taxi autonome réservé à Uber, avec un lancement prévu en 2028 à San Francisco et Miami, puis dans 25 villes, Europe comprise.",
+      "image": "https://img.frandroid.com/images.frandroid.com/wp-content/uploads/2026/12/image-151.png?resize=1200,675&key=dec4b145",
       "category": "IA & Tech",
-      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/planete-9-introuvable-pourtant-claude-et-un-astrophysicien-ont-deniche-u-fd4cde1270.html"
+      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/rivian-transforme-son-r2-en-robotaxi-pour-uber-mais-il-faudra-attendre-2-ce98d0c359.html"
     },
     {
-      "title": "En RDC, un troisième candidat vaccin contre Ebola entre en phase de test en Ituri",
-      "url": "https://www.rfi.fr/fr/afrique/20261209-en-rdc-un-troisi%C3%A8me-candidat-vaccin-contre-ebola-entre-en-phase-de-test-en-ituri",
+      "title": "Alger et Brazzaville concrétisent leur collaboration dans les hydrocarbures",
+      "url": "https://www.rfi.fr/fr/afrique/20261210-alger-et-brazzaville-concr%C3%A9tisent-leur-collaboration-dans-les-hydrocarbures",
       "source": "RFI",
-      "publishedAt": "2026-12-09T13:32:56.000Z",
-      "summary": "En République démocratique du Congo, un troisième vaccin contre Ebola est désormais testé dans le cadre de l'essai clinique Tumaini. Les premiers participants ont reçu, ce lundi 7 décembre, le candidat vaccin développé par le laboratoire américain Moderna, à Bunia, dans la province de l'Ituri.",
-      "image": "https://s.rfi.fr/media/display/5d8ed39a-f3d2-11f1-8d40-f11af202405b/w:1024/p:16x9/2026-11-19T171627Z-1795590075-RC2G4OAXO2H7-RTRMADP-3-HEALTH-EBOLA-SCIENCE.jpg",
-      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/en-rdc-un-troisieme-candidat-vaccin-contre-ebola-entre-en-phase-de-test--22f270d7dd.html"
+      "publishedAt": "2026-12-10T03:31:20.000Z",
+      "summary": "Le ministre des Hydrocarbures du Congo-Brazzaville était en visite en Algérie. Au programme de sa visite de plusieurs jours : le renforcement de la coopération entre les deux pays dans le domaine des hydrocarbures.",
+      "image": "https://s.rfi.fr/media/display/b1d9d4c6-7c9f-11ed-8813-005056a90284/w:1024/p:16x9/AP18040499430331.jpg",
+      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/alger-et-brazzaville-concretisent-leur-collaboration-dans-les-hydrocarbu-e8fdbbcd69.html"
     },
     {
-      "title": "Procès de 47 jihadistes français à Bagdad: la perpétuité pour la grande majorité",
-      "url": "https://www.rfi.fr/fr/moyen-orient/20261209-proc%C3%A8s-de-47-jihadistes-fran%C3%A7ais-%C3%A0-bagdad-la-perp%C3%A9tuit%C3%A9-pour-la-grande-majorit%C3%A9",
+      "title": "La Guinée veut renégocier son partenariat minier avec la Chine",
+      "url": "https://www.rfi.fr/fr/afrique/20261210-la-guin%C3%A9e-veut-ren%C3%A9gocier-son-partenariat-minier-avec-la-chine",
       "source": "RFI",
-      "publishedAt": "2026-12-09T13:07:31.000Z",
-      "summary": "Ce mercredi 9 décembre, la cour criminelle de Bagdad a rendu les deux derniers verdicts contre les 47 détenus français accusés d’appartenance à l’État islamique, transférés des prisons du nord-est syrien en juillet 2025. Cela marque la fin de trois mois d’audiences au cours desquelles ont été jugés pour la première foi",
-      "image": "https://s.rfi.fr/media/display/4db60bc8-10bd-11ea-89d4-005056a99247/w:1024/p:16x9/000_1h126j_0.jpg",
-      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/proces-de-47-jihadistes-francais-a-bagdad-la-perpetuite-pour-la-grande-m-68b944a47e.html"
+      "publishedAt": "2026-12-10T03:30:52.000Z",
+      "summary": "La Guinée veut revoir les termes de son partenariat minier avec la Chine. En 2017, sous la présidence d’Alpha Condé, Conakry avait conclu avec Pékin un accord-cadre de 20 milliards de dollars pour financer ses infrastructures en contrepartie d’un accès à ses ressources minières. Près de dix ans plus tard, le bilan est ",
+      "image": "https://s.rfi.fr/media/display/56fe4978-c473-11f0-8b28-005056bfb2b6/w:1024/p:16x9/2025-11-12T132509Z-1454322725-RC2RPHAK8F6Z-RTRMADP-3-GUINEA-SWF-MININGREVENUES.jpg",
+      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/la-guinee-veut-renegocier-son-partenariat-minier-avec-la-chine-4fcd976827.html"
     },
     {
-      "title": "Malaisie: première victoire judiciaire pour six militants engagés dans la lutte contre la déforestation",
-      "url": "https://www.rfi.fr/fr/environnement/20261209-malaisie-premi%C3%A8re-victoire-judiciaire-pour-six-militants-engag%C3%A9s-dans-la-lutte-contre-la-d%C3%A9forestation",
+      "title": "En direct : l'Ukraine au menu de la conférence annuelle de Vladimir Poutine",
+      "url": "https://www.france24.com/fr/europe/20261210-en-direct-ukraine-russie-conference-annuelle-vladimir-poutine-zelensky",
+      "source": "France 24",
+      "publishedAt": "2026-12-10T01:17:43.000Z",
+      "summary": "Le président russe Vladimir Poutine tient jeudi sa grande conférence traditionnelle de fin d'année, alors que les Russes se préparent à passer une cinquième période des fêtes en temps de guerre, sans aucun cessez-le-feu en vue en Ukraine et alors que les incertitudes économiques se font croissantes en Russie. Suivez no",
+      "image": "https://s.france24.com/media/display/43f2e3f8-f437-11f1-9f2d-f11af202405b/w:1024/p:16x9/AP26343411374949.jpg",
+      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/en-direct-l-ukraine-au-menu-de-la-conference-annuelle-de-vladimir-poutin-ba8332409f.html"
+    },
+    {
+      "title": "Partage de messages antisémites sur Facebook : l'équipe de Jean-Luc Mélenchon plaide \"des erreurs\"",
+      "url": "https://www.france24.com/fr/france/20261210-france-presidentielle-jean-luc-melenchon-mediapart-partage-messages-antisemites-facebook-erreurs",
+      "source": "France 24",
+      "publishedAt": "2026-12-10T00:29:02.000Z",
+      "summary": "Mediapart affirme mercredi qu'au moins six messages antisémites ou complotistes ont été partagés sur les deux comptes Facebook du candidat à la présidentielle française Jean-Luc Mélenchon. L'équipe du prétendant insoumis plaide des \"erreurs\".",
+      "image": "https://s.france24.com/media/display/0c06c344-f430-11f1-941b-af8654021c81/w:1024/p:16x9/AP26311602599887.jpg",
+      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/partage-de-messages-antisemites-sur-facebook-l-equipe-de-jean-luc-melenc-64b3815c1b.html"
+    },
+    {
+      "title": "Union européenne: la Commission veut réduire les dépendances à l'importation",
+      "url": "https://www.rfi.fr/fr/europe/20261209-union-europ%C3%A9enne-la-commission-veut-r%C3%A9duire-les-d%C3%A9pendances-%C3%A0-l-importation",
       "source": "RFI",
-      "publishedAt": "2026-12-09T12:54:48.000Z",
-      "summary": "C'est une première victoire judiciaire pour six jeunes militants écologistes en Malaisie. La Haute Cour du pays a accepté, ce mercredi 9 décembre, d'examiner leur recours contre le gouvernement, auquel ils reprochent de ne pas en faire assez pour lutter contre la déforestation. Au cœur de cette bataille juridique, une ",
-      "image": "https://s.rfi.fr/media/display/14d0796e-5b0d-11ec-821e-005056bfb2b6/w:1024/p:16x9/000_Hkg9537511.jpg",
-      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/malaisie-premiere-victoire-judiciaire-pour-six-militants-engages-dans-la-d89c04fb87.html"
+      "publishedAt": "2026-12-09T23:49:24.000Z",
+      "summary": "La Commission européenne propose aux Vingt-Sept de lui donner les outils économiques, commerciaux et politiques pour faire face aux guerres et aux tensions commerciales. Elle cible notamment les produits dont l'approvisionnement dépend trop de quelques fournisseurs.",
+      "image": "https://s.rfi.fr/media/display/dfdce406-551a-11f1-8e74-005056bf30b7/w:1024/p:16x9/AP25177392830577-1.jpg",
+      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/union-europeenne-la-commission-veut-reduire-les-dependances-a-l-importat-e005587a4c.html"
     },
     {
-      "title": "Une frappe ukrainienne contre le port russe de Taganrog cause une \"tragédie majeure\"",
-      "url": "https://www.france24.com/fr/europe/20261209-russie-frappe-ukrainienne-contre-port-russe-taganrog-cause-trag%C3%A9die-majeure",
+      "title": "Le président colombien dénonce un attentat meurtrier contre son hélicoptère",
+      "url": "https://www.france24.com/fr/am%C3%A9riques/20261209-le-pr%C3%A9sident-colombien-d%C3%A9nonce-un-attentat-meurtrier-contre-son-h%C3%A9licopt%C3%A8re",
       "source": "France 24",
-      "publishedAt": "2026-12-09T12:49:38.000Z",
-      "summary": "Le gouverneur de la région russe de Rostov a qualifié de \"tragédie majeure\" une frappe ukrainienne contre la ville portuaire de Taganrog, dans le sud-ouest de la Russie. Le bilan humain de cette attaque n'a pas encore été rendu public.",
-      "image": "https://s.france24.com/media/display/044f388c-f3ce-11f1-9e1a-79671445f994/w:1024/p:16x9/AP23209539719521.jpg",
-      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/une-frappe-ukrainienne-contre-le-port-russe-de-taganrog-cause-une-traged-2aae2496a4.html"
+      "publishedAt": "2026-12-09T23:37:39.000Z",
+      "summary": "Un drone s'est abattu sur une maison près de la zone d'atterrissage de l'hélicoptère du président colombien, mercredi près de la frontière avec l'Équateur, où sévissent plusieurs groupes armés. Abelardo de la Espriella dénonce un \"attentat terroriste\" qui a fait un mort et un blessé en état critique.",
+      "image": "https://s.france24.com/media/display/85550ffa-f429-11f1-8b46-f7e012e49acf/w:1024/p:16x9/aa53675769aed2eec03a04f970af6435b1b8be52.jpg",
+      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/le-president-colombien-denonce-un-attentat-meurtrier-contre-son-helicopt-f5001bfd00.html"
     },
     {
-      "title": "En Allemagne, l'extrême droite à la tête d'une région, une première depuis 1945",
-      "url": "https://www.france24.com/fr/vid%C3%A9o/20261209-en-allemagne-l-extr%C3%AAme-droite-%C3%A0-la-t%C3%AAte-d-une-r%C3%A9gion-une-premi%C3%A8re-depuis-1945",
-      "source": "France 24",
-      "publishedAt": "2026-12-09T12:47:59.000Z",
-      "summary": "Le candidat de l'Alternative pour l'Allemagne (AfD) Ulrich Siegmund a été élu mardi à la tête de la région de Saxe-Anhalt, une responsabilité jamais exercée par un membre de l'extrême droite en Allemagne depuis 1945.",
-      "image": "https://s.france24.com/media/display/45ac0260-f3ba-11f1-ac70-39135063a4e7/w:1024/p:16x9/FR-20261209-110756-110936-CS.jpg",
-      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/en-allemagne-l-extreme-droite-a-la-tete-d-une-region-une-premiere-depuis-82499dc6aa.html"
-    },
-    {
-      "title": "Israël: Gadi Eisenkot s'apprête à légaliser les exemptions militaires des ultra-orthodoxes",
-      "url": "https://www.rfi.fr/fr/podcasts/la-fabrique-du-monde/20261209-isra%C3%ABl-gadi-eisenkot-s-appr%C3%AAte-%C3%A0-l%C3%A9galiser-les-exemptions-militaires-des-ultra-orthodoxes",
+      "title": "Israël: à la veille du vote de confiance, Eisenkot dévoile ses futurs ministres",
+      "url": "https://www.rfi.fr/fr/moyen-orient/20261209-isra%C3%ABl-%C3%A0-la-veille-du-vote-de-confiance-eisenkot-d%C3%A9voile-ses-futurs-ministres",
       "source": "RFI",
-      "publishedAt": "2026-12-09T12:41:21.000Z",
-      "summary": "Ce sont les ultimes tractations pour la formation du nouveau gouvernement israélien : Gadi Eisenkot doit convaincre un petit parti ultra-orthodoxe pour s’assurer du vote de confiance de la Knesset, qui aura lieu ce jeudi 10 décembre. Et il devra, pour ce faire, trahir l’une de ses principales promesses de campagne.",
-      "image": "https://s.rfi.fr/media/display/fe1cdeae-ee1b-11f1-8011-7f8fe5b7a3f8/w:1024/p:16x9/AP26321816334773.jpg",
-      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/israel-gadi-eisenkot-s-apprete-a-legaliser-les-exemptions-militaires-des-8323fc3fed.html"
+      "publishedAt": "2026-12-09T23:00:00.000Z",
+      "summary": "L'ancien général Gadi Eisenkot a dévoilé ce mercredi 9 décembre, à la veille du vote de confiance de la Knesset, les contours d'un gouvernement aux sensibilités politiques très différentes. Le Premier ministre sortant, Benyamin Netanyahu, a de son côté réaffirmé qu'Israël devait faire tomber le régime iranien.",
+      "image": "https://s.rfi.fr/media/display/73f68972-f420-11f1-9ef7-f7e012e49acf/w:1024/p:16x9/AP26343396271613.jpg",
+      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/israel-a-la-veille-du-vote-de-confiance-eisenkot-devoile-ses-futurs-mini-6c354b661b.html"
     },
     {
-      "title": "Russie: un Américain condamné à dix ans et demi de prison pour trafic de drogue",
-      "url": "https://www.rfi.fr/fr/europe/20261209-russie-un-am%C3%A9ricain-condamn%C3%A9-%C3%A0-dix-ans-et-demi-de-prison-pour-trafic-de-drogue",
-      "source": "RFI",
-      "publishedAt": "2026-12-09T12:35:10.000Z",
-      "summary": "Un tribunal de Moscou a condamné un citoyen américain à dix ans et six mois d'emprisonnement pour trafic de drogue, a annoncé le service de presse des tribunaux de la capitale russe dans un communiqué. Le jugement, rendu le 2 décembre et révélé ce mercredi 9 décembre, intervient alors que des spéculations circulent sur",
-      "image": "https://s.rfi.fr/media/display/4bc9a064-0d3d-11ea-906a-005056a9aa4d/w:1024/p:16x9/000_DV794496_0.jpg",
-      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/russie-un-americain-condamne-a-dix-ans-et-demi-de-prison-pour-trafic-de--f78c9e9a09.html"
-    },
-    {
-      "title": "Le Liban rouvre des routes bloquées par les partisans du Hezbollah",
-      "url": "https://www.france24.com/fr/vid%C3%A9o/20261209-le-liban-rouvre-des-routes-bloqu%C3%A9es-par-les-partisans-du-hezbollah",
+      "title": "Carney appelle à la création d'un \"conseil international de stabilité technologique\"",
+      "url": "https://www.france24.com/fr/info-en-continu/20261209-carney-appelle-%C3%A0-la-cr%C3%A9ation-d-un-conseil-international-de-stabilit%C3%A9-technologique",
       "source": "France 24",
-      "publishedAt": "2026-12-09T12:33:29.000Z",
-      "summary": "Ce mercredi 9 décembre, l’armée libanaise est intervenue pour rouvrir les routes bloquées par des partisans du Hezbollah à Beyrouth et dans sa banlieue. Plus tôt, des sympathisants du mouvement avaient incendié des pneus pour bloquer plusieurs artères principales, dont celle menant à l’aéroport international de Beyrout",
-      "image": "https://s.france24.com/media/display/9af411e2-f3cc-11f1-bcd7-df3a0fed33c3/w:1024/p:16x9/LIBAN-Minia.jpg",
-      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/le-liban-rouvre-des-routes-bloquees-par-les-partisans-du-hezbollah-f4004772cd.html"
+      "publishedAt": "2026-12-09T22:35:42.000Z",
+      "summary": "Le Premier ministre canadien Mark Carney a appelé mercredi à la création d'un \"conseil international de stabilité technologique\" dans un contexte de risques croissants posés par le développement de l'intelligence artificielle (IA) et de multiplication des cyberattaques facilitées par l'IA.",
+      "image": "https://s.france24.com/media/display/ddaabe10-f420-11f1-bf84-f11af202405b/w:1024/p:16x9/a15b5ad28d225e4bd4d4a49192f355ab00be5b8f.jpg",
+      "category": "IA & Tech",
+      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/carney-appelle-a-la-creation-d-un-conseil-international-de-stabilite-tec-0fc46fc9d2.html"
     },
     {
-      "title": "Etats-Unis : Alexandria Ocasio-Cortez candidate au Sénat en 2028",
-      "url": "https://www.france24.com/fr/vid%C3%A9o/20261209-etats-unis-alexandria-ocasio-cortez-candidate-au-s%C3%A9nat-en-2028",
-      "source": "France 24",
-      "publishedAt": "2026-12-09T12:29:20.000Z",
-      "summary": "Alexandria Ocasio-Cortez, figure majeure de la gauche américaine, a annoncé mardi sa candidature au Sénat en 2028, mettant ainsi fin à des rumeurs qui lui prêtaient une ambition présidentielle dès cette année-là.",
-      "image": "https://s.france24.com/media/display/e2cf338a-f3cb-11f1-8136-f7b4084201d8/w:1024/p:16x9/capture-63aa0db4.jpg",
-      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/etats-unis-alexandria-ocasio-cortez-candidate-au-senat-en-2028-612c04ee48.html"
-    },
-    {
-      "title": "Budget de l'État : le Sénat vote sa copie, en attendant un nouveau 49.3",
-      "url": "https://www.france24.com/fr/vid%C3%A9o/20261209-budget-de-l-%C3%A9tat-le-s%C3%A9nat-vote-sa-copie-en-attendant-un-nouveau-49-3",
-      "source": "France 24",
-      "publishedAt": "2026-12-09T12:24:01.000Z",
-      "summary": "Le Sénat s'apprête à adopter mercredi le projet de budget de l'État pour 2027 après l'avoir modifié, espérant peser sur la copie finale retenue par le gouvernement et promise elle aussi à un 49.3, activé probablement dès vendredi à l'Assemblée nationale.",
-      "image": "https://s.france24.com/media/display/12f67b6e-f3cb-11f1-b5a4-5de9780a06fa/w:1024/p:16x9/capture-7a1bf8fc.jpg",
-      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/budget-de-l-etat-le-senat-vote-sa-copie-en-attendant-un-nouveau-49-3-7b2e8a180f.html"
-    },
-    {
-      "title": "Denis Villeneuve conclut sa trilogie \"Dune\" avec un thriller sombre",
-      "url": "https://www.france24.com/fr/vid%C3%A9o/20261209-denis-villeneuve-conclut-sa-trilogie-dune-avec-un-thriller-sombre",
-      "source": "France 24",
-      "publishedAt": "2026-12-09T12:06:09.000Z",
-      "summary": "Avec la sortie de \"Dune : Troisième Partie\" le 16 décembre, Denis Villeneuve dit mettre \"avec mélancolie\" un point final à sa trilogie, l'une des plus grandes oeuvres du cinéma de science-fiction de ces dernières années.",
-      "image": "https://s.france24.com/media/display/c5b38a1a-f3c8-11f1-baf2-6f4f4903fd92/w:1024/p:16x9/capture-7155fa4e.jpg",
-      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/denis-villeneuve-conclut-sa-trilogie-dune-avec-un-thriller-sombre-dce4417f85.html"
-    },
-    {
-      "title": "Amazon brade ses produits phares pour Noël : jusqu’à -58 % sur les Echo, Fire TV 4K et tablettes Alexa",
-      "url": "https://www.frandroid.com/bons-plans/3355227_amazon-brade-ses-produits-phares-pour-noel-jusqua-58-sur-les-echo-fire-tv-4k-et-tablettes-alexa",
+      "title": "TF1 et M6 retentent la fusion : qu’est ce qui a changé depuis le premier échec de 2022 ?",
+      "url": "https://www.frandroid.com/culture-tech/3359321_tf1-et-m6-retentent-la-fusion-quest-ce-qui-a-change-depuis-le-premier-echec-de-2022",
       "source": "Frandroid",
-      "publishedAt": "2026-12-09T11:49:58.000Z",
-      "summary": "À la recherche de bonnes affaires tech à glisser sous le sapin sans exploser votre budget ? À quelques jours de Noël, Amazon casse les prix de ses produits phares : écrans connectés Echo Show, enceintes Echo Dot, mais aussi ses nouvelles tablettes Alexa et ses lecteurs Fire TV 4K. Les remises s'étendent de 9 % à 58 %, ",
-      "image": "https://img.frandroid.com/images.frandroid.com/wp-content/uploads/2026/12/amazon-1-1.jpg?resize=1200,675&key=d1caa219",
+      "publishedAt": "2026-12-09T23:07:22.000Z",
+      "summary": "Bouygues, TF1 et RTL Group ont signé ce mercredi 9 décembre 2026 un protocole d'accord pour que TF1 rachète M6, valorisé 1,9 milliard d'euros. Un premier projet de fusion avait été abandonné en 2022, face aux exigences de l'Autorité de la concurrence.",
+      "image": "https://img.frandroid.com/images.frandroid.com/wp-content/uploads/2026/12/nouvelle-tentative-fusion-tf1-m6.png?resize=1200,675&key=3f86ee94",
       "category": "IA & Tech",
-      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/amazon-brade-ses-produits-phares-pour-noel-jusqu-a-58-sur-les-echo-fire--7b21788fc8.html"
+      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/tf1-et-m6-retentent-la-fusion-qu-est-ce-qui-a-change-depuis-le-premier-e-4812e0c195.html"
     },
     {
-      "title": "Cameroun : Maurice Kamto candidat aux législatives de février 2027",
-      "url": "https://www.france24.com/fr/vid%C3%A9o/20261209-cameroun-maurice-kamto-candidat-aux-l%C3%A9gislatives-de-f%C3%A9vrier-2027",
-      "source": "France 24",
-      "publishedAt": "2026-12-09T11:46:53.000Z",
-      "summary": "Maurice Kamto, ancien président du Mouvement pour la renaissance du Cameroun sera candidat aux législatives du 7 février 2027. Son parti avait boycotté les élections législatives et municipales de 2020, ce qui l’avait empêché d’être candidat à l’élection présidentielle d’octobre 2025.",
-      "image": "https://s.france24.com/media/display/6e253fe0-f3c4-11f1-bd98-39135063a4e7/w:1024/p:16x9/CMR-KAMTO.jpg",
-      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/cameroun-maurice-kamto-candidat-aux-legislatives-de-fevrier-2027-a14225fcf1.html"
-    },
-    {
-      "title": "🔴 Emmanuel Macron a demandé à Laurent Nuñez de \"nouvelles consultations\" sur les dates de l'élection présidentielle",
-      "url": "https://www.france24.com/fr/france/20261209-france-pr%C3%A9sidentielle-2027-macron-a-demand%C3%A9-nu%C3%B1ez-nouvelles-consultations-sur-dates-%C3%A9lection",
-      "source": "France 24",
-      "publishedAt": "2026-12-09T10:33:29.000Z",
-      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/emmanuel-macron-a-demande-a-laurent-nunez-de-nouvelles-consultations-sur-a40dc7d286.html"
-    },
-    {
-      "title": "Papouasie indonésienne: 64 morts et 11 000 déplacés après une semaine d'émeutes",
-      "url": "https://www.rfi.fr/fr/asie-pacifique/20261209-papouasie-indon%C3%A9sienne-64-morts-et-11-000-d%C3%A9plac%C3%A9s-apr%C3%A8s-une-semaine-d-%C3%A9meutes",
-      "source": "RFI",
-      "publishedAt": "2026-12-09T10:19:43.000Z",
-      "summary": "L'armée indonésienne a annoncé avoir évacué par voie aérienne plus de 5 100 habitants d'une ville en proie à des émeutes dans la région de Papouasie, à la suite d'une vague de violences qui a fait 64 morts la semaine dernière. Les personnes ont rejoint Jayapura, la plus grande ville de la région. Certaines ont pu retou",
-      "image": "https://s.rfi.fr/media/display/65935ad4-f3b4-11f1-84bc-6f4f4903fd92/w:1024/p:16x9/2026-12-08T132922Z-4659938-RC2P3PAK2P03-RTRMADP-3-INDONESIA-CONFLICT-PAPUA.jpg",
-      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/papouasie-indonesienne-64-morts-et-11-000-deplaces-apres-une-semaine-d-e-e546061c93.html"
-    },
-    {
-      "title": "La colère du Hezbollah éclate dans la rue, grands axes bloqués à Beyrouth",
-      "url": "https://www.france24.com/fr/vid%C3%A9o/20261209-la-col%C3%A8re-du-hezbollah-%C3%A9clate-dans-la-rue-grands-axes-bloqu%C3%A9s-%C3%A0-beyrouth",
-      "source": "France 24",
-      "publishedAt": "2026-12-09T10:11:39.000Z",
-      "summary": "Des partisans du Hezbollah ont bloqué mercredi matin des routes principales à Beyrouth et dans sa banlieue, première démonstration de force de cette ampleur depuis le début de la confrontation du groupe pro-iranien avec les autorités qui veulent le désarmer.",
-      "image": "https://s.france24.com/media/display/b4433132-f3b8-11f1-8908-bb901a9e300d/w:1024/p:16x9/2026-12-09T091732Z-444087899-RC294PAXG4G5-RTRMADP-3-LEBANON-SECURITY-HEZBOLLAH-PROTEST.jpg",
-      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/la-colere-du-hezbollah-eclate-dans-la-rue-grands-axes-bloques-a-beyrouth-d5fcb9e793.html"
+      "title": "7 250 mAh en Chine, 6 120 mAh chez nous : pourquoi le Xiaomi 18 perd près d’un sixième de sa batterie en passant la frontière",
+      "url": "https://www.frandroid.com/marques/xiaomi/3359305_7-250-mah-en-chine-6-120-mah-chez-nous-pourquoi-le-xiaomi-18-perd-pres-dun-sixieme-de-sa-batterie-en-passant-la-frontiere",
+      "source": "Frandroid",
+      "publishedAt": "2026-12-09T22:47:04.000Z",
+      "summary": "Alors que Xiaomi officialise une batterie massive de 7&nbsp;250&nbsp;mAh pour le Xiaomi&nbsp;18 en Chine, la version destinée à l'Europe devrait se contenter de 6&nbsp;120&nbsp;mAh. Une cure d'amaigrissement sévère qui ferait reculer le futur compact par rapport au Xiaomi&nbsp;17 qu'il remplace.",
+      "image": "https://img.frandroid.com/images.frandroid.com/wp-content/uploads/2026/12/image-154.png?resize=1200,675&key=5066733c",
+      "category": "IA & Tech",
+      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/7-250-mah-en-chine-6-120-mah-chez-nous-pourquoi-le-xiaomi-18-perd-pres-d-549e1104b2.html"
     }
   ]
 }
