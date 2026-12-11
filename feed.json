@@ -1,170 +1,173 @@
 {
-  "updatedAt": "2026-12-10T20:11:51.094Z",
+  "updatedAt": "2026-12-11T10:12:52.316Z",
   "items": [
     {
-      "title": "Sony débranche aujourd’hui l’application PlayStation Plus sur PC : voici comment sauver vos parties avant la coupure",
-      "url": "https://www.frandroid.com/marques/3360991_sony-debranche-aujourdhui-lapplication-playstation-plus-sur-pc-voici-comment-sauver-vos-parties-avant-la-coupure",
+      "title": "Besoin d’une alternative à Claude Code et OpenAI Codex ? Voici Lumo Code, un agent de codage qui protège (vraiment) vos projets",
+      "url": "https://www.frandroid.com/culture-tech/intelligence-artificielle/3361179_besoin-dune-alternative-a-claude-code-et-openai-codex-voici-lumo-code-un-agent-de-codage-qui-protege-vraiment-vos-projets",
       "source": "Frandroid",
-      "publishedAt": "2026-12-10T18:16:58.000Z",
-      "summary": "Sony coupe l'application PlayStation Plus pour PC, qui permettait aux abonnés Premium de jouer en streaming sans console.",
-      "image": "https://img.frandroid.com/images.frandroid.com/wp-content/uploads/2026/12/playstation-games-on-pc-featured-image-01-en-16apr24.jpg?resize=1200,675&key=1369082b",
+      "publishedAt": "2026-12-11T10:08:43.000Z",
+      "summary": "Lumo continue d'évoluer. Après sa v2 déployée cet été et le lancement de sa propre application de bureau, Lumo Desktop, l'IA de Proton lance cette fois-ci Lumo Code. Cet agent de codage adossé à des serveurs européens se présente comme un OpenAI Codex plus respectueux de la vie privée.",
+      "image": "https://img.frandroid.com/images.frandroid.com/wp-content/uploads/2026/12/lumo-code.png?resize=1200,675&key=64a639aa",
       "category": "IA & Tech",
-      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/sony-debranche-aujourd-hui-l-application-playstation-plus-sur-pc-voici-c-5c28d62a1f.html"
+      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/besoin-d-une-alternative-a-claude-code-et-openai-codex-voici-lumo-code-u-e05d071c75.html"
     },
     {
-      "title": "L’imprimante Qidi Q2 perd 120 € pour découvrir l’impression 3D avec un caisson chauffé",
-      "url": "https://www.frandroid.com/bons-plans/3360511_limprimante-qidi-q2-perd-120-e-pour-decouvrir-limpression-3d-avec-un-caisson-chauffe",
-      "source": "Frandroid",
-      "publishedAt": "2026-12-10T17:24:00.000Z",
-      "summary": "La Qidi Q2 est une imprimante 3D fermée, avec laquelle vous allez pouvoir matérialiser toutes vos envies. Elle se retrouve à 379 euros sur Joybuy au lieu de 499 euros.",
-      "image": "https://img.frandroid.com/images.frandroid.com/wp-content/uploads/2026/12/qidi-q2-2.jpg?resize=1200,675&key=56160093",
+      "title": "Nvidia a trouvé la solution pour empêcher ses puces IA de se retrouver en Chine",
+      "url": "https://www.01net.com/actualites/nvidia-a-trouve-la-solution-pour-empecher-ses-puces-ia-de-se-retrouver-en-chine.html",
+      "source": "01net",
+      "publishedAt": "2026-12-11T10:05:31.000Z",
+      "summary": "Nvidia veut éviter un nouveau scandale de puces d'IA qu'elle vend et qui se retrouvent comme par magie en Chine, là où elles sont sous embargo américain. L'entreprise dit avoir trouvé une solution, comme l'a expliqué son patron Jensen Huang.",
+      "image": "https://www.01net.com/app/uploads/2025/12/nvidia-logo-carte-graphique-gpu-1344x896.jpg",
       "category": "IA & Tech",
-      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/l-imprimante-qidi-q2-perd-120-pour-decouvrir-l-impression-3d-avec-un-cai-eb35004b4d.html"
+      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/nvidia-a-trouve-la-solution-pour-empecher-ses-puces-ia-de-se-retrouver-e-9fd00b1f5e.html"
     },
     {
-      "title": "La Knesset se réunit avant le vote de confiance au gouvernement de Gadi Eisenkot",
-      "url": "https://fr.euronews.com/2026/12/10/la-knesset-se-reunit-avant-le-vote-de-confiance-au-gouvernement-de-gadi-eisenkot",
-      "source": "Euronews",
-      "publishedAt": "2026-12-10T19:21:54.000Z",
-      "summary": "Le parlement israélien devrait voter dans la soirée en faveur d'un gouvernement dirigé par Gadi Eisenkot, qui mettrait fin au mandat de Benjamin Netanyahu. Le scrutin intervient après des semaines de pourparlers de coalition.",
-      "image": "https://images.euronews.com/articles/stories/10/02/92/97/696x392_cmsv2_c3ee2af1-2380-57ae-8e5e-4a4ba8221533-10029297.jpg",
-      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/la-knesset-se-reunit-avant-le-vote-de-confiance-au-gouvernement-de-gadi--6f360bb8e6.html"
-    },
-    {
-      "title": "Allemagne : fraîchement investie, l'extrême-droite s'attaque à l'audiovisuel public en Saxe-Anhalt",
-      "url": "https://www.france24.com/fr/europe/20261210-allemagne-fra%C3%AEchement-investie-l-extr%C3%AAme-droite-s-attaque-%C3%A0-l-audiovisuel-public-en-saxe-anhalt",
-      "source": "France 24",
-      "publishedAt": "2026-12-10T18:41:37.000Z",
-      "summary": "Deux jours seulement après l'accession au pouvoir du leader d'extrême-droite Ulrich Siegmund en Saxe-Anhalt, son parti l'Alternative pour l'Allemagne (AfD) a déposé une motion visant à résilier les contrats avec les médias publics, appliquant une promesse de campagne. L'association des journalistes allemands dénonce un",
-      "image": "https://s.france24.com/media/display/d56e3202-f4d1-11f1-a90b-79671445f994/w:1024/p:16x9/AP26342435314460.jpg",
-      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/allemagne-fraichement-investie-l-extreme-droite-s-attaque-a-l-audiovisue-8d59e62bf0.html"
-    },
-    {
-      "title": "L'Union Européenne va légiférer pour mettre fin à l'élevage des poules en cage",
-      "url": "https://www.france24.com/fr/%C3%A9missions/%C3%A9l%C3%A9ment-terre-la-quotidienne/20261210-l-union-europ%C3%A9enne-va-l%C3%A9gif%C3%A9rer-pour-mettre-fin-%C3%A0-l-%C3%A9levage-des-poules-en-cage",
-      "source": "France 24",
-      "publishedAt": "2026-12-10T18:32:32.000Z",
-      "summary": "La Commission Européenne a proposé d'interdire d'ici 12 ans l'élevage de poules pondeuses en cages. Un tiers des poules pondeuses sont toujours élevées en cage dans l'UE, avec des disparités importantes selon les pays. La Commission Européenne a été contrainte d'agir par la Cour de Justice de l'Union Européenne. Elle a",
-      "image": "https://s.france24.com/media/display/b8858108-f4c3-11f1-8ec9-af8654021c81/w:1024/p:16x9/capture-9853d7db.jpg",
-      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/l-union-europeenne-va-legiferer-pour-mettre-fin-a-l-elevage-des-poules-e-77019fb5df.html"
-    },
-    {
-      "title": "Angola: le MPLA, parti au pouvoir, désigne Manuel Homem comme candidat à la présidentielle de 2027",
-      "url": "https://www.rfi.fr/fr/afrique/20261210-angola-le-mpla-parti-au-pouvoir-d%C3%A9signe-manuel-homem-comme-candidat-%C3%A0-la-pr%C3%A9sidentielle-de-2027",
+      "title": "Faux discours pro-AES: les dessous du business des voix générées par IA",
+      "url": "https://www.rfi.fr/fr/podcasts/les-dessous-de-l-infox-la-chronique/20261211-faux-discours-pro-aes-les-dessous-du-business-des-voix-g%C3%A9n%C3%A9r%C3%A9es-par-ia",
       "source": "RFI",
-      "publishedAt": "2026-12-10T18:16:53.000Z",
-      "summary": "C’est désormais officiel : le MPLA a choisi son candidat pour tenter de conserver le pouvoir en Angola. Il s’agit de Manuel Homem, actuel ministre de l’Intérieur. À 47 ans, il est appelé à prendre la relève de l’actuel président João Lourenço, qui ne peut pas briguer un troisième mandat. Le président angolais a par ail",
-      "image": "https://s.rfi.fr/media/display/6b7a52f2-f4b0-11f1-a104-efe0e62d6892/w:1024/p:16x9/manuel-homem-mpla.jpeg",
-      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/angola-le-mpla-parti-au-pouvoir-designe-manuel-homem-comme-candidat-a-la-ef5c36e464.html"
-    },
-    {
-      "title": "Le ministre estonien: guerres russe et iranienne liées, 2027 pourrait être plus dangereux",
-      "url": "https://fr.euronews.com/2026/12/10/le-ministre-estonien-guerres-russe-et-iranienne-liees-2027-pourrait-etre-plus-dangereux",
-      "source": "Euronews",
-      "publishedAt": "2026-12-10T18:15:35.000Z",
-      "summary": "Le ministre estonien des Affaires étrangères a rejoint des dirigeants européens au Doha Forum pour renforcer le partenariat avec le Golfe, alors qu'en l'absence de fin aux guerres iranienne et russe, 2027 pourrait être une année encore \"plus dangereuse\" pour le monde.",
-      "image": "https://images.euronews.com/articles/stories/10/02/41/36/696x392_cmsv2_4d928954-d001-520c-a859-837e03da0f7e-10024136.jpg",
-      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/le-ministre-estonien-guerres-russe-et-iranienne-liees-2027-pourrait-etre-390620e30c.html"
-    },
-    {
-      "title": "À Bali, Prabowo présente une refonte massive de l’économie indonésienne au New Asia Forum",
-      "url": "https://fr.euronews.com/2026/12/10/a-bali-prabowo-presente-une-refonte-massive-de-leconomie-indonesienne-au-new-asia-forum",
-      "source": "Euronews",
-      "publishedAt": "2026-12-10T18:07:32.000Z",
-      "summary": "Lors d'un forum à Bali, le président indonésien promet de réduire le secteur public, de vendre des hôtels et d'ouvrir les infrastructures aux investisseurs privés. Derrière se trouve Danantara, le fonds au cœur d'une refonte majeure de l'économie.",
-      "image": "https://images.euronews.com/articles/stories/10/02/85/19/696x392_cmsv2_1145d8a0-34c2-5703-889f-7e00c9170d8e-10028519.jpg",
-      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/a-bali-prabowo-presente-une-refonte-massive-de-l-economie-indonesienne-a-5765249170.html"
-    },
-    {
-      "title": "Gadi Eisenkot promet d'être ferme face aux ennemis d'Israël et de «guérir» sa société fracturée",
-      "url": "https://www.rfi.fr/fr/moyen-orient/20261210-gadi-eisenkot-promet-d-%C3%AAtre-ferme-face-aux-ennemis-d-isra%C3%ABl-et-de-gu%C3%A9rir-sa-soci%C3%A9t%C3%A9-fractur%C3%A9e",
-      "source": "RFI",
-      "publishedAt": "2026-12-10T18:04:10.000Z",
-      "summary": "Sauf coup de théâtre, l'ex-chef d'état-major âgé de 66 ans, qui dirige une coalition hétéroclite regroupant des partis allant de la gauche à la droite nationaliste, doit obtenir jeudi soir la confiance du Parlement et succéder à Benjamin Netanyahu, dont le long règne a divisé le pays.",
-      "image": "https://s.rfi.fr/media/display/9730cea6-f4bc-11f1-8a5c-f11af202405b/w:1024/p:16x9/2026-12-10T161730Z-809674867-RC225PA9S6SQ-RTRMADP-3-ISRAEL-POLITICS.jpg",
-      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/gadi-eisenkot-promet-d-etre-ferme-face-aux-ennemis-d-israel-et-de-guerir-50e6e60f38.html"
-    },
-    {
-      "title": "Colombie : après l'attaque au drone contre le président, les autorités accusent la guérilla des FARC",
-      "url": "https://fr.euronews.com/2026/12/10/colombie-apres-lattaque-au-drone-contre-le-president-les-autorites-a-la-recherche-des-aute",
-      "source": "Euronews",
-      "publishedAt": "2026-12-10T17:53:20.000Z",
-      "summary": "L'attentat contre le président colombien à Pasto a déjà fait deux morts. Les autorités enquêtent sur l'implication possible des FARC, tandis que les États-Unis offrent leur aide pour retrouver les responsables.",
-      "image": "https://images.euronews.com/articles/stories/10/02/91/74/696x392_cmsv2_a29e4e07-59c7-55d2-b243-a7c319f38ab3-10029174.jpg",
-      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/colombie-apres-l-attaque-au-drone-contre-le-president-les-autorites-accu-7906c91645.html"
-    },
-    {
-      "title": "Russie: face à la presse et aux Russes, Vladimir Poutine réaffirme ses objectifs en Ukraine",
-      "url": "https://www.rfi.fr/fr/europe/20261210-russie-face-%C3%A0-la-presse-et-aux-russes-vladimir-poutine-r%C3%A9affirme-ses-objectifs-en-ukraine",
-      "source": "RFI",
-      "publishedAt": "2026-12-10T17:27:24.000Z",
-      "summary": "Contrairement à 2025 et pour le 25ᵉ anniversaire de ce rendez-vous retransmis en direct où journalistes et simples citoyens sont appelés à interroger le président russe, la sobriété cette année était de mise.",
-      "image": "https://s.rfi.fr/media/display/7fd14214-f4a7-11f1-b8b1-af8654021c81/w:1024/p:16x9/AP26344488096774.jpg",
-      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/russie-face-a-la-presse-et-aux-russes-vladimir-poutine-reaffirme-ses-obj-5e6f914036.html"
-    },
-    {
-      "title": "REPLAY : Benjamin Netanyahu s'adresse à la Knesset avant le vote sur le gouvernement Eisenkot",
-      "url": "https://www.france24.com/fr/vid%C3%A9o/20261210-replay-benjamin-netanyahu-s-adresse-%C3%A0-la-knesset-avant-le-vote-sur-le-gouvernement-eisenkot",
-      "source": "France 24",
-      "publishedAt": "2026-12-10T17:19:14.000Z",
-      "summary": "Revivez la prise de parole du Premier ministre israélien Benjamin Netanyahu à la Knesset le jeudi 10 décembre 2026 alors que Gadi Eisenkot a réussi à trouver un accord de coalition pour former un gouvernement.",
-      "image": "https://s.france24.com/media/display/d9c2638a-f4ba-11f1-98b3-f11af202405b/w:1024/p:16x9/FR-20261210-170355-173622-CS.jpg",
-      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/replay-benjamin-netanyahu-s-adresse-a-la-knesset-avant-le-vote-sur-le-go-a77312d374.html"
-    },
-    {
-      "title": "Liban : à Beyrouth, peu d’espoir de changement avec Eisenkot à la tête du gouvernement israélien",
-      "url": "https://www.france24.com/fr/vid%C3%A9o/20261210-liban-%C3%A0-beyrouth-peu-d-espoir-de-changement-avec-eisenkot-%C3%A0-la-t%C3%AAte-du-gouvernement-isra%C3%A9lien",
-      "source": "France 24",
-      "publishedAt": "2026-12-10T17:08:02.000Z",
-      "summary": "L’éventuelle arrivée de Gadi Eisenkot au pouvoir en Israël est plutôt bien accueillie à Beyrouth, mais elle ne devrait pas entraîner de changement majeur dans les relations entre les deux pays. « Personne ne s’attend à un changement radical de la politique d’Israël envers le Liban », souligne Serge Berberi, corresponda",
-      "image": "https://s.france24.com/media/display/dfeb9212-f4b1-11f1-8d7e-af8654021c81/w:1024/p:16x9/FR-20261210-160901-161331-CS.jpg",
-      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/liban-a-beyrouth-peu-d-espoir-de-changement-avec-eisenkot-a-la-tete-du-g-d00fba1309.html"
-    },
-    {
-      "title": "REPLAY : discours de Gadi Eisenkot à la Knesset avant le vote de confiance",
-      "url": "https://www.france24.com/fr/vid%C3%A9o/20261210-replay-discours-de-gadi-eisenkot-%C3%A0-la-knesset-avant-le-vote-de-confiance",
-      "source": "France 24",
-      "publishedAt": "2026-12-10T17:05:05.000Z",
-      "summary": "Revivez le discours de Gadi Eisenkot le jeudi 10 décembre 2026 à la Knesset avant le vote de confiance des députés.",
-      "image": "https://s.france24.com/media/display/f2dba264-f4b5-11f1-810c-79671445f994/w:1024/p:16x9/FR-20261210-163622-170136-CS.jpg",
-      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/replay-discours-de-gadi-eisenkot-a-la-knesset-avant-le-vote-de-confiance-e1478eb9f0.html"
-    },
-    {
-      "title": "Gaza: cinq morts en lien avec les intempéries",
-      "url": "https://www.rfi.fr/fr/moyen-orient/20261210-gaza-cinq-morts-en-lien-avec-les-intemp%C3%A9ries",
-      "source": "RFI",
-      "publishedAt": "2026-12-10T16:56:00.000Z",
-      "summary": "Les intempéries ont fait cinq morts jeudi 10 décembre à Gaza, dont un nouveau-né victime d'hypothermie et quatre autres personnes tuées dans des effondrements provoqués par de fortes pluies et des vents violents, ont annoncé le ministère de la Santé et les secours.",
-      "image": "https://s.rfi.fr/media/display/53d94004-f4ba-11f1-9609-79671445f994/w:1024/p:16x9/AFP-20261210-E23A69F-v1-HighRes-PalestinianIsraelConflictGaza.jpg",
-      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/gaza-cinq-morts-en-lien-avec-les-intemperies-e69c4637f1.html"
-    },
-    {
-      "title": "Israël : Eisenkot promet de \"guérir\" une société divisée",
-      "url": "https://www.france24.com/fr/vid%C3%A9o/20261210-isra%C3%ABl-eisenkot-promet-de-gu%C3%A9rir-une-soci%C3%A9t%C3%A9-divis%C3%A9e",
-      "source": "France 24",
-      "publishedAt": "2026-12-10T16:55:11.000Z",
-      "summary": "Lors de son discours devant la Knesset avant le vote de confiance sur son gouvernement, Gadi Eisenkot a affirmé jeudi vouloir assurer l'existence d'Israël en tant qu'État \"juif, démocratique, égalitaire, libéral et fort\", en mettant l'accent sur la solidarité au sein d'une société profondément divisée.",
-      "image": "https://s.france24.com/media/display/44aba9be-f4ba-11f1-b6e8-f11af202405b/w:1024/p:16x9/MINIA-ISRAEL-2.jpg",
-      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/israel-eisenkot-promet-de-guerir-une-societe-divisee-6bc0b27470.html"
-    },
-    {
-      "title": "Intelligence artificielle : Macron évoque l'entrée dans le \"cinquième âge de la guerre\"",
-      "url": "https://www.france24.com/fr/vid%C3%A9o/20261210-intelligence-artificielle-macron-%C3%A9voque-l-entr%C3%A9e-dans-le-cinqui%C3%A8me-%C3%A2ge-de-la-guerre",
-      "source": "France 24",
-      "publishedAt": "2026-12-10T15:58:12.000Z",
-      "summary": "Emmanuel Macron a appelé jeudi 10 décembre à accélérer la transformation des armées françaises face à l'essor de l'intelligence artificielle et de la robotisation. Lors d'un discours devant l'École de guerre à Paris, le président français a évoqué l'entrée dans un \"cinquième âge de la guerre\", marqué par la généralisat",
-      "image": "https://s.france24.com/media/display/4b0faff6-f4b2-11f1-9aed-af8654021c81/w:1024/p:16x9/MINIA-MACRON.jpg",
+      "publishedAt": "2026-12-11T09:58:30.000Z",
+      "summary": "C’est un mode opératoire particulièrement à la mode sur les réseaux sociaux : les deepfakes audios en faveur des pays de l'Alliance des États du Sahel (AES). Ces hypertrucages sonores, reproduisant fidèlement la voix de personnes connues, se multiplient sur TikTok et Facebook. Les personnalités politiques européennes e",
+      "image": "https://s.rfi.fr/media/display/79beb784-f53e-11f1-8e26-efe0e62d6892/w:1024/p:16x9/Deepfake-AES-Marine-Le-Pen-M%C3%A9lenchon-Une.png",
       "category": "IA & Tech",
-      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/intelligence-artificielle-macron-evoque-l-entree-dans-le-cinquieme-age-d-94ef38b95a.html"
+      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/faux-discours-pro-aes-les-dessous-du-business-des-voix-generees-par-ia-bcb4663359.html"
     },
     {
-      "title": "Soudan: les États-Unis accentuent la pression sur les belligérants",
-      "url": "https://www.rfi.fr/fr/afrique/20261210-soudan-les-%C3%A9tats-unis-accentuent-la-pression-sur-les-bellig%C3%A9rants",
+      "title": "Déficit commercial, IA, \"soft power\" : les priorités de Jean-Noël Barrot à Pékin",
+      "url": "https://fr.euronews.com/2026/12/11/a-pekin-jean-noel-barrot-appelle-a-un-reequilibrage-des-echanges-commerciaux-entre-lue-et-",
+      "source": "Euronews",
+      "publishedAt": "2026-12-11T09:51:11.000Z",
+      "summary": "En visite en Chine pour deux jours, le chef de la diplomatie française a plaidé pour \"un rééquilibrage substantiel de la relation euro-chinoise\". Une IA \"maîtrisable\" et les conflits en Ukraine et au Moyen-Orient figuraient également parmi les principaux sujets abordés.",
+      "image": "https://images.euronews.com/articles/stories/10/03/00/63/696x392_cmsv2_792a0043-76fb-5ee5-9b58-75fcda8d60c9-10030063.jpg",
+      "category": "IA & Tech",
+      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/deficit-commercial-ia-soft-power-les-priorites-de-jean-noel-barrot-a-pek-2e78bafd7b.html"
+    },
+    {
+      "title": "Combats en Somalie, députés sénégalais exclus, procès de Kamel Daoud : l'hebdo Afrique",
+      "url": "https://www.france24.com/fr/afrique/20261211-combats-somalie-d%C3%A9put%C3%A9s-s%C3%A9n%C3%A9gal-exclus-proc%C3%A8s-kamel-daoud-hebdo-afrique",
+      "source": "France 24",
+      "publishedAt": "2026-12-11T09:46:38.000Z",
+      "image": "https://s.france24.com/media/display/ed3919f6-f1cf-11f1-9957-39135063a4e7/w:1024/p:16x9/2026-12-06T121206Z-2064644565-RC282PA0AKRF-RTRMADP-3-SOMALIA-SECURITY.jpg",
+      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/combats-en-somalie-deputes-senegalais-exclus-proces-de-kamel-daoud-l-heb-72c8c03399.html"
+    },
+    {
+      "title": "Israël : Gadi Eisenkot un Premier ministre \"normal\"?",
+      "url": "https://www.france24.com/fr/%C3%A9missions/dans-la-presse/20261211-isra%C3%ABl-gadi-eisenkot-un-premier-ministre-normal",
+      "source": "France 24",
+      "publishedAt": "2026-12-11T09:08:26.000Z",
+      "summary": "À la une de la presse ce vendredi : une nouvelle ère, un bilan inquiétant et un détective numérique.",
+      "image": "https://s.france24.com/media/display/bc34d556-f531-11f1-b712-f7e012e49acf/w:1024/p:16x9/capture-0832b3fa.jpg",
+      "category": "IA & Tech",
+      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/israel-gadi-eisenkot-un-premier-ministre-normal-fb3c9fc98b.html"
+    },
+    {
+      "title": "Piratage des impôts : la CNIL donne 6 mois au fisc pour corriger ses failles de sécurité",
+      "url": "https://www.01net.com/actualites/piratage-impots-cnil-met-fisc-demeure-corriger-failles-securite.html",
+      "source": "01net",
+      "publishedAt": "2026-12-11T09:00:11.000Z",
+      "summary": "La CNIL vient de boucler son enquête sur le piratage des impôts. Après les vols de données de l’été, l'autorité a décidé de mettre en demeure la Direction générale des finances publiques (DGFiP). Le gendarme de la vie privée pointe du doigt de nombreux manquements. Le fisc a six mois pour se mettre en conformité et cor",
+      "image": "https://www.01net.com/app/uploads/2026/01/cnil-logo-1344x896.jpg",
+      "category": "IA & Tech",
+      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/piratage-des-impots-la-cnil-donne-6-mois-au-fisc-pour-corriger-ses-faill-b744ac4804.html"
+    },
+    {
+      "title": "Allemagne: le nouveau ministre-président d'extrême droite de la Saxe-Anhalt se heurte à la distance de ses homologues",
+      "url": "https://www.rfi.fr/fr/europe/20261211-allemagne-le-nouveau-ministre-pr%C3%A9sident-d-extr%C3%AAme-droite-de-la-saxe-anhalt-se-heurte-%C3%A0-la-distance-de-ses-homologues",
       "source": "RFI",
-      "publishedAt": "2026-12-10T15:53:55.000Z",
-      "summary": "Les États-Unis souhaitent obtenir un cessez-le-feu de 90 jours afin de permettre l'acheminement de l’aide humanitaire à une population en proie à une guerre atroce qui dure depuis plus de 43 mois. Le secrétaire d'État américain, Marco Rubio, a affirmé ce mercredi 9 décembre que Washington multiplie les contacts avec de",
-      "image": "https://s.rfi.fr/media/display/a0339034-f4b1-11f1-9f79-f11af202405b/w:1024/p:16x9/AP26343765905480.jpg",
-      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/soudan-les-etats-unis-accentuent-la-pression-sur-les-belligerants-ba007256d7.html"
+      "publishedAt": "2026-12-11T08:23:19.000Z",
+      "summary": "Après l’élection d'un ministre-président issu du parti d’extrême droite AfD en Saxe-Anhalt mardi 8 décembre, le séisme politique continue de secouer l'Allemagne. Ulrich Siegmund était ce jeudi à Berlin pour une première rencontre avec ses homologues régionaux et le chancelier Friedrich Merz. S'il a plaidé pour la coopé",
+      "image": "https://s.rfi.fr/media/display/871d51ca-f538-11f1-8304-79671445f994/w:1024/p:16x9/AFP-20261210-dpa-pa-261210-99-540950-dpai-v1-HighRes-ConferenceOfStatePremiers.jpg",
+      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/allemagne-le-nouveau-ministre-president-d-extreme-droite-de-la-saxe-anha-e74064cf73.html"
+    },
+    {
+      "title": "Oslo : une marche aux flambeaux pour célébrer la Nobel Navi Pillay",
+      "url": "https://fr.euronews.com/video/2026/12/11/oslo-une-marche-aux-flambeaux-pour-celebrer-la-nobel-navi-pillay",
+      "source": "Euronews",
+      "publishedAt": "2026-12-11T08:01:15.000Z",
+      "summary": "Des centaines de personnes ont défilé dans les rues d'Oslo jeudi 10 décembre 2026 pour un cortège aux flambeaux en l'honneur de la juriste sud-africaine Navi Pillay, lauréate du prix Nobel de la paix 2026, peu après qu'elle a appelé à défendre la justice internationale et les droits humains.",
+      "image": "https://images.euronews.com/articles/stories/10/03/00/04/696x392_cmsv2_b4fca353-dd2a-5cae-853d-d368eebee3c5-10030004.jpg",
+      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/oslo-une-marche-aux-flambeaux-pour-celebrer-la-nobel-navi-pillay-0341810eb7.html"
+    },
+    {
+      "title": "Venezuela : un séisme de magnitude 4,6 secoue Caracas, aucune victime signalée",
+      "url": "https://fr.euronews.com/video/2026/12/11/seisme-de-magnitude-46-a-caracas-habitants-evacues-aucune-victime-signalee",
+      "source": "Euronews",
+      "publishedAt": "2026-12-11T07:30:28.000Z",
+      "summary": "Un séisme modéré a secoué Caracas et l'État côtier voisin de La Guaira jeudi 10 décembre 2026, poussant des habitants effrayés dans les rues. La secousse a ravivé le souvenir des séismes dévastateurs de juin.",
+      "image": "https://images.euronews.com/articles/stories/10/02/99/44/696x392_cmsv2_2f442bab-4731-5eae-9355-5264fb4a02bb-10029944.jpg",
+      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/venezuela-un-seisme-de-magnitude-4-6-secoue-caracas-aucune-victime-signa-ffa2c4d029.html"
+    },
+    {
+      "title": "«Un jour historique»: en Israël, Gadi Eisenkot prend la tête d'un pays divisé",
+      "url": "https://www.rfi.fr/fr/moyen-orient/20261211-un-jour-historique-en-isra%C3%ABl-gadi-eisenkot-prend-la-t%C3%AAte-d-un-pays-divis%C3%A9",
+      "source": "RFI",
+      "publishedAt": "2026-12-11T07:07:30.000Z",
+      "summary": "C'est un nouveau chapitre qui s'ouvre en Israël. Gadi Eisenkot a fait passer son gouvernement et remplace désormais Benyamin Netanyahu au poste de Premier ministre. Il a prêté serment et réuni son premier Conseil des ministres. Mais le nouveau chef du gouvernement, qui dirige une coalition minoritaire, arrive à la tête",
+      "image": "https://s.rfi.fr/media/display/9b29bfe2-f52d-11f1-aec5-f11af202405b/w:1024/p:16x9/AFP-20261210-E27A8UA-v1-HighRes-IsraelPolitics.jpg",
+      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/un-jour-historique-en-israel-gadi-eisenkot-prend-la-tete-d-un-pays-divis-e2f5a5ce9b.html"
+    },
+    {
+      "title": "Mis en cause pour harcèlement, le président du Mucem démis de ses fonctions",
+      "url": "https://www.france24.com/fr/culture/20261211-mis-en-cause-pour-harc%C3%A8lement-moral-et-sexuel-le-pr%C3%A9sident-du-mucem-d%C3%A9mis-de-ses-fonctions",
+      "source": "France 24",
+      "publishedAt": "2026-12-11T07:05:38.000Z",
+      "summary": "Mis en cause pour des faits de harcèlement moral et sexuel qu'il conteste, Pierre-Olivier Costa, président du Mucem à Marseille, a été démis de ses fonctions vendredi. Les équipes du musée s'étaient mobilisées contre son retour après une suspension de quatre mois.",
+      "image": "https://s.france24.com/media/display/e75808da-f544-11f1-b3d3-79671445f994/w:1024/p:16x9/AFP-20250820-HL-ASNIVAL-2853386-v1-HighRes-FranceCultureGastronomieMucem.jpg",
+      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/mis-en-cause-pour-harcelement-le-president-du-mucem-demis-de-ses-fonctio-0254e91755.html"
+    },
+    {
+      "title": "Haïti: derrière l'offensive contre les gangs, le flou règne sur l'opération salvadorienne",
+      "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261211-ha%C3%AFti-derri%C3%A8re-l-offensive-contre-les-gangs-le-flou-r%C3%A8gne-sur-l-op%C3%A9ration-salvadorienne",
+      "source": "RFI",
+      "publishedAt": "2026-12-11T07:03:51.000Z",
+      "summary": "Près de Port-au-Prince, l’offensive contre les gangs a permis de reprendre des positions stratégiques depuis début novembre 2026. Le président salvadorien Nayib Bukele l'utilise pour mettre en avant un Salvador capable d’intervenir au-delà de ses frontières. Mais derrière les images de victoire salvadorienne, la police",
+      "image": "https://s.rfi.fr/media/display/1151daa6-f434-11f1-a534-efe0e62d6892/w:1024/p:16x9/2026-12-07T203550Z-1410666690-RC2O2PAOOLL8-RTRMADP-3-HAITI-VIOLENCE-EL-SALVADOR.jpg",
+      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/haiti-derriere-l-offensive-contre-les-gangs-le-flou-regne-sur-l-operatio-e4a6fc6312.html"
+    },
+    {
+      "title": "Macron attendu aux Antilles pour une tournée-bilan, sur fond de crises non réglées",
+      "url": "https://www.france24.com/fr/france/20261211-macron-attendu-aux-antilles-pour-une-tourn%C3%A9e-bilan-sur-fond-de-crises-non-r%C3%A9gl%C3%A9es",
+      "source": "France 24",
+      "publishedAt": "2026-12-11T06:47:40.000Z",
+      "summary": "Quelques heures avant son arrivée en Martinique, Emmanuel Macron a reconnu que son bilan aux Antilles n'était \"pas à la hauteur\" des enjeux. Attendu dans plusieurs collectivités ultramarines pour une tournée-bilan, le président français admet que \"beaucoup reste à faire\", notamment face à la vie chère et aux crises per",
+      "image": "https://s.france24.com/media/display/a96dcd98-f530-11f1-83ff-f7e012e49acf/w:1024/p:16x9/2026-12-10T111656Z-474934407-RC2Z4PAKZIF4-RTRMADP-3-FRANCE-DEFENCE-MACRON.jpg",
+      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/macron-attendu-aux-antilles-pour-une-tournee-bilan-sur-fond-de-crises-no-d324f82aaf.html"
+    },
+    {
+      "title": "Pendant que ses concurrents cherchent à sauver leurs usines, Renault fait tourner la sienne à plein régime",
+      "url": "https://www.01net.com/actualites/pendant-que-ses-concurrents-cherchent-a-sauver-leurs-usines-renault-fait-tourner-la-sienne-a-plein-regime.html",
+      "source": "01net",
+      "publishedAt": "2026-12-11T06:33:04.000Z",
+      "summary": "Alors que plusieurs constructeurs européens peinent à faire tourner leurs usines, Renault affiche un taux d'occupation industrielle de 90 %. Le groupe profite notamment du succès de ses voitures électriques, avec une usine de Douai qui retrouve des volumes de production inédits depuis 20 ans.",
+      "image": "https://www.01net.com/app/uploads/2025/05/renault-scenic-douai-usine-1344x896.jpg",
+      "category": "IA & Tech",
+      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/pendant-que-ses-concurrents-cherchent-a-sauver-leurs-usines-renault-fait-3884314957.html"
+    },
+    {
+      "title": "Vers une COP fiscale? Pour financer le climat, les regards se tournent vers l’argent de l’évasion",
+      "url": "https://www.rfi.fr/fr/%C3%A9conomie/20261211-vers-une-cop-fiscale-pour-financer-le-climat-les-regards-se-tournent-vers-l-argent-de-l-%C3%A9vasion",
+      "source": "RFI",
+      "publishedAt": "2026-12-11T06:24:20.000Z",
+      "summary": "Le sixième round de négociations sur un traité pour une nouvelle fiscalité mondiale s'est achevée au Kenya ce jeudi 10 décembre. Les centaines de milliards de dollars annuels de l’évasion fiscale pourraient permettre de couvrir, notamment, les besoins pour l’adaptation au changement climatique. Le processus, poussé par",
+      "image": "https://s.rfi.fr/media/display/c549b8c6-9df5-11eb-95b2-005056a9b1a7/w:1024/p:16x9/money-2724241.jpg",
+      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/vers-une-cop-fiscale-pour-financer-le-climat-les-regards-se-tournent-ver-9a69dee2e8.html"
+    },
+    {
+      "title": "Le Premier ministre indien en visite au Canada, un rapprochement qui inquiète la diaspora sikhe",
+      "url": "https://www.rfi.fr/fr/asie-pacifique/20261211-le-premier-ministre-indien-en-visite-au-canada-un-rapprochement-qui-inqui%C3%A8te-la-diaspora-sikhe",
+      "source": "RFI",
+      "publishedAt": "2026-12-11T06:18:56.000Z",
+      "summary": "Le Premier ministre indien, Narendra Modi, entame ce vendredi 11 décembre une visite officielle au Canada, la première visite bilatérale depuis plus de dix ans. Elle devrait sceller la réconciliation entre les deux pays, après des années de brouille provoquée par l'assassinat d'un militant sikh sur le sol canadien. Mai",
+      "image": "https://s.rfi.fr/media/display/1d41063a-f528-11f1-a829-f7e012e49acf/w:1024/p:16x9/AFP-20260302-99HZ3LK-v1-HighRes-IndiaCanadaDiplomacy.jpg",
+      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/le-premier-ministre-indien-en-visite-au-canada-un-rapprochement-qui-inqu-656e5cb92e.html"
+    },
+    {
+      "title": "Russie: la tour Choukhov, un symbole de Moscou en sursis",
+      "url": "https://www.rfi.fr/fr/podcasts/reportage-international/20261211-russie-la-tour-choukhov-un-symbole-de-moscou-en-sursis",
+      "source": "RFI",
+      "publishedAt": "2026-12-11T06:14:40.000Z",
+      "summary": "C'est un monument iconique de la capitale russe, un chef-d'œuvre d'ingénierie étudié par les architectes du monde entier, et pourtant, plus de 100 ans après sa construction, la tour Choukhov de Moscou pourrait bientôt disparaitre du paysage, du moins dans sa version actuelle. Un projet de restauration contesté est en c",
+      "image": "https://s.rfi.fr/media/display/5d6ef550-f528-11f1-b7a6-79671445f994/w:1024/p:16x9/Tour-Choukhov-%C3%A0-Moscou.jpeg",
+      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/russie-la-tour-choukhov-un-symbole-de-moscou-en-sursis-70ed3b9203.html"
     }
   ]
 }
