@@ -1,173 +1,88 @@
 {
-  "updatedAt": "2026-12-11T10:12:52.316Z",
+  "updatedAt": "2026-12-12T03:22:01.162Z",
   "items": [
     {
-      "title": "Besoin d’une alternative à Claude Code et OpenAI Codex ? Voici Lumo Code, un agent de codage qui protège (vraiment) vos projets",
-      "url": "https://www.frandroid.com/culture-tech/intelligence-artificielle/3361179_besoin-dune-alternative-a-claude-code-et-openai-codex-voici-lumo-code-un-agent-de-codage-qui-protege-vraiment-vos-projets",
+      "title": "Puces Nvidia retrouvées en Chine : Taïwan demande des comptes au géant américain",
+      "url": "https://www.rfi.fr/fr/asie-pacifique/20261211-puces-nvidia-retrouv%C3%A9es-en-chine-ta%C3%AFwan-demande-des-comptes-au-g%C3%A9ant-am%C3%A9ricain",
+      "source": "RFI",
+      "publishedAt": "2026-12-11T23:28:48.000Z",
+      "summary": "Après l'audition de Jensen Huang devant le Congrès américain, c'est au tour de Taïwan de demander des explications. Le ministère taïwanais de l'Économie veut savoir comment des puces Nvidia, assemblées sur l'île par la société Gigabyte Technology, ont pu se retrouver dans un centre de données à Shanghai malgré les rest",
+      "image": "https://s.rfi.fr/media/display/1147ebf8-f34f-11f1-ab1b-39135063a4e7/w:1024/p:16x9/2026-12-01T080508Z-471478271-RC2NFGAS318X-RTRMADP-3-NVIDIA-CEO-MEGASPEED.jpg",
+      "category": "IA & Tech",
+      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/puces-nvidia-retrouvees-en-chine-taiwan-demande-des-comptes-au-geant-ame-bd519a7978.html"
+    },
+    {
+      "title": "OpenAI corrige le tir en urgence avec GPT-6.3 Astra : quotas triplés dans ChatGPT, analyse vidéo native et prix cassé face à Claude",
+      "url": "https://www.frandroid.com/culture-tech/intelligence-artificielle/openai-chatgpt/3362965_openai-corrige-le-tir-en-urgence-avec-gpt-6-3-astra-quotas-triples-dans-chatgpt-analyse-video-native-et-prix-casse-face-a-claude",
       "source": "Frandroid",
-      "publishedAt": "2026-12-11T10:08:43.000Z",
-      "summary": "Lumo continue d'évoluer. Après sa v2 déployée cet été et le lancement de sa propre application de bureau, Lumo Desktop, l'IA de Proton lance cette fois-ci Lumo Code. Cet agent de codage adossé à des serveurs européens se présente comme un OpenAI Codex plus respectueux de la vie privée.",
-      "image": "https://img.frandroid.com/images.frandroid.com/wp-content/uploads/2026/12/lumo-code.png?resize=1200,675&key=64a639aa",
+      "publishedAt": "2026-12-11T21:32:55.000Z",
+      "summary": "Moins d'un mois après l'accueil tiède réservé à la version 6.2, OpenAI lance déjà GPT-6.3 Astra dans ChatGPT et Codex. Au menu pour les abonnés payants&nbsp;: des quotas d'utilisation triplés au même tarif, une perception native du son et du mouvement, et une offensive tarifaire agressive face à Anthropic.",
+      "image": "https://img.frandroid.com/images.frandroid.com/wp-content/uploads/2026/12/capture-decran-2026-12-11-a-222915.png?resize=1200,675&key=47244851",
       "category": "IA & Tech",
-      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/besoin-d-une-alternative-a-claude-code-et-openai-codex-voici-lumo-code-u-e05d071c75.html"
+      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/openai-corrige-le-tir-en-urgence-avec-gpt-6-3-astra-quotas-triples-dans--f54d8e4838.html"
     },
     {
-      "title": "Nvidia a trouvé la solution pour empêcher ses puces IA de se retrouver en Chine",
-      "url": "https://www.01net.com/actualites/nvidia-a-trouve-la-solution-pour-empecher-ses-puces-ia-de-se-retrouver-en-chine.html",
-      "source": "01net",
-      "publishedAt": "2026-12-11T10:05:31.000Z",
-      "summary": "Nvidia veut éviter un nouveau scandale de puces d'IA qu'elle vend et qui se retrouvent comme par magie en Chine, là où elles sont sous embargo américain. L'entreprise dit avoir trouvé une solution, comme l'a expliqué son patron Jensen Huang.",
-      "image": "https://www.01net.com/app/uploads/2025/12/nvidia-logo-carte-graphique-gpu-1344x896.jpg",
-      "category": "IA & Tech",
-      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/nvidia-a-trouve-la-solution-pour-empecher-ses-puces-ia-de-se-retrouver-e-9fd00b1f5e.html"
-    },
-    {
-      "title": "Faux discours pro-AES: les dessous du business des voix générées par IA",
-      "url": "https://www.rfi.fr/fr/podcasts/les-dessous-de-l-infox-la-chronique/20261211-faux-discours-pro-aes-les-dessous-du-business-des-voix-g%C3%A9n%C3%A9r%C3%A9es-par-ia",
+      "title": "«Wildwood, la prophétie de la forêt», une merveille de film d'animation",
+      "url": "https://www.rfi.fr/fr/podcasts/reportage-culture/20261211-wildwood-la-proph%C3%A9tie-de-la-for%C3%AAt-une-merveille-de-film-d-animation",
       "source": "RFI",
-      "publishedAt": "2026-12-11T09:58:30.000Z",
-      "summary": "C’est un mode opératoire particulièrement à la mode sur les réseaux sociaux : les deepfakes audios en faveur des pays de l'Alliance des États du Sahel (AES). Ces hypertrucages sonores, reproduisant fidèlement la voix de personnes connues, se multiplient sur TikTok et Facebook. Les personnalités politiques européennes e",
-      "image": "https://s.rfi.fr/media/display/79beb784-f53e-11f1-8e26-efe0e62d6892/w:1024/p:16x9/Deepfake-AES-Marine-Le-Pen-M%C3%A9lenchon-Une.png",
-      "category": "IA & Tech",
-      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/faux-discours-pro-aes-les-dessous-du-business-des-voix-generees-par-ia-bcb4663359.html"
+      "publishedAt": "2026-12-11T23:09:12.000Z",
+      "summary": "Alors que les films d'animation se partagent souvent entre franchises populaires en images de synthèse Disney/Pixar, ou en œuvres d'auteurs plus artisanales, sort cette semaine en salles une production à gros budget uniquement réalisée avec des marionnettes. Il s'agit de Wildwood, la prophétie de la forêt. Cette specta",
+      "image": "https://s.rfi.fr/media/display/d13859f8-f588-11f1-9357-f11af202405b/w:1024/p:16x9/WILDWOOD-Still-11-63ad5038-9446-41ac-81dc-5db1deff02b3.jpg",
+      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/wildwood-la-prophetie-de-la-foret-une-merveille-de-film-d-animation-4336a7f111.html"
     },
     {
-      "title": "Déficit commercial, IA, \"soft power\" : les priorités de Jean-Noël Barrot à Pékin",
-      "url": "https://fr.euronews.com/2026/12/11/a-pekin-jean-noel-barrot-appelle-a-un-reequilibrage-des-echanges-commerciaux-entre-lue-et-",
-      "source": "Euronews",
-      "publishedAt": "2026-12-11T09:51:11.000Z",
-      "summary": "En visite en Chine pour deux jours, le chef de la diplomatie française a plaidé pour \"un rééquilibrage substantiel de la relation euro-chinoise\". Une IA \"maîtrisable\" et les conflits en Ukraine et au Moyen-Orient figuraient également parmi les principaux sujets abordés.",
-      "image": "https://images.euronews.com/articles/stories/10/03/00/63/696x392_cmsv2_792a0043-76fb-5ee5-9b58-75fcda8d60c9-10030063.jpg",
-      "category": "IA & Tech",
-      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/deficit-commercial-ia-soft-power-les-priorites-de-jean-noel-barrot-a-pek-2e78bafd7b.html"
+      "title": "États-Unis: un tireur fait plusieurs victimes dans un centre islamique à Milwaukee",
+      "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261211-%C3%A9tats-unis-un-tireur-fait-plusieurs-victimes-dans-un-centre-islamique-%C3%A0-milwaukee",
+      "source": "RFI",
+      "publishedAt": "2026-12-11T23:03:40.000Z",
+      "summary": "Le tireur qui a ouvert le feu vendredi 11 décembre dans un centre islamique de Milwaukee, dans le nord des États-Unis, a tué une personne et en a blessé une autre avant d'être abattu par un témoin, a annoncé la police. Le tireur, âgé de 19 ans, arborait une croix gammée sur son gilet pare-balles, a déclaré Jeffrey Norm",
+      "image": "https://s.rfi.fr/media/display/3c9ce718-f5b6-11f1-8105-f7e012e49acf/w:1024/p:16x9/AP26345791565968.jpg",
+      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/etats-unis-un-tireur-fait-plusieurs-victimes-dans-un-centre-islamique-a--d4f05dff73.html"
     },
     {
-      "title": "Combats en Somalie, députés sénégalais exclus, procès de Kamel Daoud : l'hebdo Afrique",
-      "url": "https://www.france24.com/fr/afrique/20261211-combats-somalie-d%C3%A9put%C3%A9s-s%C3%A9n%C3%A9gal-exclus-proc%C3%A8s-kamel-daoud-hebdo-afrique",
+      "title": "Mexique: les enfants et les habitants d'El Salto sacrifiés par la pollution de l'eau",
+      "url": "https://www.rfi.fr/fr/podcasts/reportage-international/20261211-mexique-les-enfants-et-les-habitants-d-el-salto-sacrifi%C3%A9s-par-la-pollution-de-l-eau",
+      "source": "RFI",
+      "publishedAt": "2026-12-11T23:03:12.000Z",
+      "summary": "Guadalajara, deuxième ville du Mexique, traverse une crise de l’eau historique. Au robinet, l’eau est marron, malodorante, chargée de résidus. Les habitants réclament une solution au gouvernement local, mais l’origine du problème est bien plus inquiétante : les réserves qui alimentent la ville sont polluées depuis des ",
+      "image": "https://s.rfi.fr/media/display/9b1608b6-cc70-11f1-89f1-4dd8ac2cf3bf/w:1024/p:16x9/000-D3NT68K.jpg",
+      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/mexique-les-enfants-et-les-habitants-d-el-salto-sacrifies-par-la-polluti-c1e19e3783.html"
+    },
+    {
+      "title": "Présidentielle 2027 : les outre-mer, simple réservoir de voix ?",
+      "url": "https://www.france24.com/fr/%C3%A9missions/la-question-qui-f%C3%A2che/20261211-pr%C3%A9sidentielle-2027-les-outre-mer-simple-r%C3%A9servoir-de-voix",
       "source": "France 24",
-      "publishedAt": "2026-12-11T09:46:38.000Z",
-      "image": "https://s.france24.com/media/display/ed3919f6-f1cf-11f1-9957-39135063a4e7/w:1024/p:16x9/2026-12-06T121206Z-2064644565-RC282PA0AKRF-RTRMADP-3-SOMALIA-SECURITY.jpg",
-      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/combats-en-somalie-deputes-senegalais-exclus-proces-de-kamel-daoud-l-heb-72c8c03399.html"
+      "publishedAt": "2026-12-11T22:45:06.000Z",
+      "summary": "Plusieurs candidats à la présidentielle se sont rendus ou ont prévu de se rendre prochainement dans les territoires d'outre mer pour courtiser les électeurs. Mais se soucient-ils vraiment de ce qui se passe sur place? Françoise Vergès nous donne son point de vue, elle est historienne et politologue, militante féministe",
+      "image": "https://s.france24.com/media/display/865ccd68-f5b2-11f1-acdb-f7e012e49acf/w:1024/p:16x9/FR-20261211-220126-221153-CS.jpg",
+      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/presidentielle-2027-les-outre-mer-simple-reservoir-de-voix-d69218ceaf.html"
     },
     {
-      "title": "Israël : Gadi Eisenkot un Premier ministre \"normal\"?",
-      "url": "https://www.france24.com/fr/%C3%A9missions/dans-la-presse/20261211-isra%C3%ABl-gadi-eisenkot-un-premier-ministre-normal",
+      "title": "Guinée: Vincent Bolloré et Alpha Condé convoqués le 22 mars par la justice",
+      "url": "https://www.rfi.fr/fr/afrique/20261211-guin%C3%A9e-vincent-bollor%C3%A9-et-alpha-cond%C3%A9-convoqu%C3%A9s-le-22-mars-par-la-justice-guin%C3%A9enne",
+      "source": "RFI",
+      "publishedAt": "2026-12-11T22:26:56.000Z",
+      "summary": "L'homme d'affaires français Vincent Bolloré et l'ex-président guinéen Alpha Condé sont convoqués le 22 mars par la justice guinéenne. Ils sont poursuivis pour « corruption et blanchiment » dans une affaire liée à l'attribution en 2011 du terminal à conteneurs du port de Conakry.",
+      "image": "https://s.rfi.fr/media/display/f3b22310-f5b0-11f1-af2d-f7e012e49acf/w:1024/p:16x9/bollore%CC%81-conde%CC%81.jpg",
+      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/guinee-vincent-bollore-et-alpha-conde-convoques-le-22-mars-par-la-justic-0b50be997e.html"
+    },
+    {
+      "title": "\"Une chance pour arrêter la guerre\" : Zelensky soutient le projet de cessez-le-feu pour les fêtes",
+      "url": "https://www.france24.com/fr/europe/20261211-chance-pour-arreter-la-guerre-zelensky-soutient-projet-cessez-le-feu-de-trump-ukraine-russie",
       "source": "France 24",
-      "publishedAt": "2026-12-11T09:08:26.000Z",
-      "summary": "À la une de la presse ce vendredi : une nouvelle ère, un bilan inquiétant et un détective numérique.",
-      "image": "https://s.france24.com/media/display/bc34d556-f531-11f1-b712-f7e012e49acf/w:1024/p:16x9/capture-0832b3fa.jpg",
-      "category": "IA & Tech",
-      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/israel-gadi-eisenkot-un-premier-ministre-normal-fb3c9fc98b.html"
+      "publishedAt": "2026-12-11T21:35:28.000Z",
+      "summary": "Le président ukrainien, Volodymyr Zelensky, a déclaré, vendredi, soutenir la proposition de cessez-le-feu formulée par Donald Trump pour les fêtes. Plus tôt, le président américain s'était entretenu avec son homologue russe, Vladimir Poutine, qui a accepté le principe d'une trêve de trois jours en Ukraine pour le Nouve",
+      "image": "https://s.france24.com/media/display/3be3ad8c-f5a9-11f1-a5ba-af8654021c81/w:1024/p:16x9/2026-12-08T105505Z-1825930482-RC2M3PA6JFXC-RTRMADP-3-UKRAINE-CRISIS-FINLAND.jpg",
+      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/une-chance-pour-arreter-la-guerre-zelensky-soutient-le-projet-de-cessez--de9c61ede7.html"
     },
     {
-      "title": "Piratage des impôts : la CNIL donne 6 mois au fisc pour corriger ses failles de sécurité",
-      "url": "https://www.01net.com/actualites/piratage-impots-cnil-met-fisc-demeure-corriger-failles-securite.html",
-      "source": "01net",
-      "publishedAt": "2026-12-11T09:00:11.000Z",
-      "summary": "La CNIL vient de boucler son enquête sur le piratage des impôts. Après les vols de données de l’été, l'autorité a décidé de mettre en demeure la Direction générale des finances publiques (DGFiP). Le gendarme de la vie privée pointe du doigt de nombreux manquements. Le fisc a six mois pour se mettre en conformité et cor",
-      "image": "https://www.01net.com/app/uploads/2026/01/cnil-logo-1344x896.jpg",
-      "category": "IA & Tech",
-      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/piratage-des-impots-la-cnil-donne-6-mois-au-fisc-pour-corriger-ses-faill-b744ac4804.html"
-    },
-    {
-      "title": "Allemagne: le nouveau ministre-président d'extrême droite de la Saxe-Anhalt se heurte à la distance de ses homologues",
-      "url": "https://www.rfi.fr/fr/europe/20261211-allemagne-le-nouveau-ministre-pr%C3%A9sident-d-extr%C3%AAme-droite-de-la-saxe-anhalt-se-heurte-%C3%A0-la-distance-de-ses-homologues",
-      "source": "RFI",
-      "publishedAt": "2026-12-11T08:23:19.000Z",
-      "summary": "Après l’élection d'un ministre-président issu du parti d’extrême droite AfD en Saxe-Anhalt mardi 8 décembre, le séisme politique continue de secouer l'Allemagne. Ulrich Siegmund était ce jeudi à Berlin pour une première rencontre avec ses homologues régionaux et le chancelier Friedrich Merz. S'il a plaidé pour la coopé",
-      "image": "https://s.rfi.fr/media/display/871d51ca-f538-11f1-8304-79671445f994/w:1024/p:16x9/AFP-20261210-dpa-pa-261210-99-540950-dpai-v1-HighRes-ConferenceOfStatePremiers.jpg",
-      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/allemagne-le-nouveau-ministre-president-d-extreme-droite-de-la-saxe-anha-e74064cf73.html"
-    },
-    {
-      "title": "Oslo : une marche aux flambeaux pour célébrer la Nobel Navi Pillay",
-      "url": "https://fr.euronews.com/video/2026/12/11/oslo-une-marche-aux-flambeaux-pour-celebrer-la-nobel-navi-pillay",
-      "source": "Euronews",
-      "publishedAt": "2026-12-11T08:01:15.000Z",
-      "summary": "Des centaines de personnes ont défilé dans les rues d'Oslo jeudi 10 décembre 2026 pour un cortège aux flambeaux en l'honneur de la juriste sud-africaine Navi Pillay, lauréate du prix Nobel de la paix 2026, peu après qu'elle a appelé à défendre la justice internationale et les droits humains.",
-      "image": "https://images.euronews.com/articles/stories/10/03/00/04/696x392_cmsv2_b4fca353-dd2a-5cae-853d-d368eebee3c5-10030004.jpg",
-      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/oslo-une-marche-aux-flambeaux-pour-celebrer-la-nobel-navi-pillay-0341810eb7.html"
-    },
-    {
-      "title": "Venezuela : un séisme de magnitude 4,6 secoue Caracas, aucune victime signalée",
-      "url": "https://fr.euronews.com/video/2026/12/11/seisme-de-magnitude-46-a-caracas-habitants-evacues-aucune-victime-signalee",
-      "source": "Euronews",
-      "publishedAt": "2026-12-11T07:30:28.000Z",
-      "summary": "Un séisme modéré a secoué Caracas et l'État côtier voisin de La Guaira jeudi 10 décembre 2026, poussant des habitants effrayés dans les rues. La secousse a ravivé le souvenir des séismes dévastateurs de juin.",
-      "image": "https://images.euronews.com/articles/stories/10/02/99/44/696x392_cmsv2_2f442bab-4731-5eae-9355-5264fb4a02bb-10029944.jpg",
-      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/venezuela-un-seisme-de-magnitude-4-6-secoue-caracas-aucune-victime-signa-ffa2c4d029.html"
-    },
-    {
-      "title": "«Un jour historique»: en Israël, Gadi Eisenkot prend la tête d'un pays divisé",
-      "url": "https://www.rfi.fr/fr/moyen-orient/20261211-un-jour-historique-en-isra%C3%ABl-gadi-eisenkot-prend-la-t%C3%AAte-d-un-pays-divis%C3%A9",
-      "source": "RFI",
-      "publishedAt": "2026-12-11T07:07:30.000Z",
-      "summary": "C'est un nouveau chapitre qui s'ouvre en Israël. Gadi Eisenkot a fait passer son gouvernement et remplace désormais Benyamin Netanyahu au poste de Premier ministre. Il a prêté serment et réuni son premier Conseil des ministres. Mais le nouveau chef du gouvernement, qui dirige une coalition minoritaire, arrive à la tête",
-      "image": "https://s.rfi.fr/media/display/9b29bfe2-f52d-11f1-aec5-f11af202405b/w:1024/p:16x9/AFP-20261210-E27A8UA-v1-HighRes-IsraelPolitics.jpg",
-      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/un-jour-historique-en-israel-gadi-eisenkot-prend-la-tete-d-un-pays-divis-e2f5a5ce9b.html"
-    },
-    {
-      "title": "Mis en cause pour harcèlement, le président du Mucem démis de ses fonctions",
-      "url": "https://www.france24.com/fr/culture/20261211-mis-en-cause-pour-harc%C3%A8lement-moral-et-sexuel-le-pr%C3%A9sident-du-mucem-d%C3%A9mis-de-ses-fonctions",
+      "title": "Madagascar: l’Assemblée nationale vote la mise en accusation de l'ancien président Andry Rajoelina",
+      "url": "https://www.france24.com/fr/%C3%A9missions/journal-de-l-afrique/20261211-madagascar-l-assembl%C3%A9e-nationale-vote-la-mise-en-accusation-de-l-ancien-pr%C3%A9sident-andry-rajoelina",
       "source": "France 24",
-      "publishedAt": "2026-12-11T07:05:38.000Z",
-      "summary": "Mis en cause pour des faits de harcèlement moral et sexuel qu'il conteste, Pierre-Olivier Costa, président du Mucem à Marseille, a été démis de ses fonctions vendredi. Les équipes du musée s'étaient mobilisées contre son retour après une suspension de quatre mois.",
-      "image": "https://s.france24.com/media/display/e75808da-f544-11f1-b3d3-79671445f994/w:1024/p:16x9/AFP-20250820-HL-ASNIVAL-2853386-v1-HighRes-FranceCultureGastronomieMucem.jpg",
-      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/mis-en-cause-pour-harcelement-le-president-du-mucem-demis-de-ses-fonctio-0254e91755.html"
-    },
-    {
-      "title": "Haïti: derrière l'offensive contre les gangs, le flou règne sur l'opération salvadorienne",
-      "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261211-ha%C3%AFti-derri%C3%A8re-l-offensive-contre-les-gangs-le-flou-r%C3%A8gne-sur-l-op%C3%A9ration-salvadorienne",
-      "source": "RFI",
-      "publishedAt": "2026-12-11T07:03:51.000Z",
-      "summary": "Près de Port-au-Prince, l’offensive contre les gangs a permis de reprendre des positions stratégiques depuis début novembre 2026. Le président salvadorien Nayib Bukele l'utilise pour mettre en avant un Salvador capable d’intervenir au-delà de ses frontières. Mais derrière les images de victoire salvadorienne, la police",
-      "image": "https://s.rfi.fr/media/display/1151daa6-f434-11f1-a534-efe0e62d6892/w:1024/p:16x9/2026-12-07T203550Z-1410666690-RC2O2PAOOLL8-RTRMADP-3-HAITI-VIOLENCE-EL-SALVADOR.jpg",
-      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/haiti-derriere-l-offensive-contre-les-gangs-le-flou-regne-sur-l-operatio-e4a6fc6312.html"
-    },
-    {
-      "title": "Macron attendu aux Antilles pour une tournée-bilan, sur fond de crises non réglées",
-      "url": "https://www.france24.com/fr/france/20261211-macron-attendu-aux-antilles-pour-une-tourn%C3%A9e-bilan-sur-fond-de-crises-non-r%C3%A9gl%C3%A9es",
-      "source": "France 24",
-      "publishedAt": "2026-12-11T06:47:40.000Z",
-      "summary": "Quelques heures avant son arrivée en Martinique, Emmanuel Macron a reconnu que son bilan aux Antilles n'était \"pas à la hauteur\" des enjeux. Attendu dans plusieurs collectivités ultramarines pour une tournée-bilan, le président français admet que \"beaucoup reste à faire\", notamment face à la vie chère et aux crises per",
-      "image": "https://s.france24.com/media/display/a96dcd98-f530-11f1-83ff-f7e012e49acf/w:1024/p:16x9/2026-12-10T111656Z-474934407-RC2Z4PAKZIF4-RTRMADP-3-FRANCE-DEFENCE-MACRON.jpg",
-      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/macron-attendu-aux-antilles-pour-une-tournee-bilan-sur-fond-de-crises-no-d324f82aaf.html"
-    },
-    {
-      "title": "Pendant que ses concurrents cherchent à sauver leurs usines, Renault fait tourner la sienne à plein régime",
-      "url": "https://www.01net.com/actualites/pendant-que-ses-concurrents-cherchent-a-sauver-leurs-usines-renault-fait-tourner-la-sienne-a-plein-regime.html",
-      "source": "01net",
-      "publishedAt": "2026-12-11T06:33:04.000Z",
-      "summary": "Alors que plusieurs constructeurs européens peinent à faire tourner leurs usines, Renault affiche un taux d'occupation industrielle de 90 %. Le groupe profite notamment du succès de ses voitures électriques, avec une usine de Douai qui retrouve des volumes de production inédits depuis 20 ans.",
-      "image": "https://www.01net.com/app/uploads/2025/05/renault-scenic-douai-usine-1344x896.jpg",
-      "category": "IA & Tech",
-      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/pendant-que-ses-concurrents-cherchent-a-sauver-leurs-usines-renault-fait-3884314957.html"
-    },
-    {
-      "title": "Vers une COP fiscale? Pour financer le climat, les regards se tournent vers l’argent de l’évasion",
-      "url": "https://www.rfi.fr/fr/%C3%A9conomie/20261211-vers-une-cop-fiscale-pour-financer-le-climat-les-regards-se-tournent-vers-l-argent-de-l-%C3%A9vasion",
-      "source": "RFI",
-      "publishedAt": "2026-12-11T06:24:20.000Z",
-      "summary": "Le sixième round de négociations sur un traité pour une nouvelle fiscalité mondiale s'est achevée au Kenya ce jeudi 10 décembre. Les centaines de milliards de dollars annuels de l’évasion fiscale pourraient permettre de couvrir, notamment, les besoins pour l’adaptation au changement climatique. Le processus, poussé par",
-      "image": "https://s.rfi.fr/media/display/c549b8c6-9df5-11eb-95b2-005056a9b1a7/w:1024/p:16x9/money-2724241.jpg",
-      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/vers-une-cop-fiscale-pour-financer-le-climat-les-regards-se-tournent-ver-9a69dee2e8.html"
-    },
-    {
-      "title": "Le Premier ministre indien en visite au Canada, un rapprochement qui inquiète la diaspora sikhe",
-      "url": "https://www.rfi.fr/fr/asie-pacifique/20261211-le-premier-ministre-indien-en-visite-au-canada-un-rapprochement-qui-inqui%C3%A8te-la-diaspora-sikhe",
-      "source": "RFI",
-      "publishedAt": "2026-12-11T06:18:56.000Z",
-      "summary": "Le Premier ministre indien, Narendra Modi, entame ce vendredi 11 décembre une visite officielle au Canada, la première visite bilatérale depuis plus de dix ans. Elle devrait sceller la réconciliation entre les deux pays, après des années de brouille provoquée par l'assassinat d'un militant sikh sur le sol canadien. Mai",
-      "image": "https://s.rfi.fr/media/display/1d41063a-f528-11f1-a829-f7e012e49acf/w:1024/p:16x9/AFP-20260302-99HZ3LK-v1-HighRes-IndiaCanadaDiplomacy.jpg",
-      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/le-premier-ministre-indien-en-visite-au-canada-un-rapprochement-qui-inqu-656e5cb92e.html"
-    },
-    {
-      "title": "Russie: la tour Choukhov, un symbole de Moscou en sursis",
-      "url": "https://www.rfi.fr/fr/podcasts/reportage-international/20261211-russie-la-tour-choukhov-un-symbole-de-moscou-en-sursis",
-      "source": "RFI",
-      "publishedAt": "2026-12-11T06:14:40.000Z",
-      "summary": "C'est un monument iconique de la capitale russe, un chef-d'œuvre d'ingénierie étudié par les architectes du monde entier, et pourtant, plus de 100 ans après sa construction, la tour Choukhov de Moscou pourrait bientôt disparaitre du paysage, du moins dans sa version actuelle. Un projet de restauration contesté est en c",
-      "image": "https://s.rfi.fr/media/display/5d6ef550-f528-11f1-b7a6-79671445f994/w:1024/p:16x9/Tour-Choukhov-%C3%A0-Moscou.jpeg",
-      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/russie-la-tour-choukhov-un-symbole-de-moscou-en-sursis-70ed3b9203.html"
+      "publishedAt": "2026-12-11T21:34:39.000Z",
+      "summary": "À Madagascar, l'ancien président Andry Rajoelina pourrait être jugé pour l'utilisation des fonds de lutte contre le Covid-19 et pour l'opacité de contrats miniers. Jeudi, l'Assemblée nationale a voté sa mise en accusation devant la Haute Cour de justice, une procédure bloquée depuis plus d'un an. Depuis l'étranger, l'e",
+      "image": "https://s.france24.com/media/display/5a9fb256-f5aa-11f1-8742-f11af202405b/w:1024/p:16x9/capture-93b69ed7-1.png",
+      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/madagascar-l-assemblee-nationale-vote-la-mise-en-accusation-de-l-ancien--212688aca1.html"
     }
   ]
 }
