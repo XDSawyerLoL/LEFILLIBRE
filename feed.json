@@ -1,173 +1,168 @@
 {
-  "updatedAt": "2026-12-16T14:42:13.411Z",
+  "updatedAt": "2026-12-16T22:21:47.398Z",
   "items": [
     {
-      "title": "Remonté contre Apple, ce chercheur dévoile une faille iOS sans attendre le correctif",
-      "url": "https://www.01net.com/actualites/remonte-contre-apple-ce-chercheur-devoile-une-faille-ios-sans-attendre-le-correctif.html",
-      "source": "01net",
-      "publishedAt": "2026-12-16T14:01:16.000Z",
-      "summary": "Signalée en juillet, promise à un correctif pour l'automne, la faille hotd0g a fini sur GitHub, code d'attaque compris. Toutes les versions d'iOS depuis 2021 sont concernées, et la mise à jour de décembre n'y changerait rien.",
-      "image": "https://www.01net.com/app/uploads/2026/12/Canva192012807-1344x896.jpg",
+      "title": "Guerre hybride : l'arme de Moscou ?",
+      "url": "https://www.france24.com/fr/%C3%A9missions/le-d%C3%A9bat/20261216-guerre-hybride-l-arme-de-moscou",
+      "source": "France 24",
+      "publishedAt": "2026-12-16T19:34:50.000Z",
+      "summary": "Les opérations attribuées à la Russie se multiplient en Europe : cyberattaques, sabotages et désinformation. Le Royaume-Uni et la Pologne accusent le Centre 16 du FSB de cibler leurs infrastructures énergétiques. En Estonie, une opération contre une entreprise de défense a également été déjouée. Ces événements renforce",
+      "image": "https://s.france24.com/media/display/28dea706-f896-11f1-ab89-b345180e84f4/w:1024/p:16x9/ALLEMAGNE-REACTIONS-APRES-LA-CYBERATTAQUE-VISANT-DES-PERSONNALITES-POLITIQUES-201901045048WD-GERMANY-POLITICSCYBER-ARC-mxf-new-01.jpg",
       "category": "IA & Tech",
-      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/remonte-contre-apple-ce-chercheur-devoile-une-faille-ios-sans-attendre-l-c028eaedb7.html"
+      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/guerre-hybride-l-arme-de-moscou-ffedf28f92.html"
     },
     {
-      "title": "Italie : les organisations ont subi en moyenne 25 % de cyberattaques de plus que la moyenne mondiale",
-      "url": "https://www.france24.com/fr/vid%C3%A9o/20261216-italie-les-organisations-ont-subi-en-moyenne-25-de-cyberattaques-de-plus-que-la-moyenne-mondiale",
-      "source": "France 24",
-      "publishedAt": "2026-12-16T13:59:59.000Z",
-      "summary": "Les entreprises européennes resteront exposées en 2027 aux \"menaces hybrides\", telles que des cyberattaques et des campagnes d'influence, principalement en provenance de Russie, alerte jeudi 26 novembre International SOS. Retour sur les milliers d'écoles dans toute l'Italie qui avaient reçu, mercredi 11 novembre, par m",
-      "image": "https://s.france24.com/media/display/4dfe1502-f94b-11f1-b75a-c96e65c7c051/w:1024/p:16x9/FR-20261216-091228-091446-CS-01.jpg",
-      "category": "IA & Tech",
-      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/italie-les-organisations-ont-subi-en-moyenne-25-de-cyberattaques-de-plus-226ceb16b3.html"
-    },
-    {
-      "title": "Un indice pour mieux évaluer les soins et la santé en Afrique",
-      "url": "https://www.france24.com/fr/afrique/20261216-comment-mieux-evaluer-soins-sante-afrique-indice-rwanda",
-      "source": "France 24",
-      "publishedAt": "2026-12-16T13:59:31.000Z",
-      "summary": "Quelque 609 millions d’Africains ne disposent toujours pas d’une couverture complète en matière de santé. Un indice, mis au point par des chercheurs du continent, évalue désormais celle-ci de manière transversale pour identifier les blocages et les pistes d'améliorations pour les gouvernements. Explications du chercheu",
-      "image": "https://s.france24.com/media/display/c792233c-f931-11f1-9712-216aed18483f/w:1024/p:16x9/AP26343511237738.jpg",
-      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/un-indice-pour-mieux-evaluer-les-soins-et-la-sante-en-afrique-3a210e020f.html"
-    },
-    {
-      "title": "Guerre hybride : une menace qui inquiète le gouvernement français",
-      "url": "https://www.france24.com/fr/vid%C3%A9o/20261216-guerre-hybride-une-menace-qui-inqui%C3%A8te-le-gouvernement-fran%C3%A7ais",
-      "source": "France 24",
-      "publishedAt": "2026-12-16T13:55:53.000Z",
-      "summary": "Alors que les cyberattaques se multiplient en France, l’Assemblée à adoptée, mardi 15 décembre, la loi résilience sur le renforcement de la cybersécurité. Retardé depuis deux ans, le texte multiplie par dix le nombre d’entités régulées et impose des sanctions financières en cas de manquement aux obligations de préventi",
-      "image": "https://s.france24.com/media/display/a0f64f36-f950-11f1-924f-216aed18483f/w:1024/p:16x9/FR-20261216-121152-121323-CS.jpg",
-      "category": "IA & Tech",
-      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/guerre-hybride-une-menace-qui-inquiete-le-gouvernement-francais-60949f34f0.html"
-    },
-    {
-      "title": "Une délégation chinoise effectue une rare visite à Taïwan «pour parvenir à un consensus»",
-      "url": "https://www.rfi.fr/fr/asie-pacifique/20261216-une-d%C3%A9l%C3%A9gation-chinoise-effectue-une-rare-visite-%C3%A0-ta%C3%AFwan-pour-parvenir-%C3%A0-un-consensus",
-      "source": "RFI",
-      "publishedAt": "2026-12-16T13:50:59.000Z",
-      "summary": "Un forum annuel a eu lieu ce mercredi 16 décembre entre les autorités des villes de Taipei et de Shanghai. Malgré une coopération superficielle, c'est l'un des derniers canaux de communication entre Taïwan et la Chine, qui a officiellement coupé le contact en 2016, avec l’arrivée au pouvoir du Parti démocrate. Cette an",
-      "image": "https://s.rfi.fr/media/display/713837e4-f94d-11f1-99e0-c96e65c7c051/w:1024/p:16x9/2026-12-15T121643Z-628342470-RC2B8PAQGD6R-RTRMADP-3-TAIWAN-CHINA.jpg",
-      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/une-delegation-chinoise-effectue-une-rare-visite-a-taiwan-pour-parvenir--c783729589.html"
-    },
-    {
-      "title": "Israël : le nouveau gouvernement promet à l'UE d'agir contre les colons en Cisjordanie",
-      "url": "https://www.france24.com/fr/vid%C3%A9o/20261216-isra%C3%ABl-le-gouvernement-promet-%C3%A0-l-ue-d-agir-contre-les-colons-en-cisjordanie-occup%C3%A9e",
-      "source": "France 24",
-      "publishedAt": "2026-12-16T13:43:05.000Z",
-      "summary": "Le nouveau gouvernement israélien a affirmé, mardi 15 décembre, vouloir améliorer ses relations avec l'Union européenne (UE), disant qu'il allait agir contre les violences de colons en Cisjordanie occupée, lors de la visite de sa cheffe de la diplomatie, Kaja Kallas.",
-      "image": "https://s.france24.com/media/display/c56db18c-f94c-11f1-8790-dda51d11c6f2/w:1024/p:16x9/FR-20261216-093639-093825-CS.jpg",
-      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/israel-le-nouveau-gouvernement-promet-a-l-ue-d-agir-contre-les-colons-en-277ef24706.html"
-    },
-    {
-      "title": "Au Kenya, des jeux d'échecs fabriqués à partir de déchets pour les écoliers de Kibera",
-      "url": "https://www.france24.com/fr/afrique/20261216-kenya-d%C3%A9chets-font-jeux-%C3%A9checs-%C3%A9coliers-kibera-bidonville",
-      "source": "France 24",
-      "publishedAt": "2026-12-16T13:40:37.000Z",
-      "summary": "À Kibera, l’un des plus grands bidonvilles de Nairobi, une initiative communautaire a transformé 200 kg de déchets plastiques en 2 000 jeux d’échecs pour les écoles. Un projet qui combine recyclage et support éducatif.",
-      "image": "https://s.france24.com/media/display/6fc9274c-f934-11f1-a878-dda51d11c6f2/w:1024/p:16x9/AP26258591248216.jpg",
-      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/au-kenya-des-jeux-d-echecs-fabriques-a-partir-de-dechets-pour-les-ecolie-32e7f71a9d.html"
-    },
-    {
-      "title": "Mali: deux anciens combattants de Wagner et de l'Africa Corps russe racontent les exactions",
-      "url": "https://www.rfi.fr/fr/afrique/20261216-mali-deux-anciens-combattants-de-wagner-et-de-l-africa-corps-russe-racontent-les-exactions",
-      "source": "RFI",
-      "publishedAt": "2026-12-16T13:33:17.000Z",
-      "summary": "The Insider, un média russe d'investigation en ligne qui a bâti sa réputation en enquêtant sur des affaires criminelles impliquant l'État russe et dont la rédaction est en exil hors de Russie, a recueilli les témoignages d'anciens combattants du groupe Wagner et de l'Africa Corps russe ayant combattu au Mali. Ces témoi",
-      "image": "https://s.rfi.fr/media/display/b5a3259c-467a-11f0-90cb-005056a97e36/w:1024/p:16x9/AP23237637044876.jpg",
-      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/mali-deux-anciens-combattants-de-wagner-et-de-l-africa-corps-russe-racon-9da4555792.html"
-    },
-    {
-      "title": "Guerre en Ukraine : Zelensky à Paris pour une réunion de la \"coalition antibalistique\"",
-      "url": "https://www.france24.com/fr/vid%C3%A9o/20261216-guerre-en-ukraine-zelensky-%C3%A0-paris-pour-une-r%C3%A9union-de-la-coalition-antibalistique",
-      "source": "France 24",
-      "publishedAt": "2026-12-16T13:21:41.000Z",
-      "summary": "Le président ukrainien, Volodymyr Zelensky, assiste mercredi 16 décembre à Paris à une réunion de la \"coalition antibalistique\" portant sur le projet d’intercepteur de missiles balistiques appelé \"Freyja\". Les explications de James André, grand reporter pour France 24 en direct depuis les abords de l'Élysée à Paris.",
-      "image": "https://s.france24.com/media/display/851cd8f2-f94b-11f1-9248-93f4f5b28d02/w:1024/p:16x9/FR-20261216-093124-093407-CS.jpg",
-      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/guerre-en-ukraine-zelensky-a-paris-pour-une-reunion-de-la-coalition-anti-009ac8f284.html"
-    },
-    {
-      "title": "iOS 27.3 : le nouvel Apple Santé s’inspire enfin de Whoop et Bevel pour donner du sens à vos données",
-      "url": "https://www.frandroid.com/marques/apple/3367249_ios-27-3-le-nouvel-apple-sante-sinspire-enfin-de-whoop-et-bevel-pour-donner-du-sens-a-vos-donnees",
+      "title": "Ce forfait 200 Go a un avantage que la plupart des autres n’ont pas",
+      "url": "https://www.frandroid.com/bons-plans/3367603_ce-forfait-200-go-a-un-avantage-que-la-plupart-des-autres-nont-pas",
       "source": "Frandroid",
-      "publishedAt": "2026-12-16T13:18:09.000Z",
-      "summary": "Apple a déployé ce lundi 14 décembre iOS 27.3, avec une application Santé redessinée et un « âge biologique » calculé à partir des mesures de l'Apple Watch. En France comme dans le reste de l'Union européenne, les recommandations personnalisées ne sont pas proposées.",
-      "image": "https://img.frandroid.com/images.frandroid.com/wp-content/uploads/2026/12/dsc03503.png?resize=1200,675&key=f7e0a3ec",
+      "publishedAt": "2026-12-16T18:04:00.000Z",
+      "summary": "Lebara propose 200 Go en 5G sur le réseau de SFR pour 9,99 euros tous les 30 jours. Comme il est prépayé, ce forfait ne peut entraîner aucun hors forfait, et l'eSIM est offerte.",
+      "image": "https://img.frandroid.com/images.frandroid.com/wp-content/uploads/2026/03/girl2.jpg?resize=1200,675&key=0fbebd21",
       "category": "IA & Tech",
-      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/ios-27-3-le-nouvel-apple-sante-s-inspire-enfin-de-whoop-et-bevel-pour-do-d330295546.html"
+      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/ce-forfait-200-go-a-un-avantage-que-la-plupart-des-autres-n-ont-pas-106eb89ba6.html"
     },
     {
-      "title": "REPLAY - \"S'il il y a un pays qui veut la paix, c'est l'Ukraine\", répond Macron à Trump",
-      "url": "https://www.france24.com/fr/vid%C3%A9o/20261216-replay-s-il-il-y-a-un-pays-qui-veut-la-paix-c-est-l-ukraine-r%C3%A9pond-macron-%C3%A0-trump",
-      "source": "France 24",
-      "publishedAt": "2026-12-16T13:17:47.000Z",
-      "summary": "Ecarté du sommet du G20, le président ukrainien Volodymyr Zelensky est à Paris ce mercredi 16 décembre pour faire le point avec son homologue français Emmanuel Macron sur l'état d'avancement d'un projet ukraino-européen d'intercepteur de missiles balistiques et drones russes. \"S'il y a un pays qui veut la paix, c'est l",
-      "image": "https://s.france24.com/media/display/64f0c388-f953-11f1-b24e-dda51d11c6f2/w:1024/p:16x9/2026-12-16T130602Z-603976198-RC209PA29SC7-RTRMADP-3-UKRAINE-CRISIS-FRANCE.jpg",
-      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/replay-s-il-il-y-a-un-pays-qui-veut-la-paix-c-est-l-ukraine-repond-macro-d3e9e04451.html"
-    },
-    {
-      "title": "Manuel Valls : \"J'aime la clarté de Raphaël Glucksmann vis-à-vis de LFI\"",
-      "url": "https://www.france24.com/fr/%C3%A9missions/mardi-politique/20261216-manuel-valls-j-aime-la-clart%C3%A9-de-rapha%C3%ABl-glucksmann-vis-%C3%A0-vis-de-lfi",
-      "source": "France 24",
-      "publishedAt": "2026-12-16T12:45:35.000Z",
-      "summary": "Le candidat à l'Élysée David Lisnard, toujours en progression dans les sondages, \"démontre que l'élection présidentielle n'est pas jouée\", estime Manuel Valls. Concernant Raphaël Glucksmann, il \"aime la clarté de sa position vis-à-vis de LFI\". Il est aussi question des outre-mer, son dernier portefeuille quand il était",
-      "image": "https://s.france24.com/media/display/e1b55a88-f94d-11f1-a584-216aed18483f/w:1024/p:16x9/capture-4aab0296.jpg",
-      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/manuel-valls-j-aime-la-clarte-de-raphael-glucksmann-vis-a-vis-de-lfi-0d4943f81d.html"
-    },
-    {
-      "title": "Israël change de ton, l’Europe attend des actes",
-      "url": "https://www.rfi.fr/fr/podcasts/la-fabrique-du-monde/20261216-isra%C3%ABl-change-de-ton-l-europe-attend-des-actes",
+      "title": "L'Espagnol Pablo Hernandez de Cos officiellement nommé à la présidence de la BCE",
+      "url": "https://www.rfi.fr/fr/europe/20261216-l-espagnol-pablo-hernandez-de-cos-officiellement-nomm%C3%A9-%C3%A0-la-pr%C3%A9sidence-de-la-bce",
       "source": "RFI",
-      "publishedAt": "2026-12-16T12:12:44.000Z",
-      "summary": "C'était le premier test du gouvernement Eisenkot sur la scène internationale. En visite à Jérusalem, la cheffe de la diplomatie européenne Kaja Kallas a salué mardi 15 décembre un nouveau départ entre Israël et l'Union européenne, prenant acte du changement de discours adopté par Yaïr Lapid, le nouveau chef de la diplo",
-      "image": "https://s.rfi.fr/media/display/f7ad54bc-f943-11f1-a7f1-c96e65c7c051/w:1024/p:16x9/AP26349359861366.jpg",
-      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/israel-change-de-ton-l-europe-attend-des-actes-7c9360c49e.html"
+      "publishedAt": "2026-12-16T21:58:27.000Z",
+      "summary": "Les dirigeants européens ont formellement nommé, mercredi 16 décembre, l'économiste espagnol Pablo Hernandez de Cos à la présidence de la Banque centrale européenne (BCE), où il remplacera en février 2027 la Française Christine Lagarde, a indiqué un communiqué officiel.",
+      "image": "https://s.rfi.fr/media/display/98c441ba-f99b-11f1-8eca-93f4f5b28d02/w:1024/p:16x9/2026-12-07T133407Z-1789145894-RC213PAE2UNJ-RTRMADP-3-ECB-PRESIDENT-HEARING.jpg",
+      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/l-espagnol-pablo-hernandez-de-cos-officiellement-nomme-a-la-presidence-d-9c0377f269.html"
     },
     {
-      "title": "Votre abonnement Canal+ va probablement augmenter, le gouvernement est passé en force",
-      "url": "https://www.01net.com/actualites/votre-abonnement-canal-va-probablement-augmenter-le-gouvernement-est-passe-en-force.html",
-      "source": "01net",
-      "publishedAt": "2026-12-16T12:03:08.000Z",
-      "summary": "Rejetée par les députés puis par les sénateurs, la hausse de la TVA sur les abonnements de télévision payante a été réintroduite par le gouvernement grâce au 49.3. Canal+ dénonce une décision qu'il compte répercuter sur ses abonnés.",
-      "image": "https://www.01net.com/app/uploads/2026/12/canal-plus-logo-1344x896.jpg",
-      "category": "IA & Tech",
-      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/votre-abonnement-canal-va-probablement-augmenter-le-gouvernement-est-pas-6c5af50b03.html"
+      "title": "CAN 2028, CAN féminine : Abdelmadjid Tebboune annonce que l'Algérie ne se portera pas candidate",
+      "url": "https://www.france24.com/fr/sports/20261216-can-2028-can-f%C3%A9minine-abdelmadjid-tebboune-annonce-que-l-alg%C3%A9rie-ne-se-portera-pas-candidate",
+      "source": "France 24",
+      "publishedAt": "2026-12-16T21:44:11.000Z",
+      "summary": "Dans une conférence de presse, le président algérien, Abdelmadjid Tebboune, a assuré, mercredi, que son pays ne se porterait pas candidat à l'édition 2028 de la CAN et de la prochaine CAN féminine. Alger avait déjà retiré sa candidature pour la CAN 2025 et renoncé à se porter candidat pour 2027.",
+      "image": "https://s.france24.com/media/display/347be7a2-f997-11f1-9371-93f4f5b28d02/w:1024/p:16x9/AP24193605585431.jpg",
+      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/can-2028-can-feminine-abdelmadjid-tebboune-annonce-que-l-algerie-ne-se-p-1ff318d1ed.html"
     },
     {
-      "title": "Arrêt sur images du 16 décembre 2026 : les attentions de Trump pour Xi Jinping",
-      "url": "https://fr.euronews.com/2026/12/16/arret-sur-images-du-16-decembre-2026-les-attentions-de-trump-pour-xi-jinping",
+      "title": "Procès de Vincent Bolloré : quatre ans de prison avec sursis requis pour corruption au Togo",
+      "url": "https://www.france24.com/fr/france/20261216-proc%C3%A8s-de-vincent-bollor%C3%A9-quatre-ans-de-prison-avec-sursis-requis-pour-corruption-au-togo",
+      "source": "France 24",
+      "publishedAt": "2026-12-16T21:19:45.000Z",
+      "summary": "Le parquet national financier a requis, mecredi, quatre ans de prison avec sursis contre Vincent Bolloré, l'accusant d'avoir pris en charge des frais de conseils en communication politique fournis au président togolais Faure Gnassingbé en 2010 en échange de concessions portuaires. Les procureurs ont également demandé c",
+      "image": "https://s.france24.com/media/display/017f4c2a-f985-11f1-8e18-93f4f5b28d02/w:1024/p:16x9/AFP-20261216-E2NY7ZQ-v4-HighRes-FranceTogoJusticeTrial.jpg",
+      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/proces-de-vincent-bollore-quatre-ans-de-prison-avec-sursis-requis-pour-c-b07bba4270.html"
+    },
+    {
+      "title": "🔴 Marine Le Pen sera fixée sur son pourvoi en cassation avant le premier tour de la présidentielle",
+      "url": "https://www.france24.com/fr/france/20261215-affaire-des-assistants-parlementaires-du-fn-d%C3%A9cision-de-la-cour-de-cassation-en-fin-d-apr%C3%A8s-midi",
+      "source": "France 24",
+      "publishedAt": "2026-12-16T20:40:07.000Z",
+      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/marine-le-pen-sera-fixee-sur-son-pourvoi-en-cassation-avant-le-premier-t-e7e381bfa7.html"
+    },
+    {
+      "title": "France: la QPC de Marine Le Pen rejetée, la candidate verra son pourvoi en cassation examiné le 4 mars 2027",
+      "url": "https://www.rfi.fr/fr/france/20261216-france-la-cour-de-cassation-rejette-la-qpc-de-marine-le-pen-audience-au-fond-le-4-mars",
+      "source": "RFI",
+      "publishedAt": "2026-12-16T20:38:33.000Z",
+      "summary": "La Cour de cassation a refusé, mercredi 16 décembre 2026, de transmettre au Conseil constitutionnel une question prioritaire de constitutionnalité (QPC) que lui avait soumise Marine Le Pen. C'est un revers pour la candidate d'extrême droite à la présidentielle, mais il ne remet toutefois pas en cause son pourvoi princi",
+      "image": "https://s.rfi.fr/media/display/cda20f42-e52e-11f1-b2d1-6b451f569414/w:1024/p:16x9/AP26324376917186.jpg",
+      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/france-la-qpc-de-marine-le-pen-rejetee-la-candidate-verra-son-pourvoi-en-b398ba2b6b.html"
+    },
+    {
+      "title": "Syrie : une frappe israélienne tue deux casques bleus népalais et fait 12 blessés",
+      "url": "https://fr.euronews.com/2026/12/16/syrie-une-frappe-israelienne-tue-deux-casques-bleus-nepalais-et-fait-12-blesses",
       "source": "Euronews",
-      "publishedAt": "2026-12-16T11:58:04.000Z",
-      "summary": "Le président américain Donald Trump a clairement indiqué que, malgré leurs désaccords sur le commerce et les conflits internationaux, il avait consacré toute son attention à Xi Jinping lors de son accueil dans son club de golf de la région de Miami.",
-      "image": "https://images.euronews.com/articles/stories/10/03/75/61/696x392_cmsv2_8cd7fb9e-c9b6-5a02-bed9-65a498b43c55-10037561.jpg",
-      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/arret-sur-images-du-16-decembre-2026-les-attentions-de-trump-pour-xi-jin-b754a2abee.html"
+      "publishedAt": "2026-12-16T19:34:05.000Z",
+      "summary": "L'attaque intervient sur fond de différend plus large au sujet de la présence militaire d'Israël dans une zone tampon surveillée par l'ONU, créée en vertu d'un accord de 1974 avec la Syrie.",
+      "image": "https://images.euronews.com/articles/stories/10/03/80/99/696x392_cmsv2_05e6f9fe-951d-5c2b-84d0-b147e16d47f6-10038099.jpg",
+      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/syrie-une-frappe-israelienne-tue-deux-casques-bleus-nepalais-et-fait-12--8365b273d5.html"
     },
     {
-      "title": "Airbags Takata : Stellantis cède et ouvre l’indemnisation à plus d’un million de voitures",
-      "url": "https://www.01net.com/actualites/airbags-takata-stellantis-cede-et-ouvre-lindemnisation-a-plus-dun-million-de-voitures.html",
+      "title": "🔴 Sébastien Lecornu active les deux derniers 49.3 pour faire adopter définitivement les budgets pour 2027",
+      "url": "https://www.france24.com/fr/france/20261216-france-budget-securit%C3%A9-sociale-adopte-nouvelle-lecture-apr%C3%A8s-echec-motions-censure",
+      "source": "France 24",
+      "publishedAt": "2026-12-16T19:21:23.000Z",
+      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/sebastien-lecornu-active-les-deux-derniers-49-3-pour-faire-adopter-defin-072d6e116a.html"
+    },
+    {
+      "title": "Serbie : les secours fouillent les maisons dévastées quatre jours après la catastrophe industrielle",
+      "url": "https://fr.euronews.com/video/2026/12/16/serbie-les-secours-fouillent-les-maisons-detruites-apres-les-explosions-dusine-mortelles",
+      "source": "Euronews",
+      "publishedAt": "2026-12-16T19:10:43.000Z",
+      "summary": "Les sauveteurs fouillent encore les maisons dévastées en Serbie après des explosions d’usine qui ont fait au moins 14 morts et plus de 1 800 blessés, ravageant une grande partie de la petite ville. À l’approche de l’hiver, des centaines de survivants risquent de se retrouver sans abri.",
+      "image": "https://images.euronews.com/articles/stories/10/03/80/96/696x392_cmsv2_50f8c046-971c-575a-88c9-fc841cf3689e-10038096.jpg",
+      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/serbie-les-secours-fouillent-les-maisons-devastees-quatre-jours-apres-la-e6b969b3e3.html"
+    },
+    {
+      "title": "341 journalistes sont emprisonnés dans le monde, la moitié pour sécurité d'État",
+      "url": "https://fr.euronews.com/2026/12/16/341-journalistes-sont-emprisonnes-dans-le-monde-la-moitie-pour-securite-detat",
+      "source": "Euronews",
+      "publishedAt": "2026-12-16T18:16:29.000Z",
+      "summary": "La Chine et Israël comptent le plus grand nombre de journalistes emprisonnés. Le Comité pour la protection des journalistes a également alerté sur la situation en France.",
+      "image": "https://images.euronews.com/articles/stories/10/03/78/94/696x392_cmsv2_543d48cc-e59b-5f74-b431-bfb88535b0bd-10037894.jpg",
+      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/341-journalistes-sont-emprisonnes-dans-le-monde-la-moitie-pour-securite--0cefd0de34.html"
+    },
+    {
+      "title": "Ouganda: l'arrestation de Mugisha Muntu suscite une vague de condamnations",
+      "url": "https://www.rfi.fr/fr/afrique/20261216-ouganda-l-arrestation-de-mugisha-muntu-suscite-une-vague-de-condamnations",
+      "source": "RFI",
+      "publishedAt": "2026-12-16T17:59:38.000Z",
+      "summary": "Arrêté mardi 15 décembre par l'armée, l'opposant et ancien chef d'état-major Mugisha Muntu est accusé d'« activités subversives ». Alors que le chef de l'armée, Muhoozi Kainerugaba, a évoqué sa libération après l'avoir menacé de mort, son parti dénonce une persécution politique. Son arrestation intervient en pleine mob",
+      "image": "https://s.rfi.fr/media/display/3f4fe33a-f97a-11f1-b262-216aed18483f/w:1024/p:16x9/OUGANDA-MUGISHA-MUNTU.jpg",
+      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/ouganda-l-arrestation-de-mugisha-muntu-suscite-une-vague-de-condamnation-f5e4278af3.html"
+    },
+    {
+      "title": "Sénégal : l'ex sélectionneur Pape Thiaw revient sur la finale de la CAN 2025",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20261216-s%C3%A9n%C3%A9gal-l-ex-s%C3%A9lectionneur-pape-thiaw-revient-sur-la-finale-de-la-can-2025",
+      "source": "France 24",
+      "publishedAt": "2026-12-16T17:26:20.000Z",
+      "summary": "🇸🇳 Pape Thiaw brise le silence après les polémiques entourant la finale de la CAN face au Maroc. Dans une interview, l'ancien sélectionneur des Lions de la Teranga livre sa version des faits. Il affirme ne rien regretter et assume sa position.",
+      "image": "https://s.france24.com/media/display/dda76e6c-f8a4-11f1-94b6-216aed18483f/w:1024/p:16x9/Couv-SENEGAL-Pape-Thiaw.jpg",
+      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/senegal-l-ex-selectionneur-pape-thiaw-revient-sur-la-finale-de-la-can-20-3c878f7b66.html"
+    },
+    {
+      "title": "RD Congo : le Rwanda rejette la demande de trêve de Kinshasa dans l'Est",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20261216-rd-congo-le-rwanda-rejette-la-demande-de-tr%C3%AAve-de-kinshasa-dans-l-est",
+      "source": "France 24",
+      "publishedAt": "2026-12-16T17:23:35.000Z",
+      "summary": "🇷🇼 Kigali rejette la demande de Kinshasa d'un soutien officiel à une trêve dans l'est de la RDC. Le ministre rwandais des Affaires étrangères appelle les autorités congolaises à prendre leurs responsabilités, dénonçant leurs accusations répétées contre le Rwanda.",
+      "image": "https://s.france24.com/media/display/b971655c-f890-11f1-ba89-216aed18483f/w:1024/p:16x9/Couv-RDC-RWANDA.jpg",
+      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/rd-congo-le-rwanda-rejette-la-demande-de-treve-de-kinshasa-dans-l-est-7b495ed856.html"
+    },
+    {
+      "title": "L’Assurance Maladie va lancer une IA médicale gratuite pour répondre à toutes vos questions de santé",
+      "url": "https://www.01net.com/actualites/lassurance-maladie-va-lancer-une-ia-medicale-gratuite-pour-repondre-a-toutes-vos-questions-de-sante.html",
       "source": "01net",
-      "publishedAt": "2026-12-16T11:33:48.000Z",
-      "summary": "Six semaines après sa condamnation en Italie, Stellantis signe avec Que Choisir Ensemble : de 120 à 580 euros par mois d'immobilisation pour les Citroën, DS et Opel clouées par leurs airbags. Dépôt des demandes à partir du 27 janvier.",
-      "image": "https://www.01net.com/app/uploads/2025/06/airbag-takata-1344x896.jpg",
+      "publishedAt": "2026-12-16T17:02:47.000Z",
+      "summary": "L’État français et l’Assurance Maladie préparent un assistant IA gratuit et souverain dédié à la santé, dont le déploiement débutera au printemps 2027. Il permettra de répondre à des questions d’ordre médical, sans toutefois poser de diagnostic ni recommander de traitement.",
+      "image": "https://www.01net.com/app/uploads/2026/12/Medical-1344x896.jpg",
       "category": "IA & Tech",
-      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/airbags-takata-stellantis-cede-et-ouvre-l-indemnisation-a-plus-d-un-mill-cee21181d9.html"
+      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/l-assurance-maladie-va-lancer-une-ia-medicale-gratuite-pour-repondre-a-t-a4ae258174.html"
     },
     {
-      "title": "«On est une terre de mixité»: Marine Le Pen chahutée pour son dernier jour à La Réunion",
-      "url": "https://www.rfi.fr/fr/france/20261216-on-est-une-terre-de-mixit%C3%A9-marine-le-pen-chahut%C3%A9e-pour-son-dernier-jour-%C3%A0-la-r%C3%A9union",
-      "source": "RFI",
-      "publishedAt": "2026-12-16T11:04:31.000Z",
-      "summary": "Au dernier jour de sa visite à La Réunion, Marine Le Pen a été chahutée par une quarantaine d'opposants lors de son bref passage devant un monument en mémoire de l'abolition de l'esclavage. « Des gens indignes » et « d'extrême gauche », s'est-elle défendue.",
-      "image": "https://s.rfi.fr/media/display/6e98c092-f940-11f1-bc65-b345180e84f4/w:1024/p:16x9/AFP-20261216-E2MY9T3-v4-MidRes-FranceOverseasPoliticsElection.jpg",
-      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/on-est-une-terre-de-mixite-marine-le-pen-chahutee-pour-son-dernier-jour--6c13659a18.html"
+      "title": "Marine Le Pen en cassation : retour sur l'affaire des parlementaires européens",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20261216-marine-le-pen-en-cassation-retour-sur-l-affaire-des-parlementaires-europ%C3%A9ens",
+      "source": "France 24",
+      "publishedAt": "2026-12-16T17:02:15.000Z",
+      "summary": "Marine Le Pen a été condamnée le 7 juillet 2026 en appel à un an de bracelet électronique pour avoir fait rémunérer par le Parlement européen des assistants d'eurodéputés FN (devenu RN). La transmission de sa question prioritaire de constitutionnalité (QPC) au Conseil constitutionnel éclaircirait d'un coup l'avenir jud",
+      "image": "https://s.france24.com/media/display/4f082888-f96f-11f1-be5d-b345180e84f4/w:1024/p:16x9/FR-20261216-170606-171459-CS.jpg",
+      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/marine-le-pen-en-cassation-retour-sur-l-affaire-des-parlementaires-europ-d5feb2ed44.html"
     },
     {
-      "title": "Inde: entre sécheresse et pertes agricoles, vague de suicides chez les agriculteurs du Maharashtra",
-      "url": "https://www.rfi.fr/fr/asie-pacifique/20261216-inde-entre-s%C3%A9cheresse-et-pertes-agricoles-vague-de-suicides-chez-les-agriculteurs-du-maharashtra",
+      "title": "Au Nigeria, une \"montée en gamme des armements et des technologies de la violence\"",
+      "url": "https://www.france24.com/fr/afrique/20261216-au-nigeria-une-mont%C3%A9e-en-gamme-des-armements-et-des-technologies-de-la-violence",
+      "source": "France 24",
+      "publishedAt": "2026-12-16T17:19:24.000Z",
+      "summary": "Le Nigeria est devenu cette année le deuxième pays au monde le plus touché par les conflits meurtriers, derrière l'Ukraine, selon l'organisation Acled, spécialisée dans le suivi des conflits. Comment expliquer cette flambée de violence dans le pays le plus peuplé d'Afrique ? Éléments de réponse avec le chercheur Vincen",
+      "image": "https://s.france24.com/media/display/f26f4da6-f96c-11f1-9655-b345180e84f4/w:1024/p:16x9/AP26084692432065.jpg",
+      "category": "IA & Tech",
+      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/au-nigeria-une-montee-en-gamme-des-armements-et-des-technologies-de-la-v-6443bf186f.html"
+    },
+    {
+      "title": "L’enjeu de la guerre hybride est-il suffisamment pris au sérieux?",
+      "url": "https://www.rfi.fr/fr/podcasts/d%C3%A9bat-du-jour/20261216-l-enjeu-de-la-guerre-hybride-est-il-suffisamment-pris-au-s%C3%A9rieux",
       "source": "RFI",
-      "publishedAt": "2026-12-16T09:52:13.000Z",
-      "summary": "Dans l’État du Maharashtra, dans l'ouest de l'Inde, plus de 1 200 agriculteurs se sont suicidés au premier semestre de 2026. Une réalité qui ronge depuis 30 ans ce grenier à coton, soja et céréales, aggravé par une sécheresse historique, provoquée par le phénomène climatique El Niño.",
-      "image": "https://s.rfi.fr/media/display/b80b782c-f932-11f1-b9d3-c96e65c7c051/w:1024/p:16x9/AP26299284343526.jpg",
-      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/inde-entre-secheresse-et-pertes-agricoles-vague-de-suicides-chez-les-agr-d042316d34.html"
+      "publishedAt": "2026-12-16T16:56:07.000Z",
+      "summary": "Suite de notre journée spéciale sur RFI consacrée à la guerre hybride. Sabotages, drones, cyberattaques, désinformation : les actions de déstabilisation imputées principalement à la Russie sont aussi diverses que de plus en plus nombreuses. Comment la guerre hybride est-elle considérée par les différentes autorités ? L",
+      "image": "https://s.rfi.fr/media/display/d895d010-100a-11ea-9fed-005056a99247/w:1024/p:16x9/Hacking.jpg",
+      "category": "IA & Tech",
+      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/l-enjeu-de-la-guerre-hybride-est-il-suffisamment-pris-au-serieux-d3f934e276.html"
     }
   ]
 }
