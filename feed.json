@@ -1,176 +1,133 @@
 {
-  "updatedAt": "2026-12-15T07:57:10.063Z",
+  "updatedAt": "2026-12-16T03:26:15.352Z",
   "items": [
     {
-      "title": "Apple préparerait une mise à jour majeure de ses serveurs : Siri AI pourrait enfin décoller",
-      "url": "https://www.01net.com/actualites/apple-preparerait-une-mise-a-jour-majeure-de-ses-serveurs-siri-ia-pourrait-enfin-decoller.html",
-      "source": "01net",
-      "publishedAt": "2026-12-15T07:53:12.000Z",
-      "summary": "Apple préparerait le remplacement des puces M2 Ultra de ses serveurs Private Cloud Compute par des modèles plus performants dès 2027. Cette mise à niveau pourrait améliorer les performances de Siri et d’Apple Intelligence, tout en permettant à l’entreprise de proposer de nouvelles fonctionnalités d’IA.",
-      "image": "https://www.01net.com/app/uploads/2026/12/Siri-AI-1344x896.jpg",
-      "category": "IA & Tech",
-      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/apple-preparerait-une-mise-a-jour-majeure-de-ses-serveurs-siri-ai-pourra-8c57a9e556.html"
-    },
-    {
-      "title": "Apple retarde la sortie de son mode « Live Rewind » sur Apple Watch sur fond de craintes pour la vie privée",
-      "url": "https://www.frandroid.com/marques/apple/3365029_apple-retarde-la-sortie-de-son-mode-live-rewind-sur-apple-watch-sur-fond-de-craintes-pour-la-vie-privee",
-      "source": "Frandroid",
-      "publishedAt": "2026-12-15T07:36:13.000Z",
-      "summary": "Une des fonctions les plus polémiques de la nouvelle Apple Watch va être mise en pause. L’écoute en continu des conversations ne sera pas déployée cette année comme prévu, juste le temps pour Apple de « peaufiner » son outil.",
-      "image": "https://img.frandroid.com/images.frandroid.com/wp-content/uploads/2026/09/siri-recap-el60mga9266a-large-2x.jpg?resize=1200,675&key=b531976c",
-      "category": "IA & Tech",
-      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/apple-retarde-la-sortie-de-son-mode-live-rewind-sur-apple-watch-sur-fond-48cfecaaf2.html"
-    },
-    {
-      "title": "Microsoft bloquera bientôt l’installation de Windows 11 sur les PC avec un BIOS hérité",
-      "url": "https://www.01net.com/actualites/microsoft-bloquera-installation-windows-11-pc-bios-legacy.html",
-      "source": "01net",
-      "publishedAt": "2026-12-15T07:27:47.000Z",
-      "summary": "Microsoft vient d’annoncer que les prochaines Builds Insider de Windows 11 ne pourront plus démarrer sur les PC dotés d’un BIOS hérité. À partir de janvier 2027, il faudra un PC utilisant un firmware UEFI pour tester toutes les futures versions du système d’exploitation.",
-      "image": "https://www.01net.com/app/uploads/2026/12/Windows-11-27H2-1344x756.jpg",
-      "category": "IA & Tech",
-      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/microsoft-bloquera-bientot-l-installation-de-windows-11-sur-les-pc-avec--3749b8508c.html"
-    },
-    {
-      "title": "Qatar Financial Centre mise sur la croissance malgré les incertitudes régionales",
-      "url": "https://fr.euronews.com/2026/12/15/qatar-financial-centre-mise-sur-la-croissance-malgre-les-incertitudes-regionales",
-      "source": "Euronews",
-      "publishedAt": "2026-12-15T07:22:22.000Z",
-      "summary": "Les entreprises locales, l'investissement international et les fortunes privées porteront la prochaine phase de croissance du QFC, a déclaré à Euronews le directeur général Mansoor Rashid Al-Khater, malgré un contexte régional instable.",
-      "image": "https://images.euronews.com/articles/stories/10/03/39/27/696x392_cmsv2_f9927345-2238-51bf-a853-3eb57098b4e9-10033927.jpg",
-      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/qatar-financial-centre-mise-sur-la-croissance-malgre-les-incertitudes-re-a9da6bd981.html"
-    },
-    {
-      "title": "Le Kremlin cherche-t-il une \"confrontation\" avec l'Otan?",
-      "url": "https://www.france24.com/fr/%C3%A9missions/dans-la-presse/20261215-le-kremlin-cherche-t-il-une-confrontation-avec-l-otan",
+      "title": "G20 : Donald Trump rejette \"catégoriquement\" toute forme de régulation mondiale de l'IA",
+      "url": "https://www.france24.com/fr/%C3%A9co-tech/20261215-g20-donald-trump-rejette-cat%C3%A9goriquement-toute-forme-de-r%C3%A9gulation-mondiale-de-l-ia",
       "source": "France 24",
-      "publishedAt": "2026-12-15T06:57:55.000Z",
-      "summary": "A la une de la presse, ce mardi 15 décembre, l’intervention intransigeante, hier, de Vladimir Poutine au sommet du G20. En visioconférence depuis Moscou, le président russe a nié, une nouvelle fois, l’«invasion» de l’Ukraine. La tension grandissante, en Ukraine, entre le gouvernement Zelensky et la presse indépendante.",
-      "image": "https://s.france24.com/media/display/93160926-f854-11f1-a6e0-67d163873a02/w:1024/p:16x9/10-THE-ATLANTIC-RUSSIA-WAR.png",
-      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/le-kremlin-cherche-t-il-une-confrontation-avec-l-otan-9f737ceedd.html"
+      "publishedAt": "2026-12-15T23:13:39.000Z",
+      "summary": "Donald Trump a exclu, mardi au dernier jour du G20, toute régulation \"mondialiste\" de l'IA, estimant que cette tâche revenait aux pays leaders, États-Unis et Chine, avant de se dire prêt à soutenir des \"garde-fous\" si Pékin faisait de même. Les Européens et l'Australie ont plaidé au contraire pour un encadrement rapide",
+      "image": "https://s.france24.com/media/display/290db234-f8dd-11f1-9d28-dda51d11c6f2/w:1024/p:16x9/bad52f8349385bf18efa3a8a7b3516c4fbd8d181.jpg",
+      "category": "IA & Tech",
+      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/g20-donald-trump-rejette-categoriquement-toute-forme-de-regulation-mondi-6604da9386.html"
     },
     {
-      "title": "Le nouveau gouvernement israélien lance une commission d’enquête d'État sur le 7-Octobre",
-      "url": "https://fr.euronews.com/2026/12/15/le-nouveau-gouvernement-israelien-lance-une-commission-denquete-detat-sur-le-7-octobre",
-      "source": "Euronews",
-      "publishedAt": "2026-12-15T06:48:39.000Z",
-      "summary": "Cette décision revient sur la position de Benjamin Netanyahu, qui avait refusé de mettre en place une telle enquête tant qu'Israël était en guerre.",
-      "image": "https://images.euronews.com/articles/stories/10/03/36/00/696x392_cmsv2_bebfbeb0-6bef-557f-8876-948216378ae9-10033600.jpg",
-      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/le-nouveau-gouvernement-israelien-lance-une-commission-d-enquete-d-etat--5806ed0035.html"
-    },
-    {
-      "title": "Présidentielle 2027 : les pouvoirs du président de la République",
-      "url": "https://www.france24.com/fr/france/20261215-france-presidentielle-2027-pouvoirs-president-republique-constitution",
+      "title": "Au G20, les États-Unis s’opposent à une régulation mondiale de l’intelligence artificielle",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20261215-au-g20-les-%C3%A9tats-unis-s-opposent-%C3%A0-une-r%C3%A9gulation-mondiale-de-l-intelligence-artificielle",
       "source": "France 24",
-      "publishedAt": "2026-12-15T06:24:17.000Z",
-      "summary": "Les Français doivent élire leur président de la République, les 18 avril et 2 mai, pour un mandat de cinq ans renouvelable une seule fois. Mais quels sont précisément les pouvoirs du chef de l’État ? France 24 fait le point.",
-      "image": "https://s.france24.com/media/display/9467e22e-753c-11ea-b5cc-005056bff430/w:1024/p:16x9/2020-03-24T191722Z_492371509_RC2JQF97V3RD_RTRMADP_3_HEALTH-CORONAVIRUS-FRANCE.JPG",
-      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/presidentielle-2027-les-pouvoirs-du-president-de-la-republique-30f418852e.html"
-    },
-    {
-      "title": "Frigos de supermarchés piratés : l’Union européenne contre-attaque en sanctionnant trois responsables iraniens",
-      "url": "https://www.01net.com/actualites/frigos-de-supermarches-pirates-lunion-europeenne-contre-attaque-en-sanctionnant-trois-responsables-iraniens.html",
-      "source": "01net",
-      "publishedAt": "2026-12-15T06:14:56.000Z",
-      "summary": "Deux mois après la cyberattaque qui a déréglé les frigos de centaines de supermarchés à travers l'Europe, l'Union européenne vient d'annoncer une contre-attaque. Le Conseil de l'UE a gelé les avoirs de trois responsables iraniens et de Shahid Kaveh, l'unité cyber des Gardiens de la révolution. Les trois hommes visés ne",
-      "image": "https://www.01net.com/app/uploads/2026/10/frigos-supermarche-rayon-1344x896.jpg",
+      "publishedAt": "2026-12-15T22:02:46.000Z",
+      "summary": "Au deuxième jour du sommet du G20 à Miami, les divergences sur l’intelligence artificielle occupent une place centrale. Donald Trump s’oppose à l’idée d’une régulation mondiale de l’IA, à rebours de plusieurs partenaires qui plaident pour un cadre commun. Quels enjeux économiques et stratégiques derrière ce désaccord ?",
+      "image": "https://s.france24.com/media/display/45be8540-f8cc-11f1-828f-216aed18483f/w:1024/p:16x9/FR-20261215-200407-201116-CS.jpg",
       "category": "IA & Tech",
-      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/frigos-de-supermarches-pirates-l-union-europeenne-contre-attaque-en-sanc-91ea543adf.html"
+      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/au-g20-les-etats-unis-s-opposent-a-une-regulation-mondiale-de-l-intellig-1460184676.html"
     },
     {
-      "title": "Burkina Faso: 28 ans après les faits, le procès de l'affaire Norbert Zongo se déroulera au premier trimestre de 2027",
-      "url": "https://www.rfi.fr/fr/afrique/20261215-burkina-faso-28-ans-apr%C3%A8s-les-faits-le-proc%C3%A8s-de-l-affaire-norbert-zongo-se-d%C3%A9roulera-au-premier-trimestre-de-2027",
-      "source": "RFI",
-      "publishedAt": "2026-12-15T03:56:14.000Z",
-      "summary": "L'annonce a été faite dimanche 13 décembre par les autorités militaires au pouvoir à Ouagadougou à l'occasion du 28e anniversaire de la mort du journaliste d\"investigation, le 13 décembre 1998. Si trois personnes sont renvoyées devant la justice dans ce dossier, le principal accusé, François Compaoré, frère cadet de Bl",
-      "image": "https://s.rfi.fr/media/display/94c182c4-f614-11f1-af36-2733bb4eb9ba/w:1024/p:16x9/AFP-20181213-1BL09D-v4-MidRes-TopshotBurkinaJusticeMediaDemo.jpg",
-      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/burkina-faso-28-ans-apres-les-faits-le-proces-de-l-affaire-norbert-zongo-103d4601c1.html"
-    },
-    {
-      "title": "Ukraine: à Kiev, la promesse de gratuité des transports n'est pas encore tenue",
-      "url": "https://www.rfi.fr/fr/europe/20261215-ukraine-%C3%A0-kiev-la-promesse-de-gratuit%C3%A9-des-transports-n-est-pas-encore-tenue",
-      "source": "RFI",
-      "publishedAt": "2026-12-15T03:54:31.000Z",
-      "summary": "À Kiev et dans une dizaine d'autres régions à travers l'Ukraine, selon un décret présidentiel annoncé il y a quelques jours, un programme de gratuité des transports entre le 15 décembre et le 15 avril devait voir le jour. Une annonce qui a surpris la population au moment où l'Ukraine annonçait également chercher de nou",
-      "image": "https://s.rfi.fr/media/display/4a31cd92-f81a-11f1-a52a-67d163873a02/w:1024/p:16x9/UKRAINE-TRANSPORTS-BUS.jpg",
-      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/ukraine-a-kiev-la-promesse-de-gratuite-des-transports-n-est-pas-encore-t-ce24ee493d.html"
-    },
-    {
-      "title": "Liban: face aux manifestations du Hezbollah, les autorités affichent leur fermeté mais disposent de moyens limités",
-      "url": "https://www.rfi.fr/fr/moyen-orient/20261215-liban-face-aux-manifestations-du-hezbollah-les-autorit%C3%A9s-affichent-leur-fermet%C3%A9-mais-disposent-de-moyens-limit%C3%A9s",
-      "source": "RFI",
-      "publishedAt": "2026-12-15T03:53:52.000Z",
-      "summary": "Au Liban, le mouvement de protestation lancé par le Hezbollah s'est poursuivi avec des fermetures de routes à Beyrouth mais aussi dans l'est et dans le sud du pays, lundi 14 décembre. Des heurts ont également opposé manifestants et forces de l'ordre. Selon le Premier ministre libanais Nawaf Salam, 150 membres des force",
-      "image": "https://s.rfi.fr/media/display/8c3d7c8c-f814-11f1-a010-81092073cb3d/w:1024/p:16x9/2026-12-14T070109Z-390818435-RC2J7PAEROMX-RTRMADP-3-LEBANON-SECURITY-HEZBOLLAH-PROTESTS.jpg",
-      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/liban-face-aux-manifestations-du-hezbollah-les-autorites-affichent-leur--e2897df039.html"
-    },
-    {
-      "title": "Sénégal: le président Bassirou Diomaye Faye fait adopter par décret le budget 2027 rejeté par les députés",
-      "url": "https://www.rfi.fr/fr/afrique/20261215-s%C3%A9n%C3%A9gal-le-pr%C3%A9sident-bassirou-diomaye-faye-fait-adopter-par-d%C3%A9cret-le-budget-2027-rejet%C3%A9-par-les-d%C3%A9put%C3%A9s",
-      "source": "RFI",
-      "publishedAt": "2026-12-15T03:52:55.000Z",
-      "summary": "Après le rejet de la première partie du texte par les députés du Pastef, majoritaires à l'Assemblée, le 18 novembre, le chef de l'État a décidé de passer en force pour promulguer le projet de loi de finance 2027, lundi 14 décembre. Le FMI avait fait de son adoption une condition sine qua non du déblocage de tout nouvea",
-      "image": "https://s.rfi.fr/media/display/ebf1b512-2d7b-11f1-acba-005056bfb2b6/w:1024/p:16x9/AP24350583365478.jpg",
-      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/senegal-le-president-bassirou-diomaye-faye-fait-adopter-par-decret-le-bu-15adc9360c.html"
-    },
-    {
-      "title": "Le Venezuela gracie 1 200 personnes, dont des prisonniers politiques",
-      "url": "https://www.france24.com/fr/am%C3%A9riques/20261215-venezuela-grace-1-200-personnes-prisonniers-politiques-delcy-rodriguez",
+      "title": "Avant Noël, Cuba annonce une grâce présidentielle pour plus de 700 prisonniers",
+      "url": "https://www.france24.com/fr/am%C3%A9riques/20261216-cuba-annonce-grace-presidentielle-700-prisonniers",
       "source": "France 24",
-      "publishedAt": "2026-12-15T02:05:07.000Z",
-      "summary": "Près d'un an après la capture de Nicolas Maduro, la présidente par intérim du Venezuela, Delcy Rodriguez, a annoncé lundi la grâce de 1200 personnes poursuivies ou condamnées pour des actes de violence et de déstabilisation politique.",
-      "image": "https://s.france24.com/media/display/61398e4c-f82b-11f1-8c5f-85715af6f68d/w:1024/p:16x9/AP26335792620583.jpg",
-      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/le-venezuela-gracie-1-200-personnes-dont-des-prisonniers-politiques-ca26cc0aab.html"
+      "publishedAt": "2026-12-16T01:34:33.000Z",
+      "summary": "La Havane a annoncé mardi, à l'occasion des fêtes de Noël, la remise en liberté avant l'expiration de leur peine de 709 condamnés. Cette troisième vague de grâces de l'année intervient sous pression de Washington, qui impose un blocus pétrolier à l'île et ne cache pas vouloir un changement de régime.",
+      "image": "https://s.france24.com/media/display/9642374a-f8f0-11f1-a703-93f4f5b28d02/w:1024/p:16x9/AP26322655954348.jpg",
+      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/avant-noel-cuba-annonce-une-grace-presidentielle-pour-plus-de-700-prison-f5900e640d.html"
     },
     {
-      "title": "Arlo Essential 2K Intérieure : ce pack de deux caméras de surveillance chute à seulement 39,99 €",
-      "url": "https://www.frandroid.com/bons-plans/3364405_arlo-essential-2k-interieure-ce-pack-de-deux-cameras-de-surveillance-chute-a-seulement-3999-e",
-      "source": "Frandroid",
-      "publishedAt": "2026-12-15T07:33:00.000Z",
-      "summary": "Le pack de deux caméras de surveillance Arlo Essential 2K Intérieure est proposé à 39,99 euros au lieu de 179,99 euros chez Auchan. De quoi garder un œil sur votre logement pendant les vacances de Noël.",
-      "image": "https://img.frandroid.com/images.frandroid.com/wp-content/uploads/2026/12/image-199.png?resize=1200,675&key=251e0551",
-      "category": "IA & Tech",
-      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/arlo-essential-2k-interieure-ce-pack-de-deux-cameras-de-surveillance-chu-96bc0705fe.html"
+      "title": "En Saxe-Anhalt, l’AfD met ses premières mesures à l’épreuve du Parlement",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20261216-en-saxe-anhalt-l-afd-met-ses-premi%C3%A8res-mesures-%C3%A0-l-%C3%A9preuve-du-parlement",
+      "source": "France 24",
+      "publishedAt": "2026-12-16T00:22:54.000Z",
+      "summary": "Une semaine après l’arrivée au pouvoir d’Ulrich Siegmund, le Parlement régional de Saxe-Anhalt examine plusieurs mesures portées par l’AfD. Le parti veut notamment engager une sortie des accords encadrant l’audiovisuel public et accélérer les expulsions de migrants tenus de quitter le territoire. L’AfD ne disposant pas",
+      "image": "https://s.france24.com/media/display/246484b8-f8df-11f1-9a04-dda51d11c6f2/w:1024/p:16x9/FR-20261216-000834-001015-CS.jpg",
+      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/en-saxe-anhalt-l-afd-met-ses-premieres-mesures-a-l-epreuve-du-parlement-11e9116456.html"
     },
     {
-      "title": "Pour 2027, le Renault Kangoo s’offrira le look de la Twingo et la technologie de la R5",
-      "url": "https://www.01net.com/actualites/2027-renault-kangoo-offrira-look-twingo-technologie-r5.html",
-      "source": "01net",
-      "publishedAt": "2026-12-15T07:20:31.000Z",
-      "summary": "Lancé en 2021, le Renault Kangoo s’apprête à passer par la case restylage. Présenté au Salon de Bruxelles, l’utilitaire adoptera une bouille plus sympathique pour mieux se démarquer. Des améliorations techniques sont aussi attendues sur la version électrique.",
-      "image": "https://www.01net.com/app/uploads/2026/12/renault-frendzy-1344x896.jpg",
-      "category": "IA & Tech",
-      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/pour-2027-le-renault-kangoo-s-offrira-le-look-de-la-twingo-et-la-technol-8a29561f5c.html"
+      "title": "Hommage à Ginette Kolinka : malgré le refus de la famille, le RN maintient sa présence",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20261216-hommage-%C3%A0-ginette-kolinka-malgr%C3%A9-le-refus-de-la-famille-le-rn-maintient-sa-pr%C3%A9sence",
+      "source": "France 24",
+      "publishedAt": "2026-12-16T00:21:08.000Z",
+      "summary": "Un hommage national sera rendu jeudi 17 décembre aux Invalides à Ginette Kolinka, survivante d’Auschwitz-Birkenau décédée à l’âge de 101 ans. Sa famille s’oppose à la présence de représentants du Rassemblement national, mais le parti a confirmé qu’il serait représenté lors de la cérémonie. Récit de Nicolas Chamontin.",
+      "image": "https://s.france24.com/media/display/eec53b68-f8de-11f1-862f-b345180e84f4/w:1024/p:16x9/FR-20261216-000622-000815-CS.jpg",
+      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/hommage-a-ginette-kolinka-malgre-le-refus-de-la-famille-le-rn-maintient--3d6c7ac157.html"
     },
     {
-      "title": "Microsoft enterre le BIOS historique dans Windows 11 : qui est vraiment concerné ?",
-      "url": "https://www.frandroid.com/marques/3365023_microsoft-enterre-le-bios-historique-dans-windows-11-qui-est-vraiment-concerne",
-      "source": "Frandroid",
-      "publishedAt": "2026-12-15T06:56:47.000Z",
-      "summary": "Dans un avis publié le 12 décembre 2026, Microsoft confirme que les prochaines versions de Windows 11 et de Windows Server ne démarreront plus qu'en UEFI. Les PC et les machines virtuelles encore en Legacy BIOS ne pourront ni les installer ni y passer par une mise à jour.",
-      "image": "https://img.frandroid.com/images.frandroid.com/wp-content/uploads/2022/05/hp-spectre-x360-16-tablet-windows-11.jpg?resize=1200,675&key=13dee5c1",
-      "category": "IA & Tech",
-      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/microsoft-enterre-le-bios-historique-dans-windows-11-qui-est-vraiment-co-244415071f.html"
+      "title": "Harry Potter sur HBO : Pourquoi la magie ne s'arrête jamais ?",
+      "url": "https://www.france24.com/fr/%C3%A9missions/les-cl%C3%A9s-de-l-info/20261215-harry-potter-sur-hbo-pourquoi-la-magie-ne-s-arr%C3%AAte-jamais",
+      "source": "France 24",
+      "publishedAt": "2026-12-15T23:34:57.000Z",
+      "summary": "Lunettes rondes, cicatrice en forme d'éclair et baguette magique… Harry Potter s'apprête à faire son grand retour sur nos écrans. L'avant-première mondiale de la nouvelle série de HBO Max aura lieu ce mercredi à Londres, avant sa diffusion à partir du 25 décembre prochain.",
+      "image": "https://s.france24.com/media/display/8870be56-f8dd-11f1-a859-c96e65c7c051/w:1024/p:16x9/DL00026490-VOD-00064239-CS2340.jpg",
+      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/harry-potter-sur-hbo-pourquoi-la-magie-ne-s-arrete-jamais-00e5a62171.html"
     },
     {
-      "title": "Jouer sur un PC portable de travail ? Ce que change l’Intel Core Ultra X7 dans le MSI Venture 15 [Sponso]",
-      "url": "https://www.frandroid.com/produits-android/ordinateurs/pc-portables/3361979_jouer-sur-un-pc-portable-de-travail-ce-que-change-lintel-core-ultra-x7-dans-le-msi-venture-15",
-      "source": "Frandroid",
-      "publishedAt": "2026-12-15T06:51:00.000Z",
-      "summary": "Le gabarit, l’allure et les performances d’un PC portable dédié à la productivité, mais une puce graphique intégrée qui ne néglige pas le jeu vidéo et l’IA. Le processeur Intel Core Ultra X7 358H assure toute la polyvalence du PC portable MSI Venture 15 AI+ B3M.",
-      "image": "https://img.frandroid.com/images.frandroid.com/wp-content/uploads/2026/12/venture-15-ai-b3m-scenario-photo-6-resultat-1.jpg?resize=1200,675&key=4afe6a95",
-      "category": "IA & Tech",
-      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/jouer-sur-un-pc-portable-de-travail-ce-que-change-l-intel-core-ultra-x7--88ddd3c077.html"
+      "title": "En RD Congo, la mode se mobilise contre Ebola à la Kivu Fashion Week",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20261215-en-rd-congo-la-mode-se-mobilise-contre-ebola-%C3%A0-la-kivu-fashion-week",
+      "source": "France 24",
+      "publishedAt": "2026-12-15T23:14:00.000Z",
+      "summary": "À Goma, dans l’est de la République démocratique du Congo, la 5ᵉ édition de la Kivu Fashion Week a placé la paix, le patrimoine et les racines au cœur de ses défilés. Sur les podiums, plusieurs créateurs ont aussi intégré des messages de sensibilisation à la lutte contre Ebola, dans une région toujours touchée par l’ép",
+      "image": "https://s.france24.com/media/display/9bd7499e-f8db-11f1-aab9-b345180e84f4/w:1024/p:16x9/FR-20261214-215028-215134-CS.jpg",
+      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/en-rd-congo-la-mode-se-mobilise-contre-ebola-a-la-kivu-fashion-week-d7b61b0c5c.html"
     },
     {
-      "title": "Windows 11 : une mise à jour dérègle encore le Gestionnaire des tâches",
-      "url": "https://www.01net.com/actualites/windows-11-une-mise-a-jour-deregle-encore-le-gestionnaire-des-taches.html",
-      "source": "01net",
-      "publishedAt": "2026-12-15T06:47:47.000Z",
-      "summary": "Depuis une mise à jour de novembre, le Gestionnaire des tâches peut afficher un processeur bloqué à sa vitesse minimale, même en pleine charge. Microsoft confirme le bug, sans date de correctif.",
-      "image": "https://www.01net.com/app/uploads/2024/10/Windows-11-Gestionnaire-des-taches-1360x907.jpg",
-      "category": "IA & Tech",
-      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/windows-11-une-mise-a-jour-deregle-encore-le-gestionnaire-des-taches-a76be7804b.html"
+      "title": "Sénégal : Pape Thiaw sort du silence après la finale polémique de la CAN",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20261215-s%C3%A9n%C3%A9gal-pape-thiaw-sort-du-silence-apr%C3%A8s-la-finale-pol%C3%A9mique-de-la-can",
+      "source": "France 24",
+      "publishedAt": "2026-12-15T23:11:38.000Z",
+      "summary": "Pape Thiaw revient sur la finale mouvementée de la dernière Coupe d’Afrique des nations entre le Sénégal et le Maroc. L’ancien sélectionneur des Lions de la Teranga, vainqueurs du tournoi, assume ses choix et dit ne rien regretter malgré les nombreuses polémiques qui ont entouré cette rencontre. Correspondance d'Eliman",
+      "image": "https://s.france24.com/media/display/11cf0142-f8db-11f1-8121-b345180e84f4/w:1024/p:16x9/FR-20261214-225411-225604-CS.jpg",
+      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/senegal-pape-thiaw-sort-du-silence-apres-la-finale-polemique-de-la-can-768d7e309e.html"
+    },
+    {
+      "title": "Côte d’Ivoire : la mobilisation grandit pour mieux lutter contre les féminicides",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20261215-c%C3%B4te-d-ivoire-la-mobilisation-grandit-pour-mieux-lutter-contre-les-f%C3%A9minicides",
+      "source": "France 24",
+      "publishedAt": "2026-12-15T23:09:39.000Z",
+      "summary": "À Yopougon, des organisations féministes ont manifesté pour demander l’adoption d’une loi spécifique contre les féminicides. Au moins 15 femmes ont été tuées cette année en Côte d’Ivoire, selon les chiffres avancés par les organisatrices. Pour évoquer cette mobilisation et les réponses juridiques attendues, Marie-Bénéd",
+      "image": "https://s.france24.com/media/display/af04a1c0-f8da-11f1-a7bc-c96e65c7c051/w:1024/p:16x9/FR-20261214-224854-225411-CS.jpg",
+      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/cote-d-ivoire-la-mobilisation-grandit-pour-mieux-lutter-contre-les-femin-26e1bbb119.html"
+    },
+    {
+      "title": "Israël et l’Union européenne amorcent-ils un rapprochement ?",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20261215-isra%C3%ABl-et-l-union-europ%C3%A9enne-amorcent-ils-un-rapprochement",
+      "source": "France 24",
+      "publishedAt": "2026-12-15T23:05:49.000Z",
+      "summary": "La cheffe de la diplomatie européenne Kaja Kallas est reçue mardi par le nouveau gouvernement israélien, après une période de fortes tensions entre l’Union européenne et la précédente coalition. Gadi Eisenkot s’est engagé à restaurer l’image d’Israël à l’international et à renouer le dialogue avec ses partenaires. Cett",
+      "image": "https://s.france24.com/media/display/4e39be58-f8d9-11f1-820b-dda51d11c6f2/w:1024/p:16x9/FR-20261215-233354-233543-CS.jpg",
+      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/israel-et-l-union-europeenne-amorcent-ils-un-rapprochement-e59839f391.html"
+    },
+    {
+      "title": "REPLAY - Donald Trump clôt le G20 avec une conférence de presse finale",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20261215-replay-donald-trump-cl%C3%B4t-le-g20-avec-une-conf%C3%A9rence-de-presse-finale",
+      "source": "France 24",
+      "publishedAt": "2026-12-15T22:46:08.000Z",
+      "summary": "Donald Trump s’exprime à l’issue du sommet du G20 lors de la conférence de presse de clôture. Le président américain revient sur les principaux dossiers abordés pendant les échanges et présente les conclusions retenues dans la déclaration finale du sommet.",
+      "image": "https://s.france24.com/media/display/98824c1a-f8d8-11f1-8130-dda51d11c6f2/w:1024/p:16x9/FR-20261215-225250-231029-CS-01.jpg",
+      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/replay-donald-trump-clot-le-g20-avec-une-conference-de-presse-finale-f276e62b82.html"
+    },
+    {
+      "title": "Allemagne : le dirigeant de Saxe-Anhalt s'engage à appliquer sa politique anti-immigration",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20261215-allemagne-le-dirigeant-de-saxe-anhalt-s-engage-%C3%A0-appliquer-sa-politique-anti-immigration",
+      "source": "France 24",
+      "publishedAt": "2026-12-15T22:25:06.000Z",
+      "summary": "Le ministre-président de Saxe-Anhalt, ⁠s'exprimant pour la ​première fois mardi devant le parlement régional du Land, s'est engagé à accélérer les expulsions de migrants sans titre de séjour et à encourager les ​départs volontaires. Les précisions de Caroline du Bled, correspondante de France 24 à Berlin.",
+      "image": "https://s.france24.com/media/display/a4afe0c6-f8cc-11f1-9ca0-dda51d11c6f2/w:1024/p:16x9/FR-20261215-190136-190426-CS.jpg",
+      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/allemagne-le-dirigeant-de-saxe-anhalt-s-engage-a-appliquer-sa-politique--ad8867a0ca.html"
+    },
+    {
+      "title": "Face à Poutine, l'Union européenne fait front commun au G20",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20261215-face-%C3%A0-poutine-l-union-europ%C3%A9enne-fait-front-commun-au-g20",
+      "source": "France 24",
+      "publishedAt": "2026-12-15T22:15:36.000Z",
+      "summary": "Vladimir Poutine participe à distance aux échanges du G20, tandis que plusieurs dirigeants européens profitent du sommet pour réaffirmer leur soutien à l’Ukraine et coordonner leur position face à Moscou. Cette unité européenne traduit-elle un durcissement réel de la ligne face au Kremlin ? Analyse avec Tetyana Ogarkov",
+      "image": "https://s.france24.com/media/display/31a96ccc-f8cd-11f1-94f3-216aed18483f/w:1024/p:16x9/FR-20261215-151307-152149-CS.jpg",
+      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/face-a-poutine-l-union-europeenne-fait-front-commun-au-g20-b51323f69e.html"
+    },
+    {
+      "title": "France 24 au Darfour, au cœur d’une région ravagée par la guerre et la famine",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20261215-france-24-au-darfour-au-c%C5%93ur-d-une-r%C3%A9gion-ravag%C3%A9e-par-la-guerre-et-la-famine",
+      "source": "France 24",
+      "publishedAt": "2026-12-15T22:10:01.000Z",
+      "summary": "Au Soudan, les combats continuent de provoquer des déplacements massifs de population, notamment au Darfour. À la guerre s’ajoute une grave crise alimentaire, aggravée par le manque de pluie, la faiblesse des récoltes et l’effondrement des services essentiels. Dans les hôpitaux, les cas de malnutrition se multiplient. ",
+      "image": "https://s.france24.com/media/display/5b4b95c8-f8cd-11f1-bcac-c96e65c7c051/w:1024/p:16x9/FR-20261215-153227-153906-CS.jpg",
+      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/france-24-au-darfour-au-c-ur-d-une-region-ravagee-par-la-guerre-et-la-fa-0effe1119e.html"
     }
   ]
 }
