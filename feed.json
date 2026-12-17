@@ -1,85 +1,174 @@
 {
-  "updatedAt": "2026-12-17T02:37:34.597Z",
+  "updatedAt": "2026-12-17T08:52:05.973Z",
   "items": [
     {
-      "title": "Google paie un milliard de dollars pour solder les poursuites sur l'IA destinée aux jeunes",
-      "url": "https://www.france24.com/fr/%C3%A9co-tech/20261216-google-paie-un-milliard-de-dollars-solder-poursuites-ftc-ia-jeunes-ecoles-eleves",
-      "source": "France 24",
-      "publishedAt": "2026-12-16T23:41:38.000Z",
-      "summary": "Google va solder pour un milliard de dollars les poursuites de l'agence américaine de protection des consommateurs, qui lui reprochait d'avoir intégré par défaut des fonctionnalités d'IA à son moteur de recherche pour les élèves aux États-Unis. Les écoles et les parents auront accès à une version sans \"AI Overviews\" ni",
-      "image": "https://s.france24.com/media/display/9b61a184-b5ca-11f1-9736-1d61c7110e09/w:1024/p:16x9/AP26264428506639.jpg",
+      "title": "Passeports, cartes d’identité et selfies : Booking.com alerte ses utilisateurs après un piratage",
+      "url": "https://www.01net.com/actualites/passeports-cartes-didentite-et-selfies-booking-com-alerte-ses-utilisateurs-apres-un-piratage.html",
+      "source": "01net",
+      "publishedAt": "2026-12-17T08:15:35.000Z",
+      "summary": "Booking.com alerte certains de ses utilisateurs d'un incident de sécurité. Après le piratage de l'un de ses prestataires de vérification d'identité, des passeports, des cartes d'identité et des selfies ont pu être consultés par des tiers.",
+      "image": "https://www.01net.com/app/uploads/2026/10/Booking-1344x896.jpg",
       "category": "IA & Tech",
-      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/google-paie-un-milliard-de-dollars-pour-solder-les-poursuites-sur-l-ia-d-f567a08d93.html"
+      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/passeports-cartes-d-identite-et-selfies-booking-com-alerte-ses-utilisate-6fa73dd6d7.html"
     },
     {
-      "title": "Procès Bolloré: quatre ans de prison avec sursis requis contre le milliardaire pour corruption au Togo",
-      "url": "https://www.rfi.fr/fr/afrique/20261216-proc%C3%A8s-bollor%C3%A9-quatre-ans-de-prison-avec-sursis-requis-contre-le-milliardaire-pour-corruption-au-togo",
+      "title": "Deux IA en face à face vidéo : elles se parlent en direct, et c’est effrayant",
+      "url": "https://www.frandroid.com/marques/nvidia/3368331_deux-ia-en-face-a-face-video-elles-se-parlent-en-direct-et-cest-effrayant",
+      "source": "Frandroid",
+      "publishedAt": "2026-12-17T08:12:53.000Z",
+      "summary": "Laisser deux IA discuter entre elles peut vite tourner au dialogue de sourds. Pourtant, avec Emma et Nora, le face-à-face en appel vidéo atteint un naturel bluffant, entre sourires, hésitations et répliques en temps réel. Une démonstration impressionnante qui relance aussi le débat sur l'illusion de conscience et la co",
+      "image": "https://img.frandroid.com/images.frandroid.com/wp-content/uploads/2026/12/meet-emma-the-first-nuance-ai-persona-0-15-screenshot.jpg?resize=1200,675&key=00ec6751",
+      "category": "IA & Tech",
+      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/deux-ia-en-face-a-face-video-elles-se-parlent-en-direct-et-c-est-effraya-bdcaa75fbe.html"
+    },
+    {
+      "title": "Interdiction des réseaux sociaux aux mineurs : le gouvernement repart à l’attaque et vise une application avant la présidentielle",
+      "url": "https://www.frandroid.com/culture-tech/politique/3368299_interdiction-des-reseaux-sociaux-aux-mineurs-le-gouvernement-repart-a-lattaque-et-vise-une-application-avant-la-presidentielle",
+      "source": "Frandroid",
+      "publishedAt": "2026-12-17T07:52:40.000Z",
+      "summary": "Ayant obtenu le feu vert de la Commission européenne il y a peu, le texte pourrait être un des derniers grands marqueurs du second mandat d’Emmanuel Macron avec une entrée en vigueur juste avant la présidentielle.",
+      "image": "https://img.frandroid.com/images.frandroid.com/wp-content/uploads/2024/02/samsung-galaxy-s24-plus-11-reseaux-sociaux-instagram-tiktok-x-snapchat-twitter-scaled.jpg?resize=1200,675&key=50686857",
+      "category": "IA & Tech",
+      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/interdiction-des-reseaux-sociaux-aux-mineurs-le-gouvernement-repart-a-l--f967e6840d.html"
+    },
+    {
+      "title": "Gmail et Drive : Google impose des limites à ses concurrents, juste quand Claude arrive sur son terrain",
+      "url": "https://www.frandroid.com/marques/3368313_gmail-et-drive-google-impose-des-limites-a-ses-concurrents-juste-quand-claude-arrive-sur-son-terrain",
+      "source": "Frandroid",
+      "publishedAt": "2026-12-17T07:52:30.000Z",
+      "summary": "À partir du 1er février 2027, les agents IA tiers devront passer par les serveurs MCP de Google pour accéder à Gmail et Drive. Ils ne pourront plus garder plus de 30 jours ce qu'ils apprennent de vos e-mails et de vos fichiers.",
+      "image": "https://img.frandroid.com/images.frandroid.com/wp-content/uploads/2026/12/google-chrome-mot-de-passe.jpg?resize=1200,675&key=5ffe588c",
+      "category": "IA & Tech",
+      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/gmail-et-drive-google-impose-des-limites-a-ses-concurrents-juste-quand-c-07269c960b.html"
+    },
+    {
+      "title": "Mexique: condamnation d'un ancien gouverneur pour la torture de la journaliste Lydia Cacho",
+      "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261217-mexique-condamnation-d-un-ancien-gouverneur-pour-la-torture-de-la-journaliste-lydia-cacho",
       "source": "RFI",
-      "publishedAt": "2026-12-16T23:46:21.000Z",
-      "summary": "Le Parquet national financier (PNF) a dressé son réquisitoire au procès pour corruption de l'homme d'affaires breton et de deux de ses ex-collaborateurs devant le tribunal correctionnel de Paris dans l'affaire dite des « ports africains », mercredi 16 décembre : quatre ans de prison avec sursis et cinq ans d'interdicti",
-      "image": "https://s.rfi.fr/media/display/6439fd88-f2a5-11f1-866a-dbc46eed09f8/w:1024/p:16x9/AFP-20261207-D9QM6YY-v3-HighRes-FranceJusticeTrialPoliticsTransportCorruptionMe.jpg",
-      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/proces-bollore-quatre-ans-de-prison-avec-sursis-requis-contre-le-milliar-145b0d7796.html"
+      "publishedAt": "2026-12-17T07:48:24.000Z",
+      "summary": "Au Mexique, c'est une victoire historique pour la liberté de la presse. La journaliste Lydia Cacho, arrêtée et torturée il y a plus de vingt ans après avoir publié une enquête sur un réseau criminel d'abus sexuels, vient d'obtenir justice. L'ancien gouverneur qui avait ordonné son arrestation à l'époque a été condamné ",
+      "image": "https://s.rfi.fr/media/display/41c16040-66fe-11eb-95c9-005056bff430/w:1024/p:16x9/000_Mvd34455.jpg",
+      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/mexique-condamnation-d-un-ancien-gouverneur-pour-la-torture-de-la-journa-9009d582c2.html"
     },
     {
-      "title": "Les dessous de l'accord commercial «historique» signé entre l'Union européenne et l'Inde",
-      "url": "https://www.rfi.fr/fr/europe/20261216-les-dessous-de-l-accord-commercial-historique-sign%C3%A9-entre-l-union-europ%C3%A9enne-et-l-inde",
+      "title": "Hommage à G. Kolinka : l'un des petits-fils ne participera pas à la cérémonie",
+      "url": "https://www.france24.com/fr/france/20261217-emmanuel-macron-pr%C3%A9side-la-c%C3%A9r%C3%A9monie-d-hommage-%C3%A0-ginette-kolinka-en-pr%C3%A9sence-du-rn",
+      "source": "France 24",
+      "publishedAt": "2026-12-17T07:32:07.000Z",
+      "summary": "Roman, un des petits-fils de Ginette Kolinka, n'ira pas à l'hommage national jeudi à cause du RN, estimant qu'on lui \"volait cet hommage\", a-t-il annoncé jeudi matin sur France Inter.",
+      "image": "https://s.france24.com/media/display/440c65d4-f866-11f1-874c-81092073cb3d/w:1024/p:16x9/AFP-20261215-widak-proteste261212-npozH-v1-HighRes-ProtestersRallyAgainstCnewsB.jpg",
+      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/hommage-a-g-kolinka-l-un-des-petits-fils-ne-participera-pas-a-la-ceremon-fb01a942aa.html"
+    },
+    {
+      "title": "Cisjordanie occupée: le gouvernement Eisenkot valide de nouveaux logements dans 39 colonies",
+      "url": "https://www.rfi.fr/fr/moyen-orient/20261217-cisjordanie-occup%C3%A9e-le-gouvernement-eisenkot-valide-de-nouveaux-logements-dans-39-colonies",
       "source": "RFI",
-      "publishedAt": "2026-12-16T22:28:47.000Z",
-      "summary": "À l'occasion de la venue à Bruxelles, mercredi 16 décembre, du Premier ministre Narendra Modi pour un dîner officiel avec les Vingt-Sept, prévu dans la soirée à l'issue de la cérémonie de signature, l'Inde et l'Union européenne ont signé un accord commercial présenté comme « historique », une zone de libre-échange pour",
-      "image": "https://s.rfi.fr/media/display/2edd0942-f998-11f1-9c83-c96e65c7c051/w:1024/p:16x9/2026-12-16T195815Z-879884024-RC249PA5UOAL-RTRMADP-3-EU-INDIA-TRADE.jpg",
-      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/les-dessous-de-l-accord-commercial-historique-signe-entre-l-union-europe-ddb1a00f6e.html"
+      "publishedAt": "2026-12-17T06:57:45.000Z",
+      "summary": "En Israël, premier feu vert du nouveau gouvernement de Gadi Eisenkot à la colonisation en Cisjordanie. Une commission du ministère de la Défense a approuvé, mercredi 16 décembre, l'avancement de projets de construction de plus de 3 000 logements dans 19 colonies. Une décision qui interroge sur le cap diplomatique de la",
+      "image": "https://s.rfi.fr/media/display/f30be5b2-0f52-11f1-b83f-005056bfb2b6/w:1024/p:16x9/000-84669AK.jpg",
+      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/cisjordanie-occupee-le-gouvernement-eisenkot-valide-de-nouveaux-logement-437ae998ee.html"
     },
     {
-      "title": "L'Espagnol Pablo Hernandez de Cos officiellement nommé à la tête de la BCE",
-      "url": "https://www.france24.com/fr/%C3%A9co-tech/20261216-l-espagnol-pablo-hernandez-de-cos-officiellement-nomm%C3%A9-%C3%A0-la-t%C3%AAte-de-la-bce",
-      "source": "France 24",
-      "publishedAt": "2026-12-16T22:15:45.000Z",
-      "summary": "Les dirigeants européens réunis en sommet lundi ont formellement nommé l'économiste espagnol Pablo Hernandez de Cos à la présidence de la Banque centrale européenne en remplacement de Christine Lagarde. Ils ont aussi approuvé l'entrée au directoire de la BCE de la Française Laurence Boone et de l'Allemand Markus Brunne",
-      "image": "https://s.france24.com/media/display/00d4defe-f87f-11f1-84db-8fdb87d646c5/w:1024/p:16x9/52456df1d4a549e55c08a4c39c0528a2e5aff2b7.jpg",
-      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/l-espagnol-pablo-hernandez-de-cos-officiellement-nomme-a-la-tete-de-la-b-fdc97e97b4.html"
+      "title": "Google paie 1 milliard de dollars pour avoir ouvert Gemini aux enfants sans accord parental",
+      "url": "https://www.frandroid.com/marques/3368275_google-paie-1-milliard-de-dollars-pour-avoir-ouvert-gemini-aux-enfants-sans-accord-parental",
+      "source": "Frandroid",
+      "publishedAt": "2026-12-17T06:55:47.000Z",
+      "summary": "Google va verser 1 milliard de dollars, environ 935 millions d'euros, pour solder les accusations de la FTC sur l'ouverture de Gemini aux enfants de moins de 13 ans sans l'accord de leurs parents. C'est un record pour la loi américaine qui protège les données des enfants et plus du double des 400 millions de dollars pa",
+      "image": "https://img.frandroid.com/images.frandroid.com/wp-content/uploads/2026/12/google-amende.jpg?resize=1200,675&key=f1c2bee8",
+      "category": "IA & Tech",
+      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/google-paie-1-milliard-de-dollars-pour-avoir-ouvert-gemini-aux-enfants-s-e706dcc651.html"
     },
     {
-      "title": "L'Espagnol Pablo Hernandez de Cos officiellement nommé à la présidence de la BCE",
-      "url": "https://www.rfi.fr/fr/europe/20261216-l-espagnol-pablo-hernandez-de-cos-officiellement-nomm%C3%A9-%C3%A0-la-pr%C3%A9sidence-de-la-bce",
+      "title": "Présidentielle 2027: qui pour tourner la page Macron?",
+      "url": "https://www.rfi.fr/fr/france/20261217-pr%C3%A9sidentielle-2027-qui-pour-tourner-la-page-macron",
       "source": "RFI",
-      "publishedAt": "2026-12-16T21:58:27.000Z",
-      "summary": "Les dirigeants européens ont formellement nommé, mercredi 16 décembre, l'économiste espagnol Pablo Hernandez de Cos à la présidence de la Banque centrale européenne (BCE), où il remplacera en février 2027 la Française Christine Lagarde, a indiqué un communiqué officiel.",
-      "image": "https://s.rfi.fr/media/display/98c441ba-f99b-11f1-8eca-93f4f5b28d02/w:1024/p:16x9/2026-12-07T133407Z-1789145894-RC213PAE2UNJ-RTRMADP-3-ECB-PRESIDENT-HEARING.jpg",
-      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/l-espagnol-pablo-hernandez-de-cos-officiellement-nomme-a-la-presidence-d-9c0377f269.html"
+      "publishedAt": "2026-12-17T06:41:26.000Z",
+      "summary": "Qui va succéder à Emmanuel Macron à l’Élysée ? Les candidats sont nombreux alors que la campagne est encore dans son tour de chauffe. Mais les sondages ont déjà désigné des favoris : Marine Le Pen et Jean-Luc Mélenchon, les représentants des « extrêmes », du Rassemblement national et de la France insoumise, avec un tru",
+      "image": "https://s.rfi.fr/media/display/090f1360-cb2e-11f1-84f4-4dd8ac2cf3bf/w:1024/p:16x9/FRANCE-MACRON-ALLOCUTION-ELYSEE.jpg",
+      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/presidentielle-2027-qui-pour-tourner-la-page-macron-55aab1b564.html"
     },
     {
-      "title": "CAN 2028, CAN féminine : Abdelmadjid Tebboune annonce que l'Algérie ne se portera pas candidate",
-      "url": "https://www.france24.com/fr/sports/20261216-can-2028-can-f%C3%A9minine-abdelmadjid-tebboune-annonce-que-l-alg%C3%A9rie-ne-se-portera-pas-candidate",
+      "title": "En direct : la Russie affirme avoir frappé un navire transportant une cargaison militaire en mer Noire",
+      "url": "https://www.france24.com/fr/europe/20261217-en-direct-la-russie-affirme-avoir-frapp%C3%A9-un-navire-transportant-une-cargaison-militaire-en-mer-noire",
       "source": "France 24",
-      "publishedAt": "2026-12-16T21:44:11.000Z",
-      "summary": "Dans une conférence de presse, le président algérien, Abdelmadjid Tebboune, a assuré, mercredi, que son pays ne se porterait pas candidat à l'édition 2028 de la CAN et de la prochaine CAN féminine. Alger avait déjà retiré sa candidature pour la CAN 2025 et renoncé à se porter candidat pour 2027.",
-      "image": "https://s.france24.com/media/display/347be7a2-f997-11f1-9371-93f4f5b28d02/w:1024/p:16x9/AP24193605585431.jpg",
-      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/can-2028-can-feminine-abdelmadjid-tebboune-annonce-que-l-algerie-ne-se-p-1ff318d1ed.html"
+      "publishedAt": "2026-12-17T06:32:53.000Z",
+      "summary": "Le ministère russe de la Défense a déclaré jeudi avoir frappé un navire transportant une cargaison militaire sur la mer Noire. Il a également indiqué que ses forces avaient visé deux ponts dans la ville ukrainienne de Zaporijjia. Suivez les derniers événements sur la situation en Ukraine sur notre direct.",
+      "image": "https://s.france24.com/media/display/7c128aa6-f9e4-11f1-8272-93f4f5b28d02/w:1024/p:16x9/AFP-20261215-E2JU263-v2-HighRes-TopshotUkraineRussiaConflictWar.jpg",
+      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/en-direct-la-russie-affirme-avoir-frappe-un-navire-transportant-une-carg-aa0a160a8e.html"
     },
     {
-      "title": "Procès de Vincent Bolloré : quatre ans de prison avec sursis requis pour corruption au Togo",
-      "url": "https://www.france24.com/fr/france/20261216-proc%C3%A8s-de-vincent-bollor%C3%A9-quatre-ans-de-prison-avec-sursis-requis-pour-corruption-au-togo",
-      "source": "France 24",
-      "publishedAt": "2026-12-16T21:19:45.000Z",
-      "summary": "Le parquet national financier a requis, mecredi, quatre ans de prison avec sursis contre Vincent Bolloré, l'accusant d'avoir pris en charge des frais de conseils en communication politique fournis au président togolais Faure Gnassingbé en 2010 en échange de concessions portuaires. Les procureurs ont également demandé c",
-      "image": "https://s.france24.com/media/display/017f4c2a-f985-11f1-8e18-93f4f5b28d02/w:1024/p:16x9/AFP-20261216-E2NY7ZQ-v4-HighRes-FranceTogoJusticeTrial.jpg",
-      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/proces-de-vincent-bollore-quatre-ans-de-prison-avec-sursis-requis-pour-c-b07bba4270.html"
+      "title": "TVA sur Canal+ : le gouvernement passe en force, vos abonnements vont augmenter",
+      "url": "https://www.frandroid.com/services/3368273_tva-sur-canal-le-gouvernement-passe-en-force-vos-abonnements-vont-augmenter",
+      "source": "Frandroid",
+      "publishedAt": "2026-12-17T06:25:12.000Z",
+      "summary": "Dans le projet de budget 2027, la hausse de la TVA sur les abonnements de télévision payante a été réintroduite malgré le refus des députés, des sénateurs et de Canal+. Elle devrait bel et bien s'appliquer, et le diffuseur prévient : cela aura une répercussion sur le prix des abonnements.",
+      "image": "https://img.frandroid.com/images.frandroid.com/wp-content/uploads/2026/12/hausse-canal.png?resize=1200,675&key=4b92c455",
+      "category": "IA & Tech",
+      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/tva-sur-canal-le-gouvernement-passe-en-force-vos-abonnements-vont-augmen-c6b6190069.html"
     },
     {
-      "title": "🔴 Marine Le Pen sera fixée sur son pourvoi en cassation avant le premier tour de la présidentielle",
-      "url": "https://www.france24.com/fr/france/20261215-affaire-des-assistants-parlementaires-du-fn-d%C3%A9cision-de-la-cour-de-cassation-en-fin-d-apr%C3%A8s-midi",
-      "source": "France 24",
-      "publishedAt": "2026-12-16T20:40:07.000Z",
-      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/marine-le-pen-sera-fixee-sur-son-pourvoi-en-cassation-avant-le-premier-t-e7e381bfa7.html"
-    },
-    {
-      "title": "France: la QPC de Marine Le Pen rejetée, la candidate verra son pourvoi en cassation examiné le 4 mars 2027",
-      "url": "https://www.rfi.fr/fr/france/20261216-france-la-cour-de-cassation-rejette-la-qpc-de-marine-le-pen-audience-au-fond-le-4-mars",
+      "title": "L'Égypte se prépare-t-elle à former des Palestiniens pour assurer la sécurité à Gaza?",
+      "url": "https://www.rfi.fr/fr/moyen-orient/20261217-l-%C3%A9gypte-se-pr%C3%A9pare-t-elle-%C3%A0-former-des-palestiniens-pour-assurer-la-s%C3%A9curit%C3%A9-%C3%A0-gaza",
       "source": "RFI",
-      "publishedAt": "2026-12-16T20:38:33.000Z",
-      "summary": "La Cour de cassation a refusé, mercredi 16 décembre 2026, de transmettre au Conseil constitutionnel une question prioritaire de constitutionnalité (QPC) que lui avait soumise Marine Le Pen. C'est un revers pour la candidate d'extrême droite à la présidentielle, mais il ne remet toutefois pas en cause son pourvoi princi",
-      "image": "https://s.rfi.fr/media/display/cda20f42-e52e-11f1-b2d1-6b451f569414/w:1024/p:16x9/AP26324376917186.jpg",
-      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/france-la-qpc-de-marine-le-pen-rejetee-la-candidate-verra-son-pourvoi-en-b398ba2b6b.html"
+      "publishedAt": "2026-12-17T06:24:24.000Z",
+      "summary": "C'est l'une des mesures contenues dans le plan Trump pour Gaza : la formation en Égypte de plusieurs milliers de Gazaouis amenés à constituer la prochaine force de police de l'enclave palestinienne. Un dispositif dont le lancement était annoncé comme imminent, mais qui fait l'objet de déclarations contradictoires en Is",
+      "image": "https://s.rfi.fr/media/display/ea75ab5a-f9de-11f1-a356-dda51d11c6f2/w:1024/p:16x9/AP26344382293066.jpg",
+      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/l-egypte-se-prepare-t-elle-a-former-des-palestiniens-pour-assurer-la-sec-feb64fe01f.html"
+    },
+    {
+      "title": "États-Unis: Donald Trump met son veto à une loi pour la transparence dans l'affaire Epstein",
+      "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261217-%C3%A9tats-unis-donald-trump-met-son-veto-%C3%A0-une-loi-pour-la-transparence-dans-l-affaire-epstein",
+      "source": "RFI",
+      "publishedAt": "2026-12-17T06:10:42.000Z",
+      "summary": "Le président américain Donald Trump a posé son veto mercredi à une loi visant à contraindre le ministère américain de la Justice à plus de transparence dans l'affaire Epstein et à divulguer davantage de documents, une poignée de minutes avant minuit et l'heure butoir de promulgation.",
+      "image": "https://s.rfi.fr/media/display/271cdc94-f9e0-11f1-8e0a-dda51d11c6f2/w:1024/p:16x9/AP26350007912903.jpg",
+      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/etats-unis-donald-trump-met-son-veto-a-une-loi-pour-la-transparence-dans-0da2e2d2e8.html"
+    },
+    {
+      "title": "Trump met son veto à une loi exigeant la publication de documents liés à Epstein",
+      "url": "https://www.france24.com/fr/am%C3%A9riques/20261217-trump-met-son-veto-%C3%A0-une-loi-sur-la-transparence-de-documents-li%C3%A9s-%C3%A0-epstein",
+      "source": "France 24",
+      "publishedAt": "2026-12-17T05:58:59.000Z",
+      "summary": "Le président américain a bloqué mercredi une loi visant à contraindre le ministère américain de la Justice à plus de transparence dans l'affaire Epstein et à divulguer davantage de documents, une poignée de minutes avant la date butoir de promulgation à minuit.",
+      "image": "https://s.france24.com/media/display/37b90894-f8c2-11f1-bac6-93f4f5b28d02/w:1024/p:16x9/AP26349719035428.jpg",
+      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/trump-met-son-veto-a-une-loi-exigeant-la-publication-de-documents-lies-a-6d6499e854.html"
+    },
+    {
+      "title": "ONU: avant son départ, Antonio Guterres se dit «profondément préoccupé» par l'état du monde",
+      "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261217-onu-avant-son-d%C3%A9part-antonio-guterres-se-dit-profond%C3%A9ment-pr%C3%A9occup%C3%A9-par-l-%C3%A9tat-du-monde",
+      "source": "RFI",
+      "publishedAt": "2026-12-17T03:46:51.000Z",
+      "summary": "Lors de sa dernière prise de parole publique programmée à l'ONU, mercredi 16 décembre, Antonio Guterres a affirmé quitter ses fonctions de secrétaire général « profondément préoccupé par l'état » du monde. Malgré les critiques répétées contre l'impuissance des Nations unies, le Portugais continue de croire que l'organi",
+      "image": "https://s.rfi.fr/media/display/3be6c742-f991-11f1-a894-c96e65c7c051/w:1024/p:16x9/2026-12-16T174635Z-1521227410-RC249PA6DXBA-RTRMADP-3-UN-SECRETARYGENERAL.jpg",
+      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/onu-avant-son-depart-antonio-guterres-se-dit-profondement-preoccupe-par--c8fae3ff5f.html"
+    },
+    {
+      "title": "Bolivie: l'état d'exception instauré pour empêcher les blocages routiers arrive à son terme",
+      "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261217-bolivie-l-%C3%A9tat-d-exception-instaur%C3%A9-pour-emp%C3%AAcher-les-blocages-routiers-arrive-%C3%A0-son-terme",
+      "source": "RFI",
+      "publishedAt": "2026-12-17T03:46:15.000Z",
+      "summary": "Cent quatre-vingts jours après son instauration pour mettre fin à un mouvement social contre le coût de la vie, l'état d'exception décrété au mois de juin dernier en Bolivie s'achève ce jeudi 17 décembre. La mesure visait notamment à pouvoir déployer l'armée pour démanteler les barrages qui bloquaient les principaux ax",
+      "image": "https://s.rfi.fr/media/display/7c5cd594-f9a7-11f1-a393-c96e65c7c051/w:1024/p:16x9/AP26171756260532.jpg",
+      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/bolivie-l-etat-d-exception-instaure-pour-empecher-les-blocages-routiers--3b56bd33bf.html"
+    },
+    {
+      "title": "Côte d'Ivoire: le gouvernement révèle les contours de la nouvelle architecture électorale",
+      "url": "https://www.rfi.fr/fr/afrique/20261217-c%C3%B4te-d-ivoire-le-gouvernement-r%C3%A9v%C3%A8le-les-contours-de-la-nouvelle-architecture-%C3%A9lectoralectua",
+      "source": "RFI",
+      "publishedAt": "2026-12-17T03:45:02.000Z",
+      "summary": "Présentée en conseil des ministres mercredi 16 décembre, elle associera le ministère de l'Intérieur, qui aura en charge la préparation, l’organisation technique et la sécurisation des élections, et une commission nationale de recensement des votes, qui aura pour mission d'en compiler et proclamer les résultats. Ces deu",
+      "image": "https://s.rfi.fr/media/display/905b419a-e2a9-11f0-bf84-005056a90284/w:1024/p:16x9/000-79ZR7CQ.jpg",
+      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/cote-d-ivoire-le-gouvernement-revele-les-contours-de-la-nouvelle-archite-77cc864e2d.html"
+    },
+    {
+      "title": "Madagascar: plusieurs institutions publiques et financières visées par une vague de cyberattaques",
+      "url": "https://www.rfi.fr/fr/afrique/20261217-madagascar-plusieurs-institutions-publiques-et-financi%C3%A8res-vis%C3%A9es-par-une-vague-de-cyberattaques",
+      "source": "RFI",
+      "publishedAt": "2026-12-17T03:44:46.000Z",
+      "summary": "Si la Banque centrale malgache, qui a révélé l'information lundi 14 décembre, ne précise ni les cibles, ni l'identité des auteurs de ces actes, le ministère de l'Économie et des Finances a annoncé avoir été touché. Plusieurs structures ont, de leur côté, préféré suspendre leurs services numériques par précaution.",
+      "image": "https://s.rfi.fr/media/display/05521274-e57b-11ec-808b-005056bfb2b6/w:1024/p:16x9/source-ga6dfb2f5e_1920.jpg",
+      "category": "IA & Tech",
+      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/madagascar-plusieurs-institutions-publiques-et-financieres-visees-par-un-e0a8da99a7.html"
     }
   ]
 }
