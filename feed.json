@@ -1,174 +1,154 @@
 {
-  "updatedAt": "2026-12-18T15:30:02.309Z",
+  "updatedAt": "2026-12-18T23:21:08.432Z",
   "items": [
     {
-      "title": "Voitures électriques : un record historique dans le monde, la France en haut de l’affiche",
-      "url": "https://www.01net.com/actualites/voitures-electriques-record-historique-monde-france-en-tete.html",
-      "source": "01net",
-      "publishedAt": "2026-12-18T15:28:43.000Z",
-      "summary": "Les voitures électriques ne se sont jamais aussi bien vendues. En novembre, il s’est en effet écoulé 2,26 millions de modèles à batterie dans le monde, ce qui représente une hausse significative des ventes par rapport à la même période l’année dernière.",
-      "image": "https://www.01net.com/app/uploads/2026/06/renault-5-1344x896.jpg",
+      "title": "Ce chargeur Anker 70 W peut recharger 3 appareils en même temps et coûte moins de 30 €",
+      "url": "https://www.frandroid.com/bons-plans/3371719_ce-chargeur-anker-70-w-peut-recharger-3-appareils-en-meme-temps-et-coute-moins-de-30-e",
+      "source": "Frandroid",
+      "publishedAt": "2026-12-18T19:02:00.000Z",
+      "summary": "Compact, doté de plusieurs ports et capable de délivrer une bonne puissance de charge, l'Anker Nano de 70 W peut considérablement simplifier les recharges au quotidien. En plus, il n'est pas trop cher : Amazon le propose à 29,99 euros au lieu de 49,99 euros.",
+      "image": "https://img.frandroid.com/images.frandroid.com/wp-content/uploads/2026/12/anker-chargeur-70w.jpg?resize=1200,675&key=e6a64551",
       "category": "IA & Tech",
-      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/voitures-electriques-un-record-historique-dans-le-monde-la-france-en-hau-5e64f4fb5e.html"
+      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/ce-chargeur-anker-70-w-peut-recharger-3-appareils-en-meme-temps-et-coute-2dbf110344.html"
     },
     {
-      "title": "Intelligence artificielle : ce pari fou de lire dans nos pensées",
-      "url": "https://www.france24.com/fr/%C3%A9missions/tech-24/20261218-intelligence-artificielle-ce-pari-fou-de-lire-dans-nos-pens%C3%A9es",
+      "title": "Le LG 65MRGB86B6, TV 65 pouces Mini RGB qui monte à 144 Hz en jeu, perd 200 € chez Boulanger",
+      "url": "https://www.frandroid.com/bons-plans/3371351_le-lg-65mrgb86b6-tv-65-pouces-mini-rgb-qui-monte-a-144-hz-en-jeu-perd-200-e-chez-boulanger",
+      "source": "Frandroid",
+      "publishedAt": "2026-12-18T18:17:00.000Z",
+      "summary": "Technologie Mini RGB evo, grande diagonale, taux de rafraîchissement pouvant atteindre 144 Hz... Le TV LG 65MRGB86B6 a de sérieux arguments pour séduire aussi bien les amateurs de cinéma que les gamers. Actuellement, Boulanger affiche ce modèle à 999 euros au lieu de 1 199 euros.",
+      "image": "https://img.frandroid.com/images.frandroid.com/wp-content/uploads/2026/09/lg-65mrgb88b.jpg?resize=1200,675&key=0178848f",
+      "category": "IA & Tech",
+      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/le-lg-65mrgb86b6-tv-65-pouces-mini-rgb-qui-monte-a-144-hz-en-jeu-perd-20-c63abc173d.html"
+    },
+    {
+      "title": "Nazisme et colonialisme, à Berlin, une exposition explore les diverses formes du mal",
+      "url": "https://www.rfi.fr/fr/podcasts/reportage-culture/20261218-xxx-nazisme-et-colonialisme-%C3%A0-berlin-une-exposition-explore-les-diverses-formes-du-mal",
+      "source": "RFI",
+      "publishedAt": "2026-12-18T23:17:20.000Z",
+      "summary": "Peut-on comparer les crimes du régime nazi à ceux des puissances coloniales jusqu'à l'indépendance ? Quelles stratégies, modes d'action et théories soutenaient ces périodes en partie concomitantes ? L'Holocauste reste-t-il un événement historique singulier ? Autant de questions complexes et polémiques auxquelles une ex",
+      "image": "https://s.rfi.fr/media/display/c0bb9cca-faec-11f1-81c2-93f4f5b28d02/w:1024/p:16x9/17-Postkarte-Askari-und-deutsche-Reichsflagge-ca-1910-c-DHM.jpg",
+      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/nazisme-et-colonialisme-a-berlin-une-exposition-explore-les-diverses-for-e5438cccb0.html"
+    },
+    {
+      "title": "France : des lycéens envoyés en volontariat dans l'armée israélienne",
+      "url": "https://www.rfi.fr/fr/france/20261218-france-des-lyc%C3%A9ens-envoy%C3%A9s-en-volontariat-dans-l-arm%C3%A9e-isra%C3%A9lienne",
+      "source": "RFI",
+      "publishedAt": "2026-12-18T23:04:35.000Z",
+      "summary": "Selon une enquête du média Disclose, plus de 150 lycéens français ont passé une journée de volontariat sur une base militaire israélienne lors de séjours scolaires organisés par l'Agence juive : préparation de colis, réparation de pièces d'armement, initiation au maniement des armes. Le ministère de l'Éducation nationa",
+      "image": "https://s.rfi.fr/media/display/29f3e1f0-2133-11f1-8c1f-005056a97e36/w:1024/p:16x9/2026-03-16T092218Z-253693632-RC2K5KAOPGK0-RTRMADP-3-IRAN-CRISIS-ISRAEL-LEBANON.jpg",
+      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/france-des-lyceens-envoyes-en-volontariat-dans-l-armee-israelienne-503c6488b2.html"
+    },
+    {
+      "title": "Gaza : Gadi Eisenkot exclut un retrait israélien «dans un avenir proche»",
+      "url": "https://www.rfi.fr/fr/moyen-orient/20261218-gaza-gadi-eisenkot-exclut-un-retrait-isra%C3%A9lien-dans-un-avenir-proche",
+      "source": "RFI",
+      "publishedAt": "2026-12-18T22:51:01.000Z",
+      "summary": "Une semaine après son arrivée à la tête du gouvernement israélien, Gadi Eisenkot a affirmé vendredi 18 décembre que l'armée resterait longtemps dans la bande de Gaza, faute d'avoir atteint son objectif de démanteler le Hamas. Le nouveau Premier ministre entend pourtant approfondir les discussions autour du plan de paix",
+      "image": "https://s.rfi.fr/media/display/b44f2d3c-fb30-11f1-ad67-216aed18483f/w:1024/p:16x9/2026-12-14T151633Z-2091036368-RC2Q7PAH428O-RTRMADP-3-ISRAEL-POLITICS.jpg",
+      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/gaza-gadi-eisenkot-exclut-un-retrait-israelien-dans-un-avenir-proche-c0f96be47f.html"
+    },
+    {
+      "title": "Affaire Epstein : les victimes peuvent désormais poursuivre le ministère de la Justice",
+      "url": "https://www.france24.com/fr/am%C3%A9riques/20261218-affaire-epstein-victimes-peuvent-d%C3%A9sormais-poursuivre-minist%C3%A8re-justice-%C3%A9tats-unis",
       "source": "France 24",
-      "publishedAt": "2026-12-18T15:17:41.000Z",
-      "summary": "L'équipe du neuroscientifique français Jean-Rémi King – un chercheur au CNRS détaché chez Meta – est parvenue à reconstituer des images animées, des sons et le sens de dialogues à partir de l'activité cérébrale de volontaires regardant des films dans un appareil d'IRM fonctionnelle. Baptisée Universal Brain Model, cett",
-      "image": "https://s.france24.com/media/display/d68072ac-faf0-11f1-91bd-c96e65c7c051/w:1024/p:16x9/Capture-d-e%CC%81cran-2026-12-18-a%CC%80-15-37-47.png",
-      "category": "IA & Tech",
-      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/intelligence-artificielle-ce-pari-fou-de-lire-dans-nos-pensees-c2ae6c969e.html"
+      "publishedAt": "2026-12-18T21:23:30.000Z",
+      "summary": "La loi sur la transparence adoptée jeudi par le Congrès américain permet aux victimes de Jeffrey Epstein de poursuivre le ministère de la Justice en cas d'entrave à la publication du dossier d'enquête. Deux plaintes ont d'ores et déjà été déposées vendredi contre le ministère et le ministre de la Justice en personne, T",
+      "image": "https://s.france24.com/media/display/caf4bb38-faef-11f1-981f-93f4f5b28d02/w:1024/p:16x9/AFP-20261217-E2UQ7YU-v1-HighRes-776608724.jpg",
+      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/affaire-epstein-les-victimes-peuvent-desormais-poursuivre-le-ministere-d-0791aa4ea7.html"
     },
     {
-      "title": "Des utilisateurs de Facebook accusés de crimes graves : l’IA fait encore n’importe quoi",
-      "url": "https://www.01net.com/actualites/des-utilisateurs-de-facebook-accuses-de-crimes-graves-lia-fait-encore-nimporte-quoi.html",
-      "source": "01net",
-      "publishedAt": "2026-12-18T15:05:14.000Z",
-      "summary": "Les témoignages se multiplient en ligne : des utilisateurs de Facebook se sont retrouvés avec un compte banni pour des faits impliquant des mineurs. Les personnes concernées ne parviennent pas à contacter Meta pour contester ces accusations particulièrement graves. L’intelligence artificielle est quant à elle pointée d",
-      "image": "https://www.01net.com/app/uploads/2025/06/facebook-linkedin-pubs-1344x896.jpg",
-      "category": "IA & Tech",
-      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/des-utilisateurs-de-facebook-accuses-de-crimes-graves-l-ia-fait-encore-n-9e1eb1dd8d.html"
+      "title": "France: le budget 2027 définitivement adopté au terme d'un long marathon",
+      "url": "https://www.rfi.fr/fr/france/20261218-france-le-budget-2027-d%C3%A9finitivement-adopt%C3%A9-au-terme-d-un-long-marathon",
+      "source": "RFI",
+      "publishedAt": "2026-12-18T20:32:59.000Z",
+      "summary": "Les budgets de l'État et de la Sécurité sociale pour 2027 ont été définitivement adoptés vendredi 18 décembre, après l'échec des quatre dernières motions de censure de la gauche, faute du soutien du Rassemblement national. Pour ramener le déficit public à 5 % du PIB, le gouvernement de Sébastien Lecornu mise surtout su",
+      "image": "https://s.rfi.fr/media/display/1caf7c6a-fb22-11f1-b451-c96e65c7c051/w:1024/p:16x9/AFP-20261218-HL-XBOUZAS-3425147-v1-HighRes-FrancePoliticsNationalAssemblyNoConf.jpg",
+      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/france-le-budget-2027-definitivement-adopte-au-terme-d-un-long-marathon-99250f55b8.html"
     },
     {
-      "title": "Des partisans du Hezbollah provoquent un incendie près du siège du gouvernement libanais à Beyrouth",
-      "url": "https://fr.euronews.com/video/2026/12/18/des-partisans-du-hezbollah-provoquent-un-incendie-pres-du-siege-du-gouvernement-libanais-a",
+      "title": "Manifestation à Paris : le recours contre l'interdiction du parcours République-Nation rejeté",
+      "url": "https://www.france24.com/fr/france/20261218-manifestation-samedi-paris-recours-contre-interdiction-parcours-r%C3%A9publique-nation-rejet%C3%A9-cours-vincennes-19-d%C3%A9cembre",
+      "source": "France 24",
+      "publishedAt": "2026-12-18T20:32:07.000Z",
+      "summary": "Le recours des organisateurs contre l’interdiction du parcours République-Nation, prévu samedi 19 décembre dans le cadre de la mobilisation contre la vie chère a été rejeté. La préfecture a proposé un rassemblement statique au cours de Vincennes, une alternative vivement contestée par les Gilets jaunes qui dénoncent \"u",
+      "image": "https://s.france24.com/media/display/939a6d66-fb1e-11f1-a0c0-dda51d11c6f2/w:1024/p:16x9/AP26325572482749.jpg",
+      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/manifestation-a-paris-le-recours-contre-l-interdiction-du-parcours-repub-8eeaee0645.html"
+    },
+    {
+      "title": "France: un dernier samedi de mobilisation avant Noël, sous haute surveillance",
+      "url": "https://www.rfi.fr/fr/france/20261218-france-un-dernier-samedi-de-mobilisation-avant-no%C3%ABl-sous-haute-surveillance",
+      "source": "RFI",
+      "publishedAt": "2026-12-18T19:16:24.000Z",
+      "summary": "Pour la dernière journée de mobilisation avant Noël, samedi 19 décembre, les autorités déploient 70 000 policiers et gendarmes et interdisent les manifestations dans les centres-villes. Elles craignent une répétition des violences du 17 octobre. À Paris, les commerçants épuisés par deux mois de rassemblements ouvriront",
+      "image": "https://s.rfi.fr/media/display/ad9f8884-fb11-11f1-b142-c96e65c7c051/w:1024/p:16x9/2026-12-18T125353Z-1939288043-RC2CAPAVS5QH-RTRMADP-3-FRANCE-PROTEST.jpg",
+      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/france-un-dernier-samedi-de-mobilisation-avant-noel-sous-haute-surveilla-59aab59526.html"
+    },
+    {
+      "title": "Attentat de Sydney : l'enquête met en cause la police mais écarte une défaillance du renseignement",
+      "url": "https://fr.euronews.com/2026/12/18/attentat-de-sydney-lenquete-met-en-cause-la-police-mais-ecarte-une-defaillance-du-renseign",
       "source": "Euronews",
-      "publishedAt": "2026-12-18T14:59:44.000Z",
-      "summary": "Des partisans du Hezbollah ont tiré des feux d'artifice sur les forces de sécurité à Beyrouth, déclenchant un incendie près du Grand Serail lors de manifestations liées à une affaire d'explosifs.",
-      "image": "https://images.euronews.com/articles/stories/10/04/08/73/696x392_cmsv2_e4850552-d4f4-5aed-b6df-0d09b62bdd2d-10040873.jpg",
-      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/des-partisans-du-hezbollah-provoquent-un-incendie-pres-du-siege-du-gouve-2fc98179ca.html"
+      "publishedAt": "2026-12-18T19:09:18.000Z",
+      "summary": "Le rapport d'enquête de la commission sur l'antisémitisme en Australie affirme qu'il n'y avait pas de défaillance du renseignement lors de l'attaque, mais juge la menace de l'antisémitisme toujours présente.",
+      "image": "https://images.euronews.com/articles/stories/10/04/03/48/696x392_cmsv2_76e97117-0e3e-519b-b003-a65f1705a69f-10040348.jpg",
+      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/attentat-de-sydney-l-enquete-met-en-cause-la-police-mais-ecarte-une-defa-8a8b8a1dd9.html"
     },
     {
-      "title": "Citroën 2CV électrique : on ne change rien et surtout pas le prix",
-      "url": "https://www.01net.com/actualites/citroen-2cv-electrique-version-finale-fidele-concept-90-et-prix-canon.html",
-      "source": "01net",
-      "publishedAt": "2026-12-18T14:32:41.000Z",
-      "summary": "Citroën confirme que la version de série de la 2CV électrique sera particulièrement fidèle au concept présenté au Mondial. Les ingénieurs seront néanmoins confrontés à de nombreux défis pour contenir le prix aux alentours des 15 000 € d’ici 2028.",
-      "image": "https://www.01net.com/app/uploads/2026/10/citroen-2cv-4-1-1344x896.jpg",
-      "category": "IA & Tech",
-      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/citroen-2cv-electrique-on-ne-change-rien-et-surtout-pas-le-prix-27d44c871b.html"
+      "title": "Liban: le Conseil de sécurité de l'ONU autorise la Finul à continuer certaines missions en 2027",
+      "url": "https://www.rfi.fr/fr/moyen-orient/20261218-liban-le-conseil-de-s%C3%A9curit%C3%A9-de-l-onu-autorise-la-finul-%C3%A0-continuer-certaines-missions-en-2027",
+      "source": "RFI",
+      "publishedAt": "2026-12-18T19:08:57.000Z",
+      "summary": "Le Conseil de sécurité de l'ONU a adopté vendredi 18 décembre une résolution autorisant la Force intérimaire des Nations unies au Liban (Finul) à continuer certaines missions d'ici à sa liquidation fin 2027 et s'est donné jusqu'au 31 mars pour décider des modalités d'un futur soutien au pays. La résolution portée par l",
+      "image": "https://s.rfi.fr/media/display/a4d387b4-ed65-11f1-bb86-7f8fe5b7a3f8/w:1024/p:16x9/AP26328632031430.jpg",
+      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/liban-le-conseil-de-securite-de-l-onu-autorise-la-finul-a-continuer-cert-c21645c9d6.html"
     },
     {
-      "title": "Rapport sur l'attentat de Sydney : la défaillance du gouvernement écartée",
-      "url": "https://www.france24.com/fr/vid%C3%A9o/20261218-rapport-sur-l-attentat-de-sydney-la-d%C3%A9faillance-du-gouvernement-%C3%A9cart%C3%A9e",
+      "title": "Liban : la Finul autorisée à poursuivre certaines de ses missions en 2027",
+      "url": "https://www.france24.com/fr/moyen-orient/20261218-liban-finul-autoris%C3%A9e-poursuivre-certaines-missions-2027-onu-r%C3%A9solution-france",
       "source": "France 24",
-      "publishedAt": "2026-12-18T14:21:49.000Z",
-      "summary": "Le Premier ministre australien Anthony Albanese s'est engagé vendredi 18 décembre à suivre \"immédiatement\" les recommandations de la commission d'enquête sur l'attentat de Sydney du 14 décembre 2025. Un rapport de trois ouvrages qui met en évidence, selon A. Albanese, \"l'ampleur de l'antisémitisme\" dans le pays et qui ",
-      "image": "https://s.france24.com/media/display/4d8a234c-fad9-11f1-a779-dda51d11c6f2/w:1024/p:16x9/FR-20261218-120732-120922-CS.jpg",
-      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/rapport-sur-l-attentat-de-sydney-la-defaillance-du-gouvernement-ecartee-77afb91a0b.html"
+      "publishedAt": "2026-12-18T18:08:15.000Z",
+      "summary": "Le Conseil de sécurité de l'ONU a voté vendredi en faveur de l'adoption d'une résolution rédigée par la France concernant le retrait des forces de maintien de la paix de la Finul du Liban. Le mandat de ces Casques bleus postés dans le sud du pays, où Israël occupe une bande frontalière, devait prendre fin le 31 décembr",
+      "image": "https://s.france24.com/media/display/d8b184d6-fb08-11f1-89ac-c96e65c7c051/w:1024/p:16x9/AP26328632031430.jpg",
+      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/liban-la-finul-autorisee-a-poursuivre-certaines-de-ses-missions-en-2027-6da52f2842.html"
     },
     {
-      "title": "Côte d'Ivoire : l’organisation matérielle des élections confiée au ministère de l’Intérieur",
-      "url": "https://www.france24.com/fr/vid%C3%A9o/20261218-c%C3%B4te-d-ivoire-l-organisation-mat%C3%A9rielle-des-%C3%A9lections-confi%C3%A9e-au-minist%C3%A8re-de-l-int%C3%A9rieur",
-      "source": "France 24",
-      "publishedAt": "2026-12-18T14:10:18.000Z",
-      "summary": "🇨🇮 En Côte d’Ivoire, le ministère de l’Intérieur assurera désormais l’organisation matérielle des élections. C'est ce que prévoit le nouveau dispositif présenté en Conseil des ministres. Il fait suite à la dissolution de la Commission électorale indépendante en mai.",
-      "image": "https://s.france24.com/media/display/42224d98-faea-11f1-8201-93f4f5b28d02/w:1024/p:16x9/Couv-CIV-Nouveau-dispositif-%C3%A9lectoral.jpg",
-      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/cote-d-ivoire-l-organisation-materielle-des-elections-confiee-au-ministe-6e605ac1d6.html"
-    },
-    {
-      "title": "TikTok écope d’une amende : qu’est-ce qui pourrait changer sur le réseau social ?",
-      "url": "https://www.01net.com/actualites/tiktok-ecope-dune-amende-quest-ce-qui-pourrait-changer-sur-le-reseau-social.html",
-      "source": "01net",
-      "publishedAt": "2026-12-18T14:01:43.000Z",
-      "summary": "Le 17 décembre 2026, la Commission européenne a condamné TikTok à une amende de 1,91 milliard d'euros. Elle lui reproche d'avoir négligé l'impact de sa conception addictive sur le bien-être physique et mental de ses utilisateurs, en particulier des mineurs et des adultes vulnérables.",
-      "image": "https://www.01net.com/app/uploads/2024/01/tiktok-videos-longues-1360x907.jpg",
-      "category": "IA & Tech",
-      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/tiktok-ecope-d-une-amende-qu-est-ce-qui-pourrait-changer-sur-le-reseau-s-874a668233.html"
-    },
-    {
-      "title": "Israël annonce la venue de Jean-Noël Barrot dimanche, Paris ne confirme pas",
-      "url": "https://fr.euronews.com/2026/12/18/israel-annonce-la-venue-de-jean-noel-barrot-dimanche-paris-ne-confirme-pas",
+      "title": "Le Danemark ouvre un dialogue technique avec les autorités afghanes sur les expulsions forcées",
+      "url": "https://fr.euronews.com/2026/12/18/le-danemark-ouvre-un-dialogue-technique-avec-les-autorites-afghanes-sur-les-expulsions-for",
       "source": "Euronews",
-      "publishedAt": "2026-12-18T13:49:55.000Z",
-      "summary": "Plus tôt cette semaine, la France a qualifié de \"signal préoccupant\" la décision du nouveau gouvernement israélien d'autoriser la construction de 3 000 logements dans les colonies de Cisjordanie occupée.",
-      "image": "https://images.euronews.com/articles/stories/10/04/04/14/696x392_cmsv2_35d9132b-6df9-5adf-a35b-7d7891d59940-10040414.jpg",
-      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/israel-annonce-la-venue-de-jean-noel-barrot-dimanche-paris-ne-confirme-p-61c5d8c4ec.html"
+      "publishedAt": "2026-12-18T17:57:10.000Z",
+      "summary": "L'Allemagne, la France et la Suède ont aussi entamé des discussions avec les autorités talibanes pour permettre les expulsions vers l'Afghanistan, une démarche critiquée par des organisations de défense des droits humains.",
+      "image": "https://images.euronews.com/articles/stories/10/04/11/59/696x392_cmsv2_94a3929d-93b2-5b24-86e4-6eaeb347637c-10041159.jpg",
+      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/le-danemark-ouvre-un-dialogue-technique-avec-les-autorites-afghanes-sur--b97284556f.html"
     },
     {
-      "title": "Royaume-Uni: les autorités sonnent l'alarme face à un nombre inédit de cyberattaques",
-      "url": "https://www.rfi.fr/fr/europe/20261218-royaume-uni-les-autorit%C3%A9s-sonnent-l-alarme-face-%C3%A0-un-nombre-in%C3%A9dit-de-cyberattaques",
-      "source": "RFI",
-      "publishedAt": "2026-12-18T13:36:12.000Z",
-      "summary": "Des supermarchés, des ministères, des cabinets médicaux : les cyberattaques se multiplient au Royaume-Uni, facilitées par le développement de l’intelligence artificielle (IA). À l'approche des fêtes de fin d'année, le gendarme britannique de la protection des données appelle citoyens et entreprises à la vigilance.",
-      "image": "https://s.rfi.fr/media/display/f466ac9e-dcf2-11f1-9847-3f371022a770/w:1024/p:16x9/2026-10-22T202508Z-885774082-RC2K8OAXMNB0-RTRMADP-3-CYBERSECURITY-PHP.jpg",
+      "title": "J’ai testé l’Amazon Kindle (2026) 32 Go : de jolies améliorations pour un produit mature",
+      "url": "https://www.frandroid.com/test/3359637_jai-teste-lamazon-kindle-2026-32-go-de-jolies-ameliorations-pour-un-produit-mature",
+      "source": "Frandroid",
+      "publishedAt": "2026-12-18T18:00:00.000Z",
+      "summary": "Amazon a sorti sur l'année 2026 une nouvelle génération de Kindle. Les Kindle classique, Colorsoft et Scribe Colorsoft profitent ainsi de nouvelles versions. Voyons ici quelles sont les nouveautés du Kindle « tout court » en version aluminium 32 Go.",
+      "image": "https://img.frandroid.com/images.frandroid.com/wp-content/uploads/2026/12/amazon-kindle-202613.jpg?resize=1200,675&key=52b72410",
       "category": "IA & Tech",
-      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/royaume-uni-les-autorites-sonnent-l-alarme-face-a-un-nombre-inedit-de-cy-865c075756.html"
+      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/j-ai-teste-l-amazon-kindle-2026-32-go-de-jolies-ameliorations-pour-un-pr-ccbdc5abc1.html"
     },
     {
-      "title": "Pays-Bas: nouveau revers pour les ONG dans leur procès contre Shell",
-      "url": "https://www.rfi.fr/fr/europe/20261218-pays-bas-nouveau-revers-pour-les-ong-dans-leur-proc%C3%A8s-contre-shell",
-      "source": "RFI",
-      "publishedAt": "2026-12-18T13:12:22.000Z",
-      "summary": "Nouvel obstacle judiciaire pour les ONG qui veulent contraindre Shell à réduire ses émissions de CO2. Le ministère public néerlandais a rendu, ce vendredi 18 décembre, un avis défavorable à l'organisation environnementale Milieudefensie, à l'origine d'une procédure engagée en 2018 contre le géant pétrolier. Si cet avis",
-      "image": "https://s.rfi.fr/media/display/484b39ec-a5e5-11f0-bf44-005056a97e36/w:1024/p:16x9/AP25177256520343.jpg",
-      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/pays-bas-nouveau-revers-pour-les-ong-dans-leur-proces-contre-shell-f82c2651fb.html"
+      "title": "Xpeng G6 et G9 : leur électronique déjà dépassée les prive de conduite assistée NGP en France",
+      "url": "https://www.frandroid.com/marques/xpeng/3369687_xpeng-g6-et-g9-leur-electronique-deja-depassee-les-prive-de-conduite-assistee-ngp-en-france",
+      "source": "Frandroid",
+      "publishedAt": "2026-12-18T17:40:44.000Z",
+      "summary": "Le NGP, la conduite assistée que XPENG a fait essayer dans les rues de Paris, n’arrivera pas sur les G6 et G9 vendus en Europe. XPENG nous l’a confirmé : leur électronique est trop juste, alors que leurs équivalents chinois haut de gamme reçoivent une version allégée du logiciel ce mois-ci. Plus de 9 000 voitures sont ",
+      "image": "https://img.frandroid.com/images.frandroid.com/wp-content/uploads/2025/09/img-1043.jpg?resize=1200,675&key=49a622b7",
+      "category": "IA & Tech",
+      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/xpeng-g6-et-g9-leur-electronique-deja-depassee-les-prive-de-conduite-ass-7d0137e408.html"
     },
     {
-      "title": "Des sanctions européennes contre la Corée du Nord ont-elles été prises sans preuves suffisantes?",
-      "url": "https://www.rfi.fr/fr/asie-pacifique/20261218-des-sanctions-europ%C3%A9ennes-contre-la-cor%C3%A9e-du-nord-ont-elles-%C3%A9t%C3%A9-prises-sans-preuves-suffisantes",
-      "source": "RFI",
-      "publishedAt": "2026-12-18T12:29:06.000Z",
-      "summary": "Expulsion d’un diplomate suisse, rappel de l’ambassadeur nord-coréen à Londres : les sanctions prises en 2026 contre la Corée du Nord ont profondément secoué les relations déjà fragiles entretenues avec Pyongyang. Pourtant, les éléments rendus publics sur la participation supposée du pays à la « déportation illégale d’",
-      "image": "https://s.rfi.fr/media/display/56b7ab1a-e8cd-11f1-ad34-81da3ab2acbb/w:1024/p:16x9/000-Hkg9777056.jpg",
-      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/des-sanctions-europeennes-contre-la-coree-du-nord-ont-elles-ete-prises-s-2de6247bee.html"
-    },
-    {
-      "title": "Jusqu’à 90 000 euros de malus sur une voiture : la France pousse fort vers l’électrique",
-      "url": "https://www.01net.com/actualites/la-france-durcit-encore-le-malus-ecologique-pour-pousser-les-automobilistes-vers-lelectrique.html",
+      "title": "ChatGPT Dots débarque déjà sur l’Apple Watch, deux semaines après son arrivée en France",
+      "url": "https://www.01net.com/actualites/deux-semaines-arrivee-france-chatgpt-met-deja-agent-dots-apple-watch.html",
       "source": "01net",
-      "publishedAt": "2026-12-18T12:19:07.000Z",
-      "summary": "Le malus écologique se durcit encore en 2027, avec un seuil de déclenchement abaissé à 103 g/km de CO2 et une pénalité maximale de 90 000 euros. Une fiscalité toujours plus sévère pour les voitures thermiques, qui rend les modèles électriques mécaniquement plus attractifs.",
-      "image": "https://www.01net.com/app/uploads/2024/02/mercedes-thermique-2030-1360x907.jpg",
+      "publishedAt": "2026-12-18T17:33:44.000Z",
+      "summary": "Messages et appels vocaux au poignet, lumières, alarmes et contacts pilotés d'une phrase : l'agent personnel de ChatGPT s'installe au cœur de l'iPhone. Le Siri façon agent, lui, se fait toujours attendre.",
+      "image": "https://www.01net.com/app/uploads/2026/12/Canva1920_128025-1344x896.jpg",
       "category": "IA & Tech",
-      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/jusqu-a-90-000-euros-de-malus-sur-une-voiture-la-france-pousse-fort-vers-de8c358c60.html"
-    },
-    {
-      "title": "Le Congrès américain passe outre le veto de Donald Trump sur l'affaire Epstein",
-      "url": "https://www.france24.com/fr/vid%C3%A9o/20261218-congr%C3%A8s-am%C3%A9ricain-passe-outre-veto-donald-trump-sur-affaire-epstein-%C3%A9tats-unis",
-      "source": "France 24",
-      "publishedAt": "2026-12-18T12:00:44.000Z",
-      "summary": "Représentants et sénateurs américains ont outrepassé, à la quasi-unanimité, le veto de Donald Trump déposé in extremis contre une loi visant à plus de transparence dans l’affaire Epstein. Le président américain assure n’avoir \"rien à cacher\" et simplement \"protéger la Constitution\".",
-      "image": "https://s.france24.com/media/display/32b26fc0-fad9-11f1-b9ab-c96e65c7c051/w:1024/p:16x9/Minia-Epstein.png",
-      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/le-congres-americain-passe-outre-le-veto-de-donald-trump-sur-l-affaire-e-e11027e87f.html"
-    },
-    {
-      "title": "Mobilisation du 19 décembre : Nuñez évoque des appels à \"tonalité insurrectionnelle\"",
-      "url": "https://www.france24.com/fr/vid%C3%A9o/20261218-mobilisation-du-19-d%C3%A9cembre-un-syst%C3%A8me-de-s%C3%A9curit%C3%A9-massif-incompris-des-syndicats",
-      "source": "France 24",
-      "publishedAt": "2026-12-18T11:42:07.000Z",
-      "summary": "Le ministre de l'Intérieur Laurent Nuñez a dévoilé jeudi le dispositif de sécurité qui sera déployé samedi 19 décembre dans l'ensemble du pays. Quelque 70 000 policiers et gendarmes seront mobilisés et les manifestations en centre-ville interdites. À Paris, la préfecture de police propose un rassemblement statique.",
-      "image": "https://s.france24.com/media/display/6f001240-fa28-11f1-8a59-b345180e84f4/w:1024/p:16x9/AP26299434949587.jpg",
-      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/mobilisation-du-19-decembre-nunez-evoque-des-appels-a-tonalite-insurrect-146cea5652.html"
-    },
-    {
-      "title": "Républicains et Démocrates réunis dans l'affaire Epstein : le Congrès annule le veto de Trump",
-      "url": "https://www.france24.com/fr/vid%C3%A9o/20261218-r%C3%A9publicains-et-d%C3%A9mocrates-r%C3%A9unis-dans-l-affaire-epstein-le-congr%C3%A8s-annule-le-veto-de-trump",
-      "source": "France 24",
-      "publishedAt": "2026-12-18T11:39:19.000Z",
-      "summary": "En votant pour outrepasser le veto de Donald Trump sur la loi liée à l'affaire Epstein, le Congrès a infligé un cinglant désaveu au chef de l'État ce jeudi 17 décembre. Après le vote à 415 voix pour et 5 contre des députés, le Sénat a voté en début d'après-midi à Washington à la quasi unanimité (98-1) pour annuler ce v",
-      "image": "https://s.france24.com/media/display/e9e91cde-fac5-11f1-90aa-b345180e84f4/w:1024/p:16x9/FR-20261218-090523-090727-CS.jpg",
-      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/republicains-et-democrates-reunis-dans-l-affaire-epstein-le-congres-annu-ccf83e1224.html"
-    },
-    {
-      "title": "Royaume-Uni : Andy Burnham propose d'en finir avec la Chambre des Lords",
-      "url": "https://www.france24.com/fr/vid%C3%A9o/20261218-royaume-uni-andy-burnham-propose-d-en-finir-avec-la-chambre-des-lords",
-      "source": "France 24",
-      "publishedAt": "2026-12-18T11:30:28.000Z",
-      "summary": "Le Premier ministre britannique Andy Burnham a présenté jeudi 17 décembre son projet \"Hope for Britain\" sur dix ans pour donner un \"cap clair\" au pays. Parmi les mesures présentées, celle de remplacer la Chambre des Lords par une assemblée élue représentative des territoires. Les précisions de Gauthier Rybinski, chroni",
-      "image": "https://s.france24.com/media/display/685d2c42-fac9-11f1-bce6-93f4f5b28d02/w:1024/p:16x9/FR-20261218-100652-101101-CS.jpg",
-      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/royaume-uni-andy-burnham-propose-d-en-finir-avec-la-chambre-des-lords-47c7e67dfa.html"
-    },
-    {
-      "title": "Israël : des manifestations pro-Netanyahu à Tel Aviv et Jérusalem",
-      "url": "https://www.france24.com/fr/vid%C3%A9o/20261218-isra%C3%ABl-des-manifestations-pro-netanyahu-%C3%A0-tel-aviv-et-j%C3%A9rusalem",
-      "source": "France 24",
-      "publishedAt": "2026-12-18T11:26:43.000Z",
-      "summary": "La police israélienne a annoncé jeudi 17 décembre l'arrestation de 18 suspects accusés d'avoir agressé des passants arabes dans deux villes du nord du pays, lors de manifestations violentes de partisans de l'ex-Premier ministre Benjamin Netanyahu contre le nouveau gouvernement d'Eisenkot. De son côté, Netanyahu a appel",
-      "image": "https://s.france24.com/media/display/c32bfc24-faca-11f1-add4-c96e65c7c051/w:1024/p:16x9/FR-20261218-101138-101335-CS.jpg",
-      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/israel-des-manifestations-pro-netanyahu-a-tel-aviv-et-jerusalem-eaf0ab2299.html"
+      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/chatgpt-dots-debarque-deja-sur-l-apple-watch-deux-semaines-apres-son-arr-25d3b2a554.html"
     }
   ]
 }
