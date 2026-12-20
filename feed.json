@@ -1,87 +1,32 @@
 {
-  "updatedAt": "2026-12-20T00:00:08.689Z",
+  "updatedAt": "2026-12-20T04:21:04.420Z",
   "items": [
     {
-      "title": "Claude rendu plus bête en secret ? Voici ce qu’Anthropic a vraiment avoué",
-      "url": "https://www.frandroid.com/culture-tech/3372311_claude-rendu-plus-bete-en-secret-voici-ce-quanthropic-a-vraiment-avoue",
-      "source": "Frandroid",
-      "publishedAt": "2026-12-19T21:09:00.000Z",
-      "summary": "Sur X, un post très partagé accuse Anthropic d'avoir secrètement réduit les capacités de Claude pour tous ses abonnés. Évidemment, la réalité est bien plus nuancée.",
-      "image": "https://img.frandroid.com/images.frandroid.com/wp-content/uploads/2026/12/anthropi-claude-2.jpg?resize=1200,675&key=3f56dd54",
-      "category": "IA & Tech",
-      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/claude-rendu-plus-bete-en-secret-voici-ce-qu-anthropic-a-vraiment-avoue-4193c37ad6.html"
-    },
-    {
-      "title": "Les voitures électriques à -7 °C, un nouveau casque audio vélo et la fin de l’option Base qui guette les gros compteurs – Récap’ Survoltés",
-      "url": "https://www.frandroid.com/survoltes/3371987_les-voitures-electriques-a-7-c-un-nouveau-casque-audio-velo-et-la-fin-de-loption-base-qui-guette-les-gros-compteurs-recap-survoltes",
-      "source": "Frandroid",
-      "publishedAt": "2026-12-19T19:02:00.000Z",
-      "summary": "Le froid s'installe et frappe deux fois les électromobilistes : d'abord sur l'autonomie de la voiture garée dehors, puis, dans quelques semaines, sur le contrat d'électricité des maisons les mieux équipées. Au programme aussi, des écouteurs pensés pour le vélo qui flirtent avec le Code de la route et 700 km de conduite",
-      "image": "https://img.frandroid.com/images.frandroid.com/wp-content/uploads/2025/01/img-0733.jpg?resize=1200,675&key=31d4d5cb",
-      "category": "IA & Tech",
-      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/les-voitures-electriques-a-7-c-un-nouveau-casque-audio-velo-et-la-fin-de-237b46a1c7.html"
-    },
-    {
-      "title": "Haïti: des employés de Médecins sans frontières bloqués dans la commune de Carrefour, théâtre de violents affrontements",
-      "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261219-ha%C3%AFti-des-employ%C3%A9s-de-m%C3%A9decins-sans-fronti%C3%A8res-bloqu%C3%A9s-dans-la-commune-de-carrefour-th%C3%A9%C3%A2tre-de-violents-affrontements",
+      "title": "Israël: violents heurts à Tel-Aviv lors d'une manifestation pro-Netanyahu contre le gouvernement Eisenkot",
+      "url": "https://www.rfi.fr/fr/moyen-orient/20261220-isra%C3%ABl-violents-heurts-%C3%A0-tel-aviv-lors-d-une-manifestation-pro-netanyahu-contre-le-gouvernement-eisenkot",
       "source": "RFI",
-      "publishedAt": "2026-12-19T21:34:34.000Z",
-      "summary": "Après plus de deux semaines d'affrontements dans la commune de Carrefour, en Haïti, le chef des Affaires humanitaires de l'ONU a appelé vendredi 18 décembre 2026 à l'ouverture d'un « accès humanitaire sûr, rapide et sans entrave » pour porter assistance aux habitants de cette commune de 500 000 habitants située en péri",
-      "image": "https://s.rfi.fr/media/display/afb39038-fbf3-11f1-bfe7-b345180e84f4/w:1024/p:16x9/AFP-20261219-AA-19122026-3091915-v1-HighRes-SecurityForcesPatrolHaitiasCapitalA.jpg",
-      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/haiti-des-employes-de-medecins-sans-frontieres-bloques-dans-la-commune-d-f3553fc7ed.html"
+      "publishedAt": "2026-12-20T00:03:42.000Z",
+      "summary": "Pour le deuxième samedi consécutif, les partisans de Benyamin Netanyahu ont manifesté à Tel-Aviv contre le nouveau gouvernement de Gadi Eisenkot. Dans un message vidéo, l'ancien Premier ministre a promis de continuer à se « battre » contre un gouvernement dont il conteste la légitimité, en raison du soutien de députés ",
+      "image": "https://s.rfi.fr/media/display/3c73e626-fbf9-11f1-9ec9-b345180e84f4/w:1024/p:16x9/2026-12-19T220142Z-1967933403-RC2ABPAQNS74-RTRMADP-3-ISRAEL-PROTESTS.jpg",
+      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/israel-violents-heurts-a-tel-aviv-lors-d-une-manifestation-pro-netanyahu-66efdca6e9.html"
     },
     {
-      "title": "Le mandat de la Monusco prolongé d’un an",
-      "url": "https://www.france24.com/fr/%C3%A9missions/journal-de-l-afrique/20261219-le-mandat-de-la-monusco-prolong%C3%A9-d-un-an",
-      "source": "France 24",
-      "publishedAt": "2026-12-19T21:30:34.000Z",
-      "summary": "L'ONU prolonge d'un an le mandat de ses Casques bleus en République démocratique du Congo.",
-      "image": "https://s.france24.com/media/display/858a4f2a-fbf0-11f1-8f86-93f4f5b28d02/w:1024/p:16x9/DL00016531-VOD-00045009-01.jpg",
-      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/le-mandat-de-la-monusco-prolonge-d-un-an-8ae7b29549.html"
-    },
-    {
-      "title": "Israël : plusieurs milliers de partisans de Benjamin Netanyahu manifestent contre Gadi Eisenkot",
-      "url": "https://www.france24.com/fr/moyen-orient/20261219-isra%C3%ABl-plusieurs-milliers-de-partisans-de-benjamin-netanyahu-manifestent-contre-gadi-eisenkot",
-      "source": "France 24",
-      "publishedAt": "2026-12-19T21:25:11.000Z",
-      "summary": "Plusieurs milliers de manifestants ont répondu à l'appel de Benjamin Netanyahu à manifester samedi soir à Tel-Aviv pour contester le gouvernement de Gadi Eisenkot. Les jours précédents, des manifestations du camp de Benjamin Netanyahu ont été marquées par des violences contre la minorité arabe.",
-      "image": "https://s.france24.com/media/display/8daa9b34-fbef-11f1-8779-c96e65c7c051/w:1024/p:16x9/AP26353628255269.jpg",
-      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/israel-plusieurs-milliers-de-partisans-de-benjamin-netanyahu-manifestent-9bffb97519.html"
-    },
-    {
-      "title": "RDC: le FMI débloque 755 millions de dollars pour soutenir l'économie et la lutte contre Ebola",
-      "url": "https://www.rfi.fr/fr/afrique/20261219-rdc-le-fmi-d%C3%A9bloque-755-millions-de-dollars-pour-soutenir-l-%C3%A9conomie-et-la-lutte-contre-ebola",
+      "title": "États-Unis: Caroline Wren, figure MAGA liée aux manifestations qui ont précédé l'attaque du Capitole, rejoint la Maison Blanche",
+      "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261220-%C3%A9tats-unis-caroline-wren-figure-maga-li%C3%A9e-aux-manifestations-qui-ont-pr%C3%A9c%C3%A9d%C3%A9-l-attaque-du-capitole-rejoint-la-maison-blanche",
       "source": "RFI",
-      "publishedAt": "2026-12-19T19:34:05.000Z",
-      "summary": "Le Fonds monétaire international desserre les cordons de la bourse pour la République démocratique du Congo. Son conseil d’administration a validé vendredi 18 décembre 2026 près de 755 millions de dollars de nouveaux décaissements, après l’examen de deux programmes économiques. Un soutien financier majeur pour Kinshasa",
-      "image": "https://s.rfi.fr/media/display/24fac886-e847-11f1-bcd2-95e072ff0a91/w:1024/p:16x9/images-321.jpg",
-      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/rdc-le-fmi-debloque-755-millions-de-dollars-pour-soutenir-l-economie-et--d8cd2990dd.html"
+      "publishedAt": "2026-12-20T00:00:05.000Z",
+      "summary": "Le nouveau chef de cabinet de la Maison Blanche, Stephen Miller, a recruté Caroline Wren, figure du mouvement MAGA et l'une des organisatrices du rassemblement qui avait précédé l'attaque du Capitole, le 6 janvier 2021. Sa mission : remobiliser la base électorale de Donald Trump, fragilisée depuis la défaite républicai",
+      "image": "https://s.rfi.fr/media/display/23bb696c-4830-11ef-ad89-005056a97e36/w:1024/p:16x9/AP24203850320333.jpg",
+      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/etats-unis-caroline-wren-figure-maga-liee-aux-manifestations-qui-ont-pre-2039164f4f.html"
     },
     {
-      "title": "Le Népal réclame \"des comptes\" à Israël après la mort de quatre Casques bleus népalais en Syrie",
-      "url": "https://www.france24.com/fr/moyen-orient/20261219-le-n%C3%A9pal-r%C3%A9clame-des-comptes-%C3%A0-isra%C3%ABl-apr%C3%A8s-la-mort-de-quatre-casques-bleus-n%C3%A9palais-en-syrie",
-      "source": "France 24",
-      "publishedAt": "2026-12-19T19:07:21.000Z",
-      "summary": "Le chef de la diplomatie népalaise s'est rendu à Damas samedi après la mort de quatre Casques bleus népalais lors d'une frappe israélienne mercredi. Aux côtés de son homologue syrien, il a appelé l'ONU et Israël à établir les responsabilités en ouvrant une \"enquête impartiale et indépendante.\"",
-      "image": "https://s.france24.com/media/display/f2668592-fbdb-11f1-969f-216aed18483f/w:1024/p:16x9/AP26353485941375.jpg",
-      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/le-nepal-reclame-des-comptes-a-israel-apres-la-mort-de-quatre-casques-bl-653d198f79.html"
-    },
-    {
-      "title": "🔴 Manifestations en direct : 73 000 personnes mobilisées selon le ministère de l'Intérieur, des tensions en fin de journée",
-      "url": "https://www.france24.com/fr/france/20261219-manifestations-en-direct-important-dispositif-de-s%C3%A9curit%C3%A9-face-%C3%A0-la-crainte-d-un-nouveau-17-octobre",
-      "source": "France 24",
-      "publishedAt": "2026-12-19T18:26:32.000Z",
-      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/manifestations-en-direct-73-000-personnes-mobilisees-selon-le-ministere--e77525ed93.html"
-    },
-    {
-      "title": "Amazon fait chuter de 250 € l’Asus Vivobook S16, un PC portable OLED sous Snapdragon X2 Elite",
-      "url": "https://www.frandroid.com/bons-plans/3369525_amazon-fait-chuter-de-250-e-lasus-vivobook-s16-un-pc-portable-oled-sous-snapdragon-x2-elite",
-      "source": "Frandroid",
-      "publishedAt": "2026-12-19T18:23:00.000Z",
-      "summary": "L'Asus Vivobook S16 équipé de la puce Snapdragon X2 Elite, d'un écran OLED de 16 pouces et de 1 To de SSD est proposé à 1 249,99 euros au lieu de 1 499,99 euros sur Amazon.",
-      "image": "https://img.frandroid.com/images.frandroid.com/wp-content/uploads/2026/12/asus-vivobook-s16.jpg?resize=1200,675&key=6b1ad255",
-      "category": "IA & Tech",
-      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/amazon-fait-chuter-de-250-l-asus-vivobook-s16-un-pc-portable-oled-sous-s-f19b79430c.html"
+      "title": "Ukraine: soupçonnée de braconnage, une influenceuse chasse française visée par une enquête après la mort d'un cerf",
+      "url": "https://www.rfi.fr/fr/europe/20261219-ukraine-soup%C3%A7onn%C3%A9e-de-braconnage-une-influenceuse-chasse-fran%C3%A7aise-vis%C3%A9e-par-une-enqu%C3%AAte",
+      "source": "RFI",
+      "publishedAt": "2026-12-19T22:26:45.000Z",
+      "summary": "L'influenceuse française Johanna Clermont a publié des photos d'un cerf abattu dans l'ouest de l'Ukraine le 13 décembre 2026, alors que la loi martiale interdit la chasse dans le pays. Une ONG de défense des animaux a porté plainte et les autorités ukrainiennes ont ouvert une enquête. L'ambassade de France rappelle que",
+      "image": "https://s.rfi.fr/media/display/4f26399c-fbf2-11f1-ac27-93f4f5b28d02/w:1024/p:16x9/AFP-20200909-8PL6ML-v2-HighRes-FranceHuntingSocietyMedia.jpg",
+      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/ukraine-soupconnee-de-braconnage-une-influenceuse-chasse-francaise-visee-2a16a53705.html"
     }
   ]
 }
