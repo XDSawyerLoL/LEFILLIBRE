@@ -1,168 +1,171 @@
 {
-  "updatedAt": "2026-12-20T10:17:00.579Z",
+  "updatedAt": "2026-12-20T15:44:10.850Z",
   "items": [
     {
-      "title": "Sans l’open source, personne ne peut rivaliser avec les États-Unis dans l’IA",
-      "url": "https://www.frandroid.com/culture-tech/intelligence-artificielle/3372323_sans-lopen-source-personne-ne-peut-rivaliser-avec-les-etats-unis-dans-lia",
-      "source": "Frandroid",
-      "publishedAt": "2026-12-20T10:15:51.000Z",
-      "summary": "Pendant trois ans, la guerre de l'IA s'est jouée sur les performances. En 2026, le vrai sujet a changé : derrière la bataille entre modèles fermés et poids ouverts, on décide désormais qui tient l'interrupteur, et qui peut vous couper l'accès du jour au lendemain.",
-      "image": "https://img.frandroid.com/images.frandroid.com/wp-content/uploads/2026/12/ia-open-source.png?resize=1200,675&key=76f91a92",
-      "category": "IA & Tech",
-      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/sans-l-open-source-personne-ne-peut-rivaliser-avec-les-etats-unis-dans-l-4508a8e88a.html"
-    },
-    {
-      "title": "Pour piéger les IA pirates, des chercheurs se servent de Tetris",
-      "url": "https://www.01net.com/actualites/pour-pieger-les-ia-pirates-des-chercheurs-se-servent-de-tetris.html",
+      "title": "« Un ver capable de se propager de manière autonome » : la faille NemesIIS des serveurs Microsoft franchit un cap inquiétant",
+      "url": "https://www.01net.com/actualites/un-ver-capable-de-se-propager-de-maniere-autonome-la-faille-nemesiis-des-serveurs-microsoft-franchit-un-cap-inquietant.html",
       "source": "01net",
-      "publishedAt": "2026-12-20T10:02:40.000Z",
-      "summary": "Sept IA de pointe lâchées sur un réseau piégé, six jeux vidéo posés en travers de leur route : l'expérience a fait chuter leur efficacité d'un cinquième. Et les pirates bien réels, eux, frappent déjà en Europe.",
-      "image": "https://www.01net.com/app/uploads/2026/12/Canva192012805-1344x896.jpg",
+      "publishedAt": "2026-12-20T15:04:08.000Z",
+      "summary": "Bien que corrigée par Microsoft, la faille NemesIIS est actuellement exploitée par des pirates du monde entier. Des agents IA ont même été impliqués dans certaines attaques. Pire, la faille s'est muée en un ver informatique...",
+      "image": "https://www.01net.com/app/uploads/2025/12/code-developpement-1344x896.jpg",
       "category": "IA & Tech",
-      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/pour-pieger-les-ia-pirates-des-chercheurs-se-servent-de-tetris-a1b716f575.html"
+      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/un-ver-capable-de-se-propager-de-maniere-autonome-la-faille-nemesiis-des-e9741a4c3f.html"
     },
     {
-      "title": "EN DIRECT - Au Liban, le Hezbollah appelle ses partisans à manifester dans tout le pays",
-      "url": "https://www.rfi.fr/fr/moyen-orient/20261220-en-direct-au-liban-le-hezbollah-appelle-ses-partisans-%C3%A0-manifester-dans-tout-le-pays",
-      "source": "RFI",
-      "publishedAt": "2026-12-20T10:12:37.000Z",
-      "summary": "Le Hezbollah maintient la pression au Liban, vingt jours après le début d'un mouvement de contestation contre une décision du gouvernement de déférer devant la Cour de justice une saisie d'explosifs destinés au mouvement pro-iranien. Ce dimanche 20 décembre, les leaders de la formation politico-armée ont appelé leurs p",
-      "image": "https://s.rfi.fr/media/display/11c209f8-fc5d-11f1-bfd8-b345180e84f4/w:1024/p:16x9/2026-12-20T083929Z-1688839212-RC2KBPAW5PMG-RTRMADP-3-LEBANON-SECURITY-HEZBOLLAH.jpg",
-      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/en-direct-au-liban-le-hezbollah-appelle-ses-partisans-a-manifester-dans--0c331dd5c7.html"
-    },
-    {
-      "title": "À Beyrouth, le Hezbollah organise une démonstration de force",
-      "url": "https://www.france24.com/fr/vid%C3%A9o/20261220-%C3%A0-beyrouth-le-hezbollah-affiche-sa-force-face-au-projet-de-d%C3%A9sarmement",
-      "source": "France 24",
-      "publishedAt": "2026-12-20T10:09:25.000Z",
-      "summary": "Le Hezbollah organise une importante mobilisation à Beyrouth sur fond de bras de fer avec le gouvernement libanais, qui entend avancer sur le désarmement du mouvement. Cette démonstration de force intervient dans un contexte de fortes tensions politiques et pose la question de la suite du rapport de force entre le Hezb",
-      "image": "https://s.france24.com/media/display/a5565b38-fc5d-11f1-ae70-b345180e84f4/w:1024/p:16x9/AP26354361383899.jpg",
-      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/a-beyrouth-le-hezbollah-organise-une-demonstration-de-force-f3b2290a2b.html"
-    },
-    {
-      "title": "eSIM pour voyager vs. forfait mobile avec roaming : que choisir pour rester connecté à l’étranger ?",
-      "url": "https://www.frandroid.com/telecom/3365801_esim-pour-voyager-vs-forfait-mobile-avec-roaming-que-choisir-pour-rester-connecte-a-letranger",
-      "source": "Frandroid",
-      "publishedAt": "2026-12-20T09:30:00.000Z",
-      "summary": "Pour rester connecté à l'étranger, on a le choix entre s'appuyer sur l'itinérance avec son forfait mobile ou souscrire à une eSIM de voyage. Les deux solutions ont leurs avantages et leurs inconvénients et il appartient à chacun de choisir la solution la plus adaptée. Voici tout ce qu'il faut savoir sur le sujet.",
-      "image": "https://img.frandroid.com/images.frandroid.com/wp-content/uploads/2026/12/forfait-esim-voyage.jpg?resize=1200,675&key=7ce6b330",
-      "category": "IA & Tech",
-      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/esim-pour-voyager-vs-forfait-mobile-avec-roaming-que-choisir-pour-rester-5a03938fc9.html"
-    },
-    {
-      "title": "Au moins 29 policiers blessés lors de manifestations contre le gouvernement à Tel Aviv",
-      "url": "https://fr.euronews.com/2026/12/20/au-moins-29-policiers-blesses-lors-de-manifestations-contre-le-gouvernement-a-tel-aviv",
+      "title": "Le ministère australien de l'Intérieur victime d'une cyberattaque",
+      "url": "https://fr.euronews.com/2026/12/20/le-ministere-australien-de-linterieur-victime-dune-cyberattaque",
       "source": "Euronews",
-      "publishedAt": "2026-12-20T08:49:13.000Z",
-      "summary": "L'ancien Premier ministre Benjamin Netanyahu avait déclaré plus tôt à ses partisans qu'il se battrait contre le nouveau gouvernement de Gadi Eisenkot \"*dans les rues et partout*\".",
-      "image": "https://images.euronews.com/articles/stories/10/04/22/19/696x392_cmsv2_5aa43642-c4bd-5ba6-a391-bbdd4193af00-10042219.jpg",
-      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/au-moins-29-policiers-blesses-lors-de-manifestations-contre-le-gouvernem-bc71a56b0b.html"
+      "publishedAt": "2026-12-20T13:49:18.000Z",
+      "summary": "Le ministre de l'Intérieur Tony Burke a lancé au début du mois un avertissement sévère sur le risque croissant que l'intelligence artificielle soit exploitée dans des cyberattaques, après que des pirates ont visé la chaîne de supermarchés australienne Woolworths.",
+      "image": "https://images.euronews.com/articles/stories/10/04/22/73/696x392_cmsv2_264a9eb4-064c-5cc3-83ee-4d1e560e866d-10042273.jpg",
+      "category": "IA & Tech",
+      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/le-ministere-australien-de-l-interieur-victime-d-une-cyberattaque-9b0f8d223e.html"
     },
     {
-      "title": "Le chef de la diplomatie française en Israël pour tenter de relancer les relations bilatérales",
-      "url": "https://www.france24.com/fr/moyen-orient/20261220-le-chef-de-la-diplomatie-fran%C3%A7aise-barrot-en-israel-pour-tenter-de-relancer-les-relations-bilaterales-eisenkot-netanyahu",
+      "title": "France: deux jeunes mis en examen pour un projet «terroriste» visant notamment le siège de LFI",
+      "url": "https://www.rfi.fr/fr/france/20261220-france-deux-jeunes-mis-en-examen-pour-un-projet-terroriste-visant-notamment-le-si%C3%A8ge-de-lfi",
+      "source": "RFI",
+      "publishedAt": "2026-12-20T15:39:07.000Z",
+      "summary": "Deux jeunes hommes de 17 et 18 ans ont été mis en examen et écroués en France pour « association de malfaiteurs terroriste ». Ils sont soupçonnés d'avoir préparé une action violente contre plusieurs cibles, dont le siège de La France insoumise. Selon le ministre de l'Intérieur, qui salue « une action déjouée », ils rel",
+      "image": "https://s.rfi.fr/media/display/fab8d9fe-fc83-11f1-9530-dda51d11c6f2/w:1024/p:16x9/AFP-20260218-97Z34X3-v2-HighRes-FrancePoliticsPartyKillingThreat.jpg",
+      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/france-deux-jeunes-mis-en-examen-pour-un-projet-terroriste-visant-notamm-df5e16d7a4.html"
+    },
+    {
+      "title": "Ukraine: le pont de Crimée visé par de nouvelles frappes, l'armée ukrainienne revendique l'attaque",
+      "url": "https://www.rfi.fr/fr/europe/20261220-ukraine-le-pont-de-crim%C3%A9e-vis%C3%A9-par-de-nouvelles-frappes-l-arm%C3%A9e-ukrainienne-revendique-l-attaque",
+      "source": "RFI",
+      "publishedAt": "2026-12-20T15:09:49.000Z",
+      "summary": "Le pont qui relie la Russie à la Crimée annexée a de nouveau été ciblé par des missiles et des drones ce dimanche 20 décembre 2026, affirment les autorités russes de la région. L'armée ukrainienne a revendiqué l'attaque. Le pont avait déjà été visé le vendredi 18 décembre.",
+      "image": "https://s.rfi.fr/media/display/88c51df0-fc86-11f1-9d99-216aed18483f/w:1024/p:16x9/AFP-20261219-E3283CQ-v2-HighRes-TopshotUkraineRussiaConflictWarCrimea.jpg",
+      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/ukraine-le-pont-de-crimee-vise-par-de-nouvelles-frappes-l-armee-ukrainie-298b7b556a.html"
+    },
+    {
+      "title": "Replay - Jean-Noël Barrot rencontre Yaïr Lapid en Israël",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20261220-replay-en-isra%C3%ABl-jean-no%C3%ABl-barrot-veut-relancer-le-dialogue-avec-la-france",
       "source": "France 24",
-      "publishedAt": "2026-12-20T08:30:53.000Z",
-      "summary": "Le ministre français des Affaires étrangères Jean-Noël Barrot est attendu dimanche à Jérusalem pour une rencontre avec son homologue Yaïr Lapid. Paris souhaite renouer avec Israël après l'arrivée au pouvoir de Gadi Eisenkot, malgré des désaccords persistants sur la colonisation en Cisjordanie.",
-      "image": "https://s.france24.com/media/display/5448c90a-fc4f-11f1-abba-216aed18483f/w:1024/p:16x9/AFP-20261007-D2H22CU-v1-HighRes-IsraelPalestinianFranceConflictAnniversaryDiplo.jpg",
-      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/le-chef-de-la-diplomatie-francaise-en-israel-pour-tenter-de-relancer-les-f3378ef548.html"
+      "publishedAt": "2026-12-20T14:42:12.000Z",
+      "summary": "En visite en Israël, le ministre français des Affaires étrangères Jean-Noël Barrot a rencontré Yaïr Lapid dans un contexte de relations dégradées entre Paris et le gouvernement israélien précédent. La France espère profiter de la nouvelle séquence politique pour rétablir un dialogue plus étroit avec Israël et relancer ",
+      "image": "https://s.france24.com/media/display/adf7334c-fc86-11f1-b081-c96e65c7c051/w:1024/p:16x9/2026-12-20T141642Z-1233246939-RC2QBPAAZKCP-RTRMADP-3-ISRAEL-FRANCE-FM-VISIT.jpg",
+      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/replay-jean-noel-barrot-rencontre-yair-lapid-en-israel-6e9e2c48f2.html"
     },
     {
-      "title": "Cuba s'apprête à subir une chute drastique de son PIB en raison des sanctions américaines",
-      "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261220-cuba-s-appr%C3%AAte-%C3%A0-subir-une-chute-drastique-de-son-pib-en-raison-des-sanctions-am%C3%A9ricaines",
+      "title": "Liban: face à son désarmement, le Hezbollah réagit «dans la rue, et par la force»",
+      "url": "https://www.rfi.fr/fr/podcasts/invit%C3%A9-international/20261220-liban-face-%C3%A0-son-d%C3%A9sarmement-le-hezbollah-r%C3%A9agit-dans-la-rue-et-par-la-force",
       "source": "RFI",
-      "publishedAt": "2026-12-20T07:13:26.000Z",
-      "summary": "Le ministre cubain de l’Économie a annoncé, vendredi 18 décembre, devant le Parlement que Cuba enregistrera sa plus forte chute du PIB depuis la crise qu’a connue l’île au lendemain de la chute de l’Union soviétique. Une baisse de 12 %, tandis que les prix s’envolent.",
-      "image": "https://s.rfi.fr/media/display/3850668a-fac5-11f1-bccf-b345180e84f4/w:1024/p:16x9/AP26338698384197-1.jpg",
-      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/cuba-s-apprete-a-subir-une-chute-drastique-de-son-pib-en-raison-des-sanc-fea376de0f.html"
+      "publishedAt": "2026-12-20T13:26:08.000Z",
+      "summary": "Au Liban, le Hezbollah mobilise ses partisans contre les autorités, qui veulent désarmer le mouvement. La contestation est partie de la saisie par les autorités d'une demi-tonne d'explosifs du mouvement chiite, une affaire que le gouvernement a renvoyée devant une juridiction d'exception. Après vingt jours de rassemble",
+      "image": "https://s.rfi.fr/media/display/0e24747a-fc76-11f1-a523-93f4f5b28d02/w:1024/p:16x9/Des-partisans-du-Hezbollah-se-rassemblent-pre%CC%80s-du-palais-du-gouvernement-a%CC%80-Beyrouth-au-Liban-dimanche-20-de%CC%81cembre-2026.jpg",
+      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/liban-face-a-son-desarmement-le-hezbollah-reagit-dans-la-rue-et-par-la-f-d9a94b3d6d.html"
     },
     {
-      "title": "Ukraine en direct : au moins quatre morts dans des frappes russes à Zaporijjia",
-      "url": "https://www.france24.com/fr/europe/20261220-le-pont-de-crimee-de-nouveau-cible-par-une-attaque-ukrainienne-selon-moscou-guerre-ukraine-russie",
+      "title": "Aux États-Unis, J.D. Vance chahuté par de jeunes conservateurs à l’approche de 2028",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20261220-aux-%C3%A9tats-unis-j-d-vance-chahut%C3%A9-par-de-jeunes-conservateurs-%C3%A0-l-approche-de-2028",
       "source": "France 24",
-      "publishedAt": "2026-12-20T06:49:21.000Z",
-      "summary": "Des bombardements russes ont fait au moins quatre morts et 65 blessés à Zaporijjia, dans le sud-est de l'Ukraine, au cours des dernières 24 heures, a annoncé dimanche le président Volodymyr Zelensky. De l'autre côté de la frontière, le trafic ferroviaire sur le pont de Crimée a été interrompu après une nouvelle attaque",
-      "image": "https://s.france24.com/media/display/dba82138-fc55-11f1-b0c7-dda51d11c6f2/w:1024/p:16x9/2026-12-19T085710Z-374581822-RC2MAPA9ZFQU-RTRMADP-3-UKRAINE-CRISIS-ATTACK-ZAPORIZHZHIA.jpg",
-      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/ukraine-en-direct-au-moins-quatre-morts-dans-des-frappes-russes-a-zapori-cae36a9b84.html"
+      "publishedAt": "2026-12-20T13:18:59.000Z",
+      "summary": "Attendu en terrain favorable au congrès de Turning Point USA, en Arizona, J.D. Vance a été hué et interpellé par une partie du public, notamment sur la guerre en Iran. À moins de deux ans de l’élection présidentielle de 2028, cet épisode souligne les tensions qui traversent la droite américaine et les difficultés du vi",
+      "image": "https://s.france24.com/media/display/aca210fc-fc77-11f1-9d89-216aed18483f/w:1024/p:16x9/FR-20261220-133929-134111-CS.jpg",
+      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/aux-etats-unis-j-d-vance-chahute-par-de-jeunes-conservateurs-a-l-approch-b634843989.html"
     },
     {
-      "title": "Australie: le ministère de l'Intérieur ciblé par une nouvelle cyberattaque dans le pays",
-      "url": "https://www.rfi.fr/fr/asie-pacifique/20261220-australie-le-minist%C3%A8re-de-l-int%C3%A9rieur-cibl%C3%A9-par-une-nouvelle-cyberattaque-dans-le-pays",
+      "title": "Ce laptop gamer HP avec écran 15″, Ryzen 7 et RTX 5060 s’accorde une belle remise de 500 €",
+      "url": "https://www.frandroid.com/bons-plans/3370687_ce-laptop-gamer-hp-avec-ecran-15-ryzen-7-et-rtx-5060-saccorde-une-belle-remise-de-500-e",
+      "source": "Frandroid",
+      "publishedAt": "2026-12-20T12:36:00.000Z",
+      "summary": "Avec son grand écran bien fluide, son processeur puissant et son GPU performant, le HP HyperX Omen 15 a de quoi satisfaire les joueurs aguerris. Y compris ceux qui n'ont pas un budget illimité. En ce moment, Darty et la Fnac l'affichent à 1 299,99 euros au lieu de 1 799,99 euros.",
+      "image": "https://img.frandroid.com/images.frandroid.com/wp-content/uploads/2026/07/hp-hyperx-omen-15-2026-test-02.jpg?resize=1200,675&key=e9214b37",
+      "category": "IA & Tech",
+      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/ce-laptop-gamer-hp-avec-ecran-15-ryzen-7-et-rtx-5060-s-accorde-une-belle-96a603afb7.html"
+    },
+    {
+      "title": "Colère sociale en France : une mobilisation moins forte qu’attendu",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20261220-col%C3%A8re-sociale-en-france-une-mobilisation-moins-forte-qu-attendu",
+      "source": "France 24",
+      "publishedAt": "2026-12-20T11:41:30.000Z",
+      "summary": "La mobilisation contre la vie chère a rassemblé 73 000 personnes samedi en France selon le ministère de l’Intérieur, contre 100 000 d’après les organisateurs. Une participation inférieure aux attentes, alors qu’un important dispositif policier avait été déployé dans plusieurs villes. Reportage France 2.",
+      "image": "https://s.france24.com/media/display/de748276-fc69-11f1-beb8-dda51d11c6f2/w:1024/p:16x9/AP26353515533340.jpg",
+      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/colere-sociale-en-france-une-mobilisation-moins-forte-qu-attendu-774e296f63.html"
+    },
+    {
+      "title": "Jordanie: l'exécution de neuf condamnés à mort signe la fin d'un moratoire de neuf ans",
+      "url": "https://www.rfi.fr/fr/moyen-orient/20261220-jordanie-l-ex%C3%A9cution-de-neuf-condamn%C3%A9s-%C3%A0-mort-signe-la-fin-d-un-moratoire-de-neuf-ans",
       "source": "RFI",
-      "publishedAt": "2026-12-20T06:44:28.000Z",
-      "summary": "Le ministère de l'Intérieur australien a annoncé, dimanche 20 décembre, enquêter sur une cyberattaque contre certains de ses services. Il s’agit de la dernière en date d'une liste croissante d'incidents qui ont touché depuis le début du mois des entreprises ou institutions du pays.",
-      "image": "https://s.rfi.fr/media/display/19ce31f4-ac65-11ed-9573-005056bf30b7/w:1024/p:16x9/2023-02-09T012009Z_842098371_RC2B7Z97DDH6_RTRMADP_3_AUSTRALIA-CHINA-PRIVACY.JPG",
-      "category": "IA & Tech",
-      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/australie-le-ministere-de-l-interieur-cible-par-une-nouvelle-cyberattaqu-2a2889a43c.html"
+      "publishedAt": "2026-12-20T11:31:47.000Z",
+      "summary": "La Jordanie a exécuté, dimanche 20 décembre, neuf personnes condamnées à mort pour « terrorisme », a annoncé le gouvernement. Il s’agit de la plus importante vague d'exécutions dans le royaume depuis près de dix ans.",
+      "image": "https://s.rfi.fr/media/display/bd4c4c0c-fdc3-11ee-ad02-005056bfb2b6/w:1024/p:16x9/GettyImages-955372456.jpg",
+      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/jordanie-l-execution-de-neuf-condamnes-a-mort-signe-la-fin-d-un-moratoir-e9af04e907.html"
     },
     {
-      "title": "Israël: Jean-Noël Barrot en visite pour renouer des relations dégradées",
-      "url": "https://www.rfi.fr/fr/moyen-orient/20261220-isra%C3%ABl-jean-no%C3%ABl-barrot-en-visite-dans-l-%C3%A9tat-h%C3%A9breu-pour-renouer-des-relations-d%C3%A9grad%C3%A9es",
+      "title": "Impôts, hôpitaux, supermarchés : retour sur les 10 cyberattaques qui ont marqué la France en 2026",
+      "url": "https://www.01net.com/actualites/impots-hopitaux-supermarches-retour-sur-les-10-cyberattaques-qui-ont-marque-la-france-en-2026.html",
+      "source": "01net",
+      "publishedAt": "2026-12-20T11:01:16.000Z",
+      "summary": "Données d'élèves, dossiers médicaux, fichiers des impôts et même des frigos des supermarchés… En 2026, les pirates n'ont rien épargné à la France. Des administrations, des hôpitaux et des entreprises privées ont été frappées tout au long de l'année écoulée. Alors que 2026 touche à sa fin, on vous propose de faire le po",
+      "image": "https://www.01net.com/app/uploads/2025/11/hacker-piratage-informatique-pc-1344x896.jpg",
+      "category": "IA & Tech",
+      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/impots-hopitaux-supermarches-retour-sur-les-10-cyberattaques-qui-ont-mar-2d58360e4d.html"
+    },
+    {
+      "title": "Au Bangladesh, huit morts dans des affrontements autour du retour de Sheikh Hasina",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20261220-au-bangladesh-huit-morts-dans-des-affrontements-autour-du-retour-de-sheikh-hasina",
+      "source": "France 24",
+      "publishedAt": "2026-12-20T10:53:24.000Z",
+      "summary": "Au Bangladesh, les tensions ont dégénéré en affrontements meurtriers entre les forces de sécurité et des partisans de l’ancienne Première ministre Sheikh Hasina. Au moins huit personnes ont été tuées et plus d’une cinquantaine blessées, tandis que des manifestants ont bloqué plusieurs axes pour soutenir son possible re",
+      "image": "https://s.france24.com/media/display/a7e70fd2-fc62-11f1-ade9-dda51d11c6f2/w:1024/p:16x9/FR-20261220-110708-110831-CS.jpg",
+      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/au-bangladesh-huit-morts-dans-des-affrontements-autour-du-retour-de-shei-6d0b1f7762.html"
+    },
+    {
+      "title": "En Israël, une manifestation pro-Netanyahu dégénère à Tel-Aviv",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20261220-en-isra%C3%ABl-une-manifestation-pro-netanyahu-d%C3%A9g%C3%A9n%C3%A8re-%C3%A0-tel-aviv",
+      "source": "France 24",
+      "publishedAt": "2026-12-20T10:50:34.000Z",
+      "summary": "La tension est montée samedi soir à Tel-Aviv en marge d’une manifestation de soutien à Benjamin Netanyahu. Des affrontements ont opposé les forces de l’ordre à plusieurs centaines d’émeutiers, faisant 29 policiers blessés et conduisant à plus de 20 interpellations. Benjamin Netanyahu a promis de \"se battre\", tandis que",
+      "image": "https://s.france24.com/media/display/06025d1e-fc64-11f1-ac2b-216aed18483f/w:1024/p:16x9/AP26353854561422.jpg",
+      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/en-israel-une-manifestation-pro-netanyahu-degenere-a-tel-aviv-c490d71cea.html"
+    },
+    {
+      "title": "États-Unis: J.D. Vance interrompu et hué lors d'un meeting de Turning Point USA en Arizona",
+      "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261220-%C3%A9tats-unis-j-d-vance-interrompu-et-hu%C3%A9-lors-d-un-meeting-de-turning-point-usa-en-arizona",
       "source": "RFI",
-      "publishedAt": "2026-12-20T05:30:50.000Z",
-      "summary": "Le ministre français des Affaires étrangères, Jean-Noël Barrot, est en visite en Israël ce dimanche 20 décembre. Il y rencontrera notamment son homologue Yair Lapid, récemment entré en fonction dans le nouveau gouvernement de l'État hébreu qui affiche sa différence avec les années de pouvoir de Benyamin Netanyahu et de",
-      "image": "https://s.rfi.fr/media/display/fc8f443a-9de8-11ef-9e8f-005056bf30b7/w:1024/p:16x9/AP24312574413843.jpg",
-      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/israel-jean-noel-barrot-en-visite-pour-renouer-des-relations-degradees-a92d269508.html"
+      "publishedAt": "2026-12-20T10:49:31.000Z",
+      "summary": "Le vice-président américain J.D. Vance a été interrompu et hué samedi lors d'un discours à Phoenix dans l'Arizona, alors qu'il exposait sa vision politique pour le Parti républicain, qui peine à se remettre de sa défaite aux élections de mi-mandat en novembre.",
+      "image": "https://s.rfi.fr/media/display/8945011a-fc62-11f1-ad01-93f4f5b28d02/w:1024/p:16x9/AP26353732886380.jpg",
+      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/etats-unis-j-d-vance-interrompu-et-hue-lors-d-un-meeting-de-turning-poin-82910b160d.html"
     },
     {
-      "title": "Un ingénieur Tesla dévoile une astuce pour gagner de l’autonomie en hiver",
-      "url": "https://www.01net.com/actualites/ingenieur-tesla-revele-comment-detourner-nouvelle-fonction-gagner-autonomie-hiver.html",
-      "source": "01net",
-      "publishedAt": "2026-12-20T09:02:41.000Z",
-      "summary": "Au royaume de la voiture électrique, les Tesla sont aujourd’hui encore réputées efficientes. Un ingénieur de la marque est même parvenu à repousser les limites de l’autonomie en hiver en jouant sur une fonction inattendue.",
-      "image": "https://www.01net.com/app/uploads/2026/08/tesla-model-3-3-1344x896.jpg",
-      "category": "IA & Tech",
-      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/un-ingenieur-tesla-devoile-une-astuce-pour-gagner-de-l-autonomie-en-hive-8296307f2c.html"
+      "title": "Plus de 120 migrants découverts sur une île inhabitée en Thaïlande",
+      "url": "https://www.france24.com/fr/asie-pacifique/20261220-plus-de-120-migrants-decouverts-sur-ile-inhabitee-en-thailande",
+      "source": "France 24",
+      "publishedAt": "2026-12-20T10:46:48.000Z",
+      "summary": "Plus de 120 migrants originaires du Bangladesh et de Birmanie, dont des membres de la minorité rohingya, ont été découverts ce week-end sur une île au large de Krabi, dans le sud de la Thaïlande. La police a annoncé, dimanche, l'ouverture d'une enquête pour traite d'êtres humains.",
+      "image": "https://s.france24.com/media/display/7a43afb0-fc74-11f1-8faa-93f4f5b28d02/w:1024/p:16x9/AFP-20261220-E3332J4-v1-HighRes-ThailandMyanmarBangladeshMigrationTrafficking.jpg",
+      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/plus-de-120-migrants-decouverts-sur-une-ile-inhabitee-en-thailande-c03441f8c6.html"
     },
     {
-      "title": "Après macOS, Skydive de ChatGPT arrive sur Windows",
-      "url": "https://www.frandroid.com/os/windows/3372157_apres-macos-skydive-de-chatgpt-arrive-sur-windows",
-      "source": "Frandroid",
-      "publishedAt": "2026-12-20T09:00:00.000Z",
-      "summary": "OpenAI étend Skydive à l'application ChatGPT pour Windows, quatre jours après son lancement sur Mac. Les abonnés Plus peuvent l'essayer gratuitement jusqu'au 2 janvier, sauf en Europe.",
-      "image": "https://img.frandroid.com/images.frandroid.com/wp-content/uploads/2026/12/openai-skydive.jpg?resize=1200,675&key=8c974c4f",
-      "category": "IA & Tech",
-      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/apres-macos-skydive-de-chatgpt-arrive-sur-windows-15621e5627.html"
+      "title": "Vie chère en France, la mobilisation s’essouffle à l’approche de Noël",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20261220-vie-ch%C3%A8re-en-france-la-mobilisation-s-essouffle-%C3%A0-l-approche-de-no%C3%ABl",
+      "source": "France 24",
+      "publishedAt": "2026-12-20T10:32:58.000Z",
+      "summary": "Environ 73 000 personnes ont manifesté hier en France contre la vie chère, mais la mobilisation semble perdre en intensité à l’approche des fêtes. Dans plusieurs centres-villes, les forces de l’ordre restent très présentes, avec des contrôles ponctuels et un dispositif renforcé jusque dans certains centres commerciaux ",
+      "image": "https://s.france24.com/media/display/b6828810-fc5c-11f1-b87a-216aed18483f/w:1024/p:16x9/FR-20261220-101217-101326-CS.jpg",
+      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/vie-chere-en-france-la-mobilisation-s-essouffle-a-l-approche-de-noel-371fca1edb.html"
     },
     {
-      "title": "Mots de passe éparpillés entre navigateur et smartphone ? Voici comment tout réunir au même endroit [Sponso]",
-      "url": "https://www.frandroid.com/services/3367685_mots-de-passe-eparpilles-entre-navigateur-et-smartphone-voici-comment-tout-reunir-au-meme-endroit",
-      "source": "Frandroid",
-      "publishedAt": "2026-12-20T08:21:00.000Z",
-      "summary": "À force d'enregistrer vos mots de passe sur différents appareils, difficile de savoir où les retrouver. Avec Proton Pass, quelques manipulations suffisent pour remettre un peu d'ordre dans vos identifiants.",
-      "image": "https://img.frandroid.com/images.frandroid.com/wp-content/uploads/2026/12/proton-pass-une.png?resize=1200,675&key=d2333300",
-      "category": "IA & Tech",
-      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/mots-de-passe-eparpilles-entre-navigateur-et-smartphone-voici-comment-to-ccb373598e.html"
+      "title": "En Équateur, El Niño provoque des inondations meurtrières",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20261220-en-%C3%A9quateur-el-ni%C3%B1o-provoque-des-inondations-meurtri%C3%A8res",
+      "source": "France 24",
+      "publishedAt": "2026-12-20T10:28:12.000Z",
+      "summary": "De violentes inondations liées au phénomène El Niño frappent l’Équateur. Au moins 11 personnes ont été tuées et 12 autres sont portées disparues, tandis que les pluies ont provoqué d’importants dégâts dans plusieurs régions du pays. Reportage France 2.",
+      "image": "https://s.france24.com/media/display/0ebda010-fc5c-11f1-bd07-c96e65c7c051/w:1024/p:16x9/FR-20261220-101012-101130-CS.jpg",
+      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/en-equateur-el-nino-provoque-des-inondations-meurtrieres-d5d8c23d7b.html"
     },
     {
-      "title": "Des smartphones de plus en plus chers : la RAM recyclée peut-elle endiguer l’explosion des prix ?",
-      "url": "https://www.01net.com/actualites/des-smartphones-de-plus-en-plus-chers-la-ram-recyclee-peut-elle-endiguer-lexplosion-des-prix.html",
-      "source": "01net",
-      "publishedAt": "2026-12-20T08:00:24.000Z",
-      "summary": "Dessoudées de vieux téléphones, testées puis remises en service, des puces mémoire d'occasion gagnent les smartphones neufs. Plus de 50 millions d'appareils en embarqueraient en 2027. Face à des prix qui s'envolent, la rustine prend des airs de stratégie.",
-      "image": "https://www.01net.com/app/uploads/2026/12/Canva192012808-1344x896.jpg",
-      "category": "IA & Tech",
-      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/des-smartphones-de-plus-en-plus-chers-la-ram-recyclee-peut-elle-endiguer-975e09d8a7.html"
-    },
-    {
-      "title": "Toyota aurait résolu l’un des plus gros problèmes de la voiture à hydrogène avec une astuce toute simple",
-      "url": "https://www.01net.com/actualites/toyota-aurait-resolu-plus-gros-problemes-voiture-hydrogene-avec-astuce-toute-simple.html",
-      "source": "01net",
-      "publishedAt": "2026-12-20T07:02:17.000Z",
-      "summary": "Même si l’électrique domine désormais les ventes, Toyota semble bien décidé à développer l’hydrogène en affûtant activement cette technologie. Le dernier brevet déposé par la marque japonaise le prouve une nouvelle fois.",
-      "image": "https://www.01net.com/app/uploads/2026/12/toyota-mirai-1344x896.jpg",
-      "category": "IA & Tech",
-      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/toyota-aurait-resolu-l-un-des-plus-gros-problemes-de-la-voiture-a-hydrog-13cf282edf.html"
-    },
-    {
-      "title": "Dell 14S : ce laptop avec écran 2K et Intel Core 5 perd 20 % juste à temps pour Noël",
-      "url": "https://www.frandroid.com/bons-plans/3370629_dell-14s-ce-laptop-avec-ecran-2k-et-intel-core-5-perd-20-juste-a-temps-pour-noel",
-      "source": "Frandroid",
-      "publishedAt": "2026-12-20T06:22:00.000Z",
-      "summary": "Le Dell 14S est un laptop bien conscient de ses qualités et de ses défauts. Avec son Intel Core 5 320 et ses 8 Go de RAM, il se destine principalement à la bureautique. En ce moment, il est disponible pour moins de 650 euros sur Amazon.",
-      "image": "https://img.frandroid.com/images.frandroid.com/wp-content/uploads/2026/10/dell-14s-test-01.jpg?resize=1200,675&key=67249518",
-      "category": "IA & Tech",
-      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/dell-14s-ce-laptop-avec-ecran-2k-et-intel-core-5-perd-20-juste-a-temps-p-b3aa2a6b66.html"
+      "title": "Avec Eisenkot, Israël peut-il renouer durablement avec l’Europe ?",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20261220-avec-eisenkot-isra%C3%ABl-peut-il-renouer-durablement-avec-l-europe",
+      "source": "France 24",
+      "publishedAt": "2026-12-20T10:19:26.000Z",
+      "summary": "Le chef de la diplomatie française Jean-Noël Barrot est en visite en Israël, une semaine et demie après l’investiture du nouveau gouvernement. Paris dit espérer un changement radical de cap de la part des nouvelles autorités israéliennes, alors que les soutiens internationaux à cette nouvelle équipe se renforcent. Corr",
+      "image": "https://s.france24.com/media/display/5427a22a-fc5e-11f1-845a-216aed18483f/w:1024/p:16x9/2026-12-20T100618Z-635593890-RC2LBPAOEULI-RTRMADP-3-ISRAEL-FRANCE-FM-YAD-VASHEM.jpg",
+      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/avec-eisenkot-israel-peut-il-renouer-durablement-avec-l-europe-5baf672d8a.html"
     }
   ]
 }
