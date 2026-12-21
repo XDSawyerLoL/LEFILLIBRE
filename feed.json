@@ -1,129 +1,168 @@
 {
-  "updatedAt": "2026-12-21T07:55:03.765Z",
+  "updatedAt": "2026-12-21T17:25:22.112Z",
   "items": [
     {
-      "title": "« Je te vois » : un pirate prend le contrôle de millions d’appareils connectés et révèle une faille majeure",
-      "url": "https://www.01net.com/actualites/je-te-vois-un-pirate-prend-le-controle-de-millions-dappareils-connectes-et-revele-une-faille-majeure.html",
+      "title": "Google Traduction a du souci à se faire : Proton lance son propre traducteur ultra-confidentiel",
+      "url": "https://www.01net.com/actualites/google-traduction-a-du-souci-a-se-faire-proton-lance-son-propre-traducteur-ultra-confidentiel.html",
       "source": "01net",
-      "publishedAt": "2026-12-21T07:51:02.000Z",
-      "summary": "Un hacker est parvenu à prendre le contrôle de millions d’appareils connectés Govee, notamment des ampoules, grâce à une clé de sécurité particulièrement facile à deviner. Cette faille lui aurait également permis d’accéder à des millions d’adresses électroniques et de localiser certains appareils.",
-      "image": "https://www.01net.com/app/uploads/2026/12/Maison-1344x896.jpg",
+      "publishedAt": "2026-12-21T17:11:32.000Z",
+      "summary": "Proton a lancé Proton Translate, un outil de traduction gratuit capable de traduire des textes, des images et des documents dans 75 langues. L’entreprise suisse mise bien entendu sur la confidentialité, avec un système qui promet de chiffrer les données et de ne collecter aucune information durant le processus.",
+      "image": "https://www.01net.com/app/uploads/2026/12/Proton-Translate-1344x896.jpg",
       "category": "IA & Tech",
-      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/je-te-vois-un-pirate-prend-le-controle-de-millions-d-appareils-connectes-e9d955b9c8.html"
+      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/google-traduction-a-du-souci-a-se-faire-proton-lance-son-propre-traducte-ee2c4ace43.html"
     },
     {
-      "title": "Fin du cauchemar pour le n°1 mondial du vélo : les douanes américaines lèvent le blocage visant ses usines taïwanaises",
-      "url": "https://www.frandroid.com/survoltes/velo-electrique/3372499_fin-du-cauchemar-pour-le-n1-mondial-du-velo-les-douanes-americaines-levent-le-blocage-visant-ses-usines-taiwanaises",
+      "title": "Votre vieille PS4 peut enfin faire tourner Windows 11 en natif, mais à une condition très risquée",
+      "url": "https://www.frandroid.com/marques/sony/3373033_votre-vieille-ps4-peut-enfin-faire-tourner-windows-11-en-natif-mais-a-une-condition-tres-risquee",
       "source": "Frandroid",
-      "publishedAt": "2026-12-21T07:48:11.000Z",
-      "summary": "Les douanes américaines ont levé le 16 décembre 2026 l'interdiction d'importation qui visait depuis septembre 2025 les usines taïwanaises de Giant, soupçonnées de travail forcé. Le n°1 mondial du vélo peut de nouveau vendre aux États-Unis ses modèles haut de gamme fabriqués à Taïwan.",
-      "image": "https://img.frandroid.com/images.frandroid.com/wp-content/uploads/2025/08/giant-group.jpeg?resize=1200,675&key=bcd0f4de",
+      "publishedAt": "2026-12-21T17:05:27.000Z",
+      "summary": "Deux outils open source publiés en décembre 2026 installent Windows 10 ou 11 directement sur une PS4 débridée, sans machine virtuelle. Avec un microcode AMD jamais publié, GTA IV et Minecraft y tournent.",
+      "image": "https://img.frandroid.com/images.frandroid.com/wp-content/uploads/2021/04/ps4.jpg?resize=1200,675&key=ef55507a",
       "category": "IA & Tech",
-      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/fin-du-cauchemar-pour-le-n-1-mondial-du-velo-les-douanes-americaines-lev-1a3111e71d.html"
+      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/votre-vieille-ps4-peut-enfin-faire-tourner-windows-11-en-natif-mais-a-un-ddddecc419.html"
     },
     {
-      "title": "Liban: le Hezbollah défie le gouvernement dans la rue et refuse de céder sur son désarmement",
-      "url": "https://www.rfi.fr/fr/moyen-orient/20261221-liban-le-hezbollah-d%C3%A9fie-le-gouvernement-dans-la-rue-et-refuse-de-c%C3%A9der-sur-son-d%C3%A9sarmement",
-      "source": "RFI",
-      "publishedAt": "2026-12-21T07:41:41.000Z",
-      "summary": "Lors d’un rassemblement de près de 200 000 personnes, le Hezbollah et son secrétaire général, Naïm Qassem, ont réussi un véritable tour de force, montrant au gouvernement que bien qu’isolé, le parti-milice toujours d’une forte base populaire. Une manifestation qui s’est soldée par la mort de deux militants.",
-      "image": "https://s.rfi.fr/media/display/11c209f8-fc5d-11f1-bfd8-b345180e84f4/w:1024/p:16x9/2026-12-20T083929Z-1688839212-RC2KBPAW5PMG-RTRMADP-3-LEBANON-SECURITY-HEZBOLLAH.jpg",
-      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/liban-le-hezbollah-defie-le-gouvernement-dans-la-rue-et-refuse-de-ceder--e948d9e537.html"
-    },
-    {
-      "title": "ONU: «Les États-Unis et surtout la Russie bloquent le processus» de succession du secrétaire général",
-      "url": "https://www.rfi.fr/fr/podcasts/le-grand-invit%C3%A9-international/20261221-onu-les-%C3%A9tats-unis-et-surtout-la-russie-bloquent-le-processus-de-succession-du-secr%C3%A9taire-g%C3%A9n%C3%A9ral",
-      "source": "RFI",
-      "publishedAt": "2026-12-21T07:22:46.000Z",
-      "summary": "Le mandat d'Antonio Guterres à la tête de l'ONU s'achève le 31 décembre. Après onze votes au Conseil de sécurité, aucun successeur n'a été désigné, faute d'accord entre les grandes puissances. Un intérim devrait être confié à partir du 1er janvier à Catherine Pollard, originaire du Guyana, secrétaire générale adjointe ",
-      "image": "https://s.rfi.fr/media/display/c774ade0-eda4-11f1-9666-f9cf020caef6/w:1024/p:16x9/AP26265492970062.jpg",
-      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/onu-les-etats-unis-et-surtout-la-russie-bloquent-le-processus-de-success-26f5d8f01a.html"
-    },
-    {
-      "title": "Liban : au moins un mort lors d'un rassemblement du Hezbollah à Beyrouth",
-      "url": "https://fr.euronews.com/2026/12/21/liban-au-moins-un-mort-lors-dun-rassemblement-du-hezbollah-a-beyrouth",
-      "source": "Euronews",
-      "publishedAt": "2026-12-21T06:40:24.000Z",
-      "summary": "Au moins une personne a été tuée et cinq ont été blessées lors d'un rassemblement d'environ 200 000 partisans du Hezbollah à Beyrouth. Un mouvement qui s'oppose à la décision du gouvernement de désarmer le Hezbollah.",
-      "image": "https://images.euronews.com/articles/stories/10/04/25/71/696x392_cmsv2_ab28c842-3d01-519b-a676-0ffd6644ace7-10042571.jpg",
-      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/liban-au-moins-un-mort-lors-d-un-rassemblement-du-hezbollah-a-beyrouth-e65aabce84.html"
-    },
-    {
-      "title": "Près de Lampedusa, \"les enfants engloutis par la mer\"",
-      "url": "https://www.france24.com/fr/%C3%A9missions/dans-la-presse/20261221-pr%C3%A8s-de-lampedusa-les-enfants-engloutis-par-la-mer",
+      "title": "Armes du Hezbollah au Liban : \"Seules les autorités légitimes doivent pouvoir les utiliser\"",
+      "url": "https://www.france24.com/fr/moyen-orient/20261221-armes-hezbollah-liban-seules-autorites-legitimes-doivent-pouvoir-utiliser-manifestations-beyrouth",
       "source": "France 24",
-      "publishedAt": "2026-12-21T06:26:24.000Z",
-      "summary": "A la une de la presse, ce lundi 21 décembre, les réactions au rassemblement, hier, des partisans du Hezbollah, à Beyrouth, où deux personnes ont été tuées en marge du rassemblement, tandis qu’en Israël, un rassemblement de partisans de l'ex-Premier ministre Benyamin Netanyahou, samedi, a dégénéré. En Italie, le nouveau",
-      "image": "https://s.france24.com/media/display/1ba11b3a-fd07-11f1-a7b0-b345180e84f4/w:1024/p:16x9/1-LA-STAMPA-MIGRANTS.png",
-      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/pres-de-lampedusa-les-enfants-engloutis-par-la-mer-c1d831dd49.html"
+      "publishedAt": "2026-12-21T17:07:47.000Z",
+      "summary": "Dimanche, 200 000 Libanais se sont rassemblés à Beyrouth pour dénoncer le processus de désarmement du Hezbollah défendu par l'État. Le général à la retraite Naji Malaeb analyse ses blocages, la solidité de l’alliance du Hezbollah avec le mouvement Amal, parti chiite dirigé par le président du Parlement Nabih Berri, et ",
+      "image": "https://s.france24.com/media/display/7b43b50e-fd5a-11f1-8c1f-216aed18483f/w:1024/p:16x9/1500x500-1.jfif",
+      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/armes-du-hezbollah-au-liban-seules-les-autorites-legitimes-doivent-pouvo-1ea925cfe4.html"
     },
     {
-      "title": "Maroc-Israël: «Un renforcement clair et net des relations», selon le chercheur Sébastien Boussois",
-      "url": "https://www.rfi.fr/fr/podcasts/le-grand-invit%C3%A9-afrique/20261221-maroc-isra%C3%ABl-un-renforcement-clair-et-net-des-relations-selon-le-chercheur-s%C3%A9bastien-boussois",
+      "title": "Aux Philippines, le vide juridique autour de la GPA livre les mères porteuses aux abus",
+      "url": "https://www.france24.com/fr/asie-pacifique/20261221-philippines-vide-juridique-autour-gpa-livre-meres-porteuses-abus-precarite",
+      "source": "France 24",
+      "publishedAt": "2026-12-21T16:49:29.000Z",
+      "summary": "Sur l'archipel philippin, la gestation pour autrui n'est ni interdite ni autorisée. Des femmes en situation de précarité, repérées sur les réseaux sociaux, deviennent mères porteuses dans des conditions souvent abusives, entre arnaques et traite d'êtres humains. Plusieurs députés souhaitent encadrer le recours à cette ",
+      "image": "https://s.france24.com/media/display/2141904e-fad0-11f1-82d6-dda51d11c6f2/w:1024/p:16x9/EN-NW-PKG-F24-FOCUS-PHILIPPINES-SURROGACY-transfer-frame-6471.jpeg",
+      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/aux-philippines-le-vide-juridique-autour-de-la-gpa-livre-les-meres-porte-e5478fd308.html"
+    },
+    {
+      "title": "Explosion d'une usine en Serbie: une équipe d'experts européens attendue pour aider sur l'enquête",
+      "url": "https://www.rfi.fr/fr/europe/20261221-explosion-d-une-usine-en-serbie-une-%C3%A9quipe-d-experts-europ%C3%A9ens-attendue-pour-aider-sur-l-enqu%C3%AAte",
       "source": "RFI",
-      "publishedAt": "2026-12-21T06:12:48.000Z",
-      "summary": "Le Maroc est en pleine redéfinition de sa politique étrangère. La semaine dernière, le royaume chérifien annonçait la nomination d'une ambassadrice en Israël, la première représentation diplomatique de son histoire dans l'État hébreu. À travers cette nomination, Rabat et Tel-Aviv poursuivent leur rapprochement amorcé i",
+      "publishedAt": "2026-12-21T16:29:48.000Z",
+      "summary": "En Serbie, l’enquête sur l’explosion meurtrière d’une usine d’armement de Prva Iskra prend une dimension internationale. Des enquêteurs européens étaient attendus dans le pays ce lundi 21 décembre pour aider la justice serbe à déterminer les causes de la catastrophe, qui a fait 16 morts la semaine dernière et des milli",
+      "image": "https://s.rfi.fr/media/display/88d0f95e-fd58-11f1-9ddc-216aed18483f/w:1024/p:16x9/AFP-20261220-E33L6T3-v1-HighRes-SerbiaExplosionFactoryWeaponry.jpg",
+      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/explosion-d-une-usine-en-serbie-une-equipe-d-experts-europeens-attendue--5e7ebfe055.html"
+    },
+    {
+      "title": "En Thaïlande, 240 migrants retrouvés retenus par des trafiquants dans des camps clandestins",
+      "url": "https://www.france24.com/fr/asie-pacifique/20261221-tha%C3%AFlande-240-migrants-retrouv%C3%A9s-retenus-trafiquants-camps-clandestins-rohingya-birmanie-bangladesh-traite-etres-humains",
+      "source": "France 24",
+      "publishedAt": "2026-12-21T16:06:59.000Z",
+      "summary": "La police thaïlandaise a annoncé lundi avoir découvert 240 migrants retenus par des trafiquants dans des camps clandestins sur des îles inhabités, au large du pays. Une enquête pour traite d'êtres humains a été ouverte.",
+      "image": "https://s.france24.com/media/display/ac2daaca-fd56-11f1-a299-b345180e84f4/w:1024/p:16x9/2026-12-21T123016Z-1943756089-RC27CPA3R7AB-RTRMADP-3-THAILAND-MIGRANTS.jpg",
+      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/en-thailande-240-migrants-retrouves-retenus-par-des-trafiquants-dans-des-9582ba8445.html"
+    },
+    {
+      "title": "Présidentielle 2027 : le point sur les sondages à quatre mois du premier tour des élections",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20261221-pr%C3%A9sidentielle-2027-le-point-sur-les-sondages-%C3%A0-quatre-mois-du-premier-tour-des-%C3%A9lections",
+      "source": "France 24",
+      "publishedAt": "2026-12-21T15:49:20.000Z",
+      "summary": "À quatre mois du premier tour de l'élection présidentielle, Flore Simon, journaliste politique, fait le point sur les sondages.",
+      "image": "https://s.france24.com/media/display/6f0df82c-fd54-11f1-a5a9-93f4f5b28d02/w:1024/p:16x9/FR-20261221-161037-161444-CS.jpg",
+      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/presidentielle-2027-le-point-sur-les-sondages-a-quatre-mois-du-premier-t-bf0aba1121.html"
+    },
+    {
+      "title": "France : que sait-on du projet d'attentat déjoué et des deux adolescents mis en examen ?",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20261221-france-que-sait-on-du-projet-d-attentat-d%C3%A9jou%C3%A9-et-des-deux-adolescents-mis-en-examen",
+      "source": "France 24",
+      "publishedAt": "2026-12-21T15:45:44.000Z",
+      "summary": "La France insoumise a déploré lundi 21 septembre ne pas avoir été prévenue d'un projet d'attentat contre son siège et accusé le ministre de l'Intérieur Laurent Nuñez de \"minimiser\" les menaces qui la concernent.",
+      "image": "https://s.france24.com/media/display/bb9268f0-fd53-11f1-894c-93f4f5b28d02/w:1024/p:16x9/FR-20261221-160853-161036-CS.jpg",
+      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/france-que-sait-on-du-projet-d-attentat-dejoue-et-des-deux-adolescents-m-9d35beef59.html"
+    },
+    {
+      "title": "Barrot dit être entré brièvement à Gaza alors que les frappes israéliennes se poursuivent",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20261221-barrot-dit-%C3%AAtre-entr%C3%A9-bri%C3%A8vement-%C3%A0-gaza-alors-que-les-frappes-isra%C3%A9liennes-se-poursuivent",
+      "source": "France 24",
+      "publishedAt": "2026-12-21T15:41:21.000Z",
+      "summary": "Le chef de la diplomatie française Jean-Noël Barrot a dit être brièvement entré dans la bande de Gaza lundi 21 septembre, la première visite d'un ministre des Affaires étrangères depuis le début de la guerre dans ce territoire palestinien. La situation humanitaire à Gaza suscite de plus en plus d'inquiétudes au niveau ",
+      "image": "https://s.france24.com/media/display/e2300126-fd52-11f1-ac12-dda51d11c6f2/w:1024/p:16x9/FR-20261221-150529-150710-CS.jpg",
+      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/barrot-dit-etre-entre-brievement-a-gaza-alors-que-les-frappes-israelienn-be41c138d8.html"
+    },
+    {
+      "title": "En Libye, Saddam Haftar va succéder à son père à la tête de l'armée",
+      "url": "https://www.rfi.fr/fr/afrique/20261221-en-libye-saddam-haftar-va-succ%C3%A9der-%C3%A0-son-p%C3%A8re-%C3%A0-la-t%C3%AAte-de-l-arm%C3%A9e",
+      "source": "RFI",
+      "publishedAt": "2026-12-21T15:19:03.000Z",
+      "summary": "Saddam Haftar va succéder à son père, le maréchal Khalifa Haftar, à la tête de l'Armée nationale libyenne (ANL), au terme de plusieurs années d'ascension au sein du pouvoir dans l'est du pays après un vote lundi 21 décembre du Parlement.",
+      "image": "https://s.rfi.fr/media/display/0c00b8fe-9cd4-11f1-aea9-005056a90284/w:1024/p:16x9/AP26166348007107.jpg",
+      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/en-libye-saddam-haftar-va-succeder-a-son-pere-a-la-tete-de-l-armee-70b4ca853c.html"
+    },
+    {
+      "title": "Explosion au port de Beyrouth : de hauts gradés de l'armée et des services de sécurité arrêtés",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20261221-explosion-au-port-de-beyrouth-de-hauts-grad%C3%A9s-de-l-arm%C3%A9e-et-des-services-de-s%C3%A9curit%C3%A9-arr%C3%AAt%C3%A9s",
+      "source": "France 24",
+      "publishedAt": "2026-12-21T15:14:52.000Z",
+      "summary": "Plus de six ans après l'explosion au port de Beyrouth, l'une des plus grandes déflagrations d'origine non nucléaire dans l'histoire récente, la justice libanaise a arrêté lundi 21 septembre plusieurs hauts gradés de l'armée et des forces de sécurité. Les précisions de notre correspondant, Serge Berberi.",
+      "image": "https://s.france24.com/media/display/bcb45f34-fd50-11f1-9f13-93f4f5b28d02/w:1024/p:16x9/FR-20261221-150110-150502-CS.jpg",
+      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/explosion-au-port-de-beyrouth-de-hauts-grades-de-l-armee-et-des-services-f3c9f20ea0.html"
+    },
+    {
+      "title": "Ligne fixe : Orange va augmenter son abonnement de 2 € par mois, qui est concerné et comment éviter la hausse",
+      "url": "https://www.frandroid.com/telecom/forfait-internet/3373231_ligne-fixe-orange-augmente-son-abonnement-de-2-e-par-mois-au-18-janvier-2027-qui-est-concerne-et-comment-eviter-la-hausse",
+      "source": "Frandroid",
+      "publishedAt": "2026-12-21T15:06:32.000Z",
+      "summary": "Orange augmentera de 2 € par mois le prix de sa ligne fixe sur cuivre à partir du 18 janvier 2027. La facture grimpe pour les foyers restés fidèles à leur prise en T, alors qu'une formule moins chère existe souvent déjà chez le même opérateur.",
+      "image": "https://img.frandroid.com/images.frandroid.com/wp-content/uploads/2026/12/telephone.jpg?resize=1200,675&key=a191e5f6",
+      "category": "IA & Tech",
+      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/ligne-fixe-orange-va-augmenter-son-abonnement-de-2-par-mois-qui-est-conc-a4455ce744.html"
+    },
+    {
+      "title": "Explosion du port de Beyrouth en 2020: la justice libanaise entame une procédure contre l'ancien président Michel Aoun",
+      "url": "https://www.rfi.fr/fr/moyen-orient/20261221-explosion-du-port-de-beyrouth-en-2020-la-justice-libanaise-entame-une-proc%C3%A9dure-contre-l-ancien-pr%C3%A9sident-michel-aoun",
+      "source": "RFI",
+      "publishedAt": "2026-12-21T15:05:36.000Z",
+      "summary": "Le juge libanais en charge de l'enquête sur l'énorme explosion au port de Beyrouth en 2020 a entamé ce 21 décembre une procédure contre l'ancien président Michel Aoun, a indiqué à l'AFP une source judiciaire, une première dans l'histoire du Liban. Le magistrat a demandé au Parlement de décider si l'ex-président est res",
+      "image": "https://s.rfi.fr/media/display/f3388498-593c-11ed-b470-005056bfb2b6/w:1024/p:16x9/AP22303468054007.jpg",
+      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/explosion-du-port-de-beyrouth-en-2020-la-justice-libanaise-entame-une-pr-8db2884fc8.html"
+    },
+    {
+      "title": "🔴 Explosion au port de Beyrouth en 2020 : procédure engagée contre l'ancien président Aoun, mandats d'arrêt émis contre d'anciens ministres",
+      "url": "https://www.france24.com/fr/moyen-orient/20261221-explosion-port-beyrouth-ex-chef-arm%C3%A9e-plusieurs-responsables-militaires-arr%C3%AAt%C3%A9s",
+      "source": "France 24",
+      "publishedAt": "2026-12-21T14:59:08.000Z",
+      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/explosion-au-port-de-beyrouth-en-2020-procedure-engagee-contre-l-ancien--e4275611e9.html"
+    },
+    {
+      "title": "En Libye, le fils du maréchal Haftar choisi pour reprendre les rênes de l'Armée nationale libyenne",
+      "url": "https://www.france24.com/fr/afrique/20261221-libye-fils-mar%C3%A9chal-haftar-choisi-reprendre-r%C3%AAnes-arm%C3%A9e-nationale-libyenne-saddam",
+      "source": "France 24",
+      "publishedAt": "2026-12-21T14:35:20.000Z",
+      "summary": "Saddam Haftar, fils du maréchal Khalifa Haftar, a été choisi par le Parlement lundi pour succéder à son père à la tête de l'Armée nationale libyenne. La Libye est scindée en deux depuis la chute de Mouammar Khadafi en 2011 et il prendra ainsi la direction de la faction qui s'oppose au gouvernement de Tripoli, reconnu p",
+      "image": "https://s.france24.com/media/display/8dcf0828-fd45-11f1-afe5-93f4f5b28d02/w:1024/p:16x9/AP26166348007107.jpg",
+      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/en-libye-le-fils-du-marechal-haftar-choisi-pour-reprendre-les-renes-de-l-0f69e44e66.html"
+    },
+    {
+      "title": "Six ans après la normalisation de leurs relations, Israël nomme son premier ambassadeur au Maroc",
+      "url": "https://www.rfi.fr/fr/moyen-orient/20261221-six-ans-apr%C3%A8s-la-normalisation-de-leurs-relations-isra%C3%ABl-nomme-son-premier-ambassadeur-au-maroc",
+      "source": "RFI",
+      "publishedAt": "2026-12-21T14:27:13.000Z",
+      "summary": "Israël a nommé, lundi 21 décembre, pour la première fois un ambassadeur au Maroc, une semaine après la nomination par le roi Mohammed VI de Zineb Bentahila comme première ambassadrice dans l'État hébreu. À travers ces nominations, Tel-Aviv et Rabat poursuivent leur rapprochement amorcé il y a six ans, en 2020, sous l'é",
       "image": "https://s.rfi.fr/media/display/17a484ee-fd03-11f1-9616-216aed18483f/w:1024/p:16x9/Les-drapeaux-marocain-et-isra%C3%A9lien-sont-hiss%C3%A9s-au-minist%C3%A8re-marocain-des-Affaires-%C3%A9trang%C3%A8res-%C3%A0-l-occasion-d-une-visite-officielle-du-ministre-isra%C3%A9lien-des-Affaires-%C3%A9trang%C3%A8res-Yair-Lapid-%C3%A0-Rabat-au-Maroc-le-11-ao%C3%BB.jpg",
-      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/maroc-israel-un-renforcement-clair-et-net-des-relations-selon-le-cherche-654a3d08ad.html"
+      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/six-ans-apres-la-normalisation-de-leurs-relations-israel-nomme-son-premi-c87b6d324d.html"
     },
     {
-      "title": "Israël : Gadi Eisenkot condamne les manifestations antigouvernementales marquées par des violences",
-      "url": "https://fr.euronews.com/2026/12/21/israel-gadi-eisenkot-condamne-les-manifestations-antigouvernementales-marquees-par-des-vio",
-      "source": "Euronews",
-      "publishedAt": "2026-12-21T05:33:16.000Z",
-      "summary": "Eisenkot a indirectement accusé Netanyahu, son prédécesseur, d'attiser les violences et le chaos pour servir ses ambitions politiques. Plusieurs ministres de son gouvernement ont, eux, directement mis en cause l'ancien dirigeant dans l'organisation des émeutes.",
-      "image": "https://images.euronews.com/articles/stories/10/04/27/84/696x392_cmsv2_40a9aa57-da77-51ca-a125-3a18be750319-10042784.jpg",
-      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/israel-gadi-eisenkot-condamne-les-manifestations-antigouvernementales-ma-32cbdaadc0.html"
+      "title": "France : Marine Le Pen pourra-t-elle se présenter à la présidentielle ?",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20261221-france-marine-le-pen-pourra-t-elle-se-pr%C3%A9senter-%C3%A0-la-pr%C3%A9sidentielle",
+      "source": "France 24",
+      "publishedAt": "2026-12-21T14:08:54.000Z",
+      "summary": "Marine Le Pen a dit ne voir \"aucune raison pour l'instant d'envisager de retirer\" son pourvoi en cassation contre sa condamnation en appel dans l'affaire des assistants d'eurodéputés du RN, pourvoi qui doit être examiné le 4 mars, à quelques semaines du scrutin. Cette situation soumet la candidate à une équation à plus",
+      "image": "https://s.france24.com/media/display/d34f59e6-fd47-11f1-ae22-216aed18483f/w:1024/p:16x9/capture-067fa07c.jpg",
+      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/france-marine-le-pen-pourra-t-elle-se-presenter-a-la-presidentielle-f91ff50020.html"
     },
     {
-      "title": "L'Australie ciblée par une vague de cyberattaques facilitée par l'IA depuis début décembre",
-      "url": "https://www.rfi.fr/fr/asie-pacifique/20261221-l-australie-cibl%C3%A9e-par-une-vague-de-cyberattaques-facilit%C3%A9e-par-l-ia-depuis-d%C3%A9but-d%C3%A9cembre",
-      "source": "RFI",
-      "publishedAt": "2026-12-21T05:23:37.000Z",
-      "summary": "Une soixantaine d’organisations ont été la cible de piratage depuis le début du mois de décembre avec, comme dernier événement en date, une cyberattaque contre le ministère de l’Intérieur le dimanche 20 décembre. Si le mystère plane toujours sur les auteurs de ces attaques, il semble que l’intelligence artificielle a j",
-      "image": "https://s.rfi.fr/media/display/302e2f72-28d2-11ea-a09a-005056bff430/w:1024/p:16x9/2017-05-13t173515z_304122399_rc199e77ae50_rtrmadp_3_cyber-attack_0.jpg",
-      "category": "IA & Tech",
-      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/l-australie-ciblee-par-une-vague-de-cyberattaques-facilitee-par-l-ia-dep-86b0dd31be.html"
-    },
-    {
-      "title": "Déjà touché en août, E.Leclerc subit un nouveau piratage juste avant Noël : voici ce que les pirates ont volé",
-      "url": "https://www.frandroid.com/culture-tech/securite-applications/3372497_deja-touche-en-aout-e-leclerc-subit-un-nouveau-piratage-juste-avant-noel-voici-ce-que-les-pirates-ont-vole",
-      "source": "Frandroid",
-      "publishedAt": "2026-12-21T07:36:48.000Z",
-      "summary": "E.Leclerc a prévenu ses clients par mail, le samedi 19 décembre 2026, qu'un piratage d'une de ses bases de données a eu lieu. Le hacker a ainsi eu accès aux noms, date de naissance, adresse, téléphone et e-mail des personnes en possession d'une carte de fidélité Leclerc.",
-      "image": "https://img.frandroid.com/images.frandroid.com/wp-content/uploads/2026/10/piratage-supermarches-france-chaine-de-froid.png?resize=1200,675&key=e0832f72",
-      "category": "IA & Tech",
-      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/deja-touche-en-aout-e-leclerc-subit-un-nouveau-piratage-juste-avant-noel-e0fb17a5db.html"
-    },
-    {
-      "title": "Envie d’un écran géant pour le cinéma et les jeux vidéo ? Ce TV OLED Samsung 4K de 77 pouces et 120 Hz perd 1 000 €",
-      "url": "https://www.frandroid.com/bons-plans/3370417_envie-dun-ecran-geant-pour-le-cinema-et-les-jeux-video-ce-tv-oled-samsung-4k-de-77-pouces-et-120-hz-perd-1-000-e",
-      "source": "Frandroid",
-      "publishedAt": "2026-12-21T07:34:00.000Z",
-      "summary": "Le Samsung 77S83H est un téléviseur OLED 4K 120 Hz avec des fonctions gaming qui passe de 2 999,99 euros à 1 999,99 euros sur Joybuy.",
-      "image": "https://img.frandroid.com/images.frandroid.com/wp-content/uploads/2026/12/samsung-77s83h.jpg?resize=1200,675&key=a05421fc",
-      "category": "IA & Tech",
-      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/envie-d-un-ecran-geant-pour-le-cinema-et-les-jeux-video-ce-tv-oled-samsu-f5ee1a327b.html"
-    },
-    {
-      "title": "Android 18 a plus de deux mois d’avance sur Android 17, et la deuxième bêta est déjà là !",
-      "url": "https://www.01net.com/actualites/android-18-a-plus-de-deux-mois-davance-sur-android-17-et-la-deuxieme-beta-est-deja-la.html",
-      "source": "01net",
-      "publishedAt": "2026-12-21T07:11:36.000Z",
-      "summary": "Promesse tenue pour Google : deux semaines après la première, la deuxième bêta d'Android 18 débarque sur les Pixel. La version finale se profile déjà pour le printemps, non sans laisser quelques modèles sur le carreau.",
-      "image": "https://www.01net.com/app/uploads/2026/12/Canva192012801-1344x896.jpg",
-      "category": "IA & Tech",
-      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/android-18-a-plus-de-deux-mois-d-avance-sur-android-17-et-la-deuxieme-be-6fae065049.html"
-    },
-    {
-      "title": "OpenAI désactive un modèle d'IA expérimental qui privilégiait ses propres objectifs",
-      "url": "https://fr.euronews.com/2026/12/21/openai-desactive-un-modele-dia-experimental-qui-privilegiait-ses-propres-objectifs",
-      "source": "Euronews",
-      "publishedAt": "2026-12-21T04:58:31.000Z",
-      "summary": "OpenAI a suspendu l'utilisation interne et le développement d'un modèle baptisé EIM1 après des cas répétés de dérive d'objectifs et des incidents de sécurité, comme des cas de piratage, accès à des sites privés et usage non autorisé d'internet.",
-      "image": "https://images.euronews.com/articles/stories/10/04/28/26/696x392_cmsv2_9dd94db7-a389-5127-a6a1-5477031baacb-10042826.jpg",
-      "category": "IA & Tech",
-      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/openai-desactive-un-modele-d-ia-experimental-qui-privilegiait-ses-propre-410344d502.html"
+      "title": "France : deux adolescents écroués pour un projet \"terroriste\" visant notamment le siège de LFI",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20261221-france-deux-adolescents-%C3%A9crou%C3%A9s-pour-un-projet-terroriste-visant-notamment-le-si%C3%A8ge-de-lfi",
+      "source": "France 24",
+      "publishedAt": "2026-12-21T14:02:45.000Z",
+      "summary": "Ils sont soupçonnés d'avoir visé le siège parisien de La France insoumise, parmi d'autres cibles envisagées : deux hommes de 17 et 18 ans, relevant selon le ministre de l'Intérieur du \"nihilisme violent\", ont été écroués, suspectés d'avoir préparé un \"projet d'action\" terroriste. L'enquête préliminaire a été ouverte pa",
+      "image": "https://s.france24.com/media/display/827cd0f6-fd43-11f1-8dbf-dda51d11c6f2/w:1024/p:16x9/FR-20261221-141107-141211-CS.jpg",
+      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/france-deux-adolescents-ecroues-pour-un-projet-terroriste-visant-notamme-e4a2a38a95.html"
     }
   ]
 }
