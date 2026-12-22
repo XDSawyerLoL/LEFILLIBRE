@@ -1,172 +1,175 @@
 {
-  "updatedAt": "2026-12-22T11:53:52.535Z",
+  "updatedAt": "2026-12-22T18:32:29.806Z",
   "items": [
     {
-      "title": "Stationnement : pourquoi des milliers de places vont disparaître avant le 31 décembre",
-      "url": "https://www.01net.com/actualites/stationnement-pourquoi-des-milliers-places-vont-disparaitre-avant-31-decembre.html",
-      "source": "01net",
-      "publishedAt": "2026-12-22T11:47:16.000Z",
-      "summary": "D'ici le 31 décembre 2026, toutes les communes de France devront avoir supprimé les places de parking situées moins de cinq mètres avant un passage piéton. À Lille, où 98 % des carrefours ont déjà été transformés, la facture s’élève à 3 millions d'euros.",
-      "image": "https://www.01net.com/app/uploads/2026/12/voiture-stationnement-parking-1344x896.jpg",
+      "title": "J’ai testé la batterie solaire Jackery Explorer 2000 v2 : parfaite pour mon radiateur, moins bonne pour mes NAS",
+      "url": "https://www.frandroid.com/survoltes/energie/batteries-et-panneaux-solaires/3374867_jai-teste-la-batterie-solaire-jackery-explorer-2000-v2-parfaite-pour-mon-radiateur-moins-bonne-pour-mes-nas",
+      "source": "Frandroid",
+      "publishedAt": "2026-12-22T18:19:48.000Z",
+      "summary": "Avec l'Explorer 2000 v2, Jackery range 2 kWh de batterie et 2 200 W de puissance dans une station de 17,5 kg vendue 949 €. Je l'ai passée au même banc que l'Anker Solix S2000. Voici mon avis sur cette batterie solaire portable qui a beaucoup de points positifs, et quelques points négatifs.",
+      "image": "https://img.frandroid.com/images.frandroid.com/wp-content/uploads/2026/12/jackery-explorer-2000-v2-00003.jpeg?resize=1200,675&key=6b44b226",
       "category": "IA & Tech",
-      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/stationnement-pourquoi-des-milliers-de-places-vont-disparaitre-avant-le--23ab7131f2.html"
+      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/j-ai-teste-la-batterie-solaire-jackery-explorer-2000-v2-parfaite-pour-mo-d8bcc6863b.html"
     },
     {
-      "title": "Les sculpteurs de neige de Changbai glissent du Cloud Top Heavenly Palace",
-      "url": "https://fr.euronews.com/video/2026/12/22/les-sculpteurs-de-neige-de-changbai-glissent-du-cloud-top-heavenly-palace",
-      "source": "Euronews",
-      "publishedAt": "2026-12-22T11:30:41.000Z",
-      "summary": "Au palais céleste Cloud Top du mont Changbai, des ouvriers se détendent en glissant sur les pentes enneigées tout en façonnant un vaste monde de glace The Lost Tomb pour un festival en 2026.",
-      "image": "https://images.euronews.com/articles/stories/10/04/47/32/696x392_cmsv2_269735b2-9ae7-5a9e-908f-1937a382c8d5-10044732.jpg",
+      "title": "« Un hiver suffit parfois » : le numéro un européen des aspirateurs robots est en difficulté, un géant chinois vole à son secours",
+      "url": "https://www.frandroid.com/marques/dreame/3375181_un-hiver-suffit-parfois-le-numero-un-europeen-des-aspirateurs-robots-est-en-difficulte-un-geant-chinois-vole-a-son-secours",
+      "source": "Frandroid",
+      "publishedAt": "2026-12-22T17:54:04.000Z",
+      "summary": "Dreame a livré plus d’un aspirateur robot sur trois en Europe sur les neuf premiers mois de 2026. Mais, en Chine, la marque peine à payer ses fournisseurs. Le géant du commerce en ligne JD.com vient d’annoncer qu’il allait lui apporter de l’argent frais.",
+      "image": "https://img.frandroid.com/images.frandroid.com/wp-content/uploads/2026/09/dreame-l50s-pro-ultra-1.jpg?resize=1200,675&key=bc579375",
       "category": "IA & Tech",
-      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/les-sculpteurs-de-neige-de-changbai-glissent-du-cloud-top-heavenly-palac-aa4fb87080.html"
+      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/un-hiver-suffit-parfois-le-numero-un-europeen-des-aspirateurs-robots-est-35ee149cb9.html"
     },
     {
-      "title": "Le Premier ministre israélien Eisenkot se rend aux États-Unis pour rencontrer Donald Trump",
-      "url": "https://www.france24.com/fr/vid%C3%A9o/20261222-le-premier-ministre-isra%C3%A9lien-eisenkot-se-rend-aux-%C3%A9tats-unis-pour-rencontrer-donald-trump",
-      "source": "France 24",
-      "publishedAt": "2026-12-22T10:49:12.000Z",
-      "summary": "Le président américain Donald Trump reçoit ⁠le 22 décembre dans sa résidence ​de Mar-a-Lago le nouveau Premier ministre israélien Gadi Eisenkot pour leur première rencontre en personne, lors de laquelle les deux dirigeants pourraient façonner leur gestion commune de conflits au Moyen-Orient.",
-      "image": "https://s.france24.com/media/display/68b91e76-fdf3-11f1-bcc8-216aed18483f/w:1024/p:16x9/FR-20261222-110550-110704-CS.jpg",
-      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/le-premier-ministre-israelien-eisenkot-se-rend-aux-etats-unis-pour-renco-779314f133.html"
-    },
-    {
-      "title": "Emmanuel Macron rencontre des maires de villes et villages dans le sud du Liban",
-      "url": "https://www.france24.com/fr/vid%C3%A9o/20261222-emmanuel-macron-rencontre-des-maires-de-villes-et-villages-dans-le-sud-du-liban",
-      "source": "France 24",
-      "publishedAt": "2026-12-22T10:40:55.000Z",
-      "summary": "Après un déplacement hautement symbolique auprès des Casques bleus français dans le sud du Liban, Emmanuel Macron doit rencontrer mardi 22 décembre à Beyrouth le président Joseph Aoun, mis sous pression par le Hezbollah qui refuse de se laisser désarmer, pour lui apporter son soutien et préparer l'après-Finul. Le prési",
-      "image": "https://s.france24.com/media/display/e6994114-fdf2-11f1-8d03-c96e65c7c051/w:1024/p:16x9/FR-20261222-110115-110524-CS.jpg",
-      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/emmanuel-macron-rencontre-des-maires-de-villes-et-villages-dans-le-sud-d-6d58311aa9.html"
-    },
-    {
-      "title": "Le Conseil de sécurité de l'ONU recommande Catherine Pollard pour prendre la direction par intérim",
-      "url": "https://www.france24.com/fr/vid%C3%A9o/20261222-le-conseil-de-s%C3%A9curit%C3%A9-de-l-onu-recommande-catherine-pollard-pour-prendre-la-direction-par-int%C3%A9rim",
-      "source": "France 24",
-      "publishedAt": "2026-12-22T10:23:27.000Z",
-      "summary": "Le Conseil de sécurité de l'ONU, ne parvenant pas à désigner un nouveau secrétaire général, s'est accordé le 21 décembre pour recommander Catherine Pollard, une haute responsable chargée de la gestion de l'organisation, pour assurer la direction par intérim des Nations unies. Sa nomination doit désormais être approuvée",
-      "image": "https://s.france24.com/media/display/f8745da8-fdeb-11f1-ae4c-216aed18483f/w:1024/p:16x9/FR-20261222-100543-100725-CS.jpg",
-      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/le-conseil-de-securite-de-l-onu-recommande-catherine-pollard-pour-prendr-cfd0b249da.html"
-    },
-    {
-      "title": "La ministre allemande de l'Économie souhaite moins de régulations de la part de l'UE",
-      "url": "https://fr.euronews.com/2026/12/22/la-ministre-allemande-de-leconomie-souhaite-moins-de-regulations-de-la-part-de-lue",
-      "source": "Euronews",
-      "publishedAt": "2026-12-22T10:17:00.000Z",
-      "summary": "IA, start-ups de défense, capitaux privés et nouvelle approche du nucléaire : Katherina Reiche, ministre de l'Économie et de l'Énergie, membre de l'Union chrétienne-démocrate, explique à Euronews comment l'Allemagne peut redevenir un moteur économique et pourquoi l'UE doit limiter ses régulations.",
-      "image": "https://images.euronews.com/articles/stories/10/04/09/46/696x392_cmsv2_f4c5a51b-a002-5f22-ac31-ebf00c058f66-10040946.jpg",
-      "category": "IA & Tech",
-      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/la-ministre-allemande-de-l-economie-souhaite-moins-de-regulations-de-la--f67fcc112a.html"
-    },
-    {
-      "title": "Egypte : une tombe liée à la famille de Ramsès II découverte au sud du Caire",
-      "url": "https://www.france24.com/fr/vid%C3%A9o/20261222-egypte-une-tombe-li%C3%A9e-%C3%A0-la-famille-de-rams%C3%A8s-ii-d%C3%A9couverte-au-sud-du-caire",
-      "source": "France 24",
-      "publishedAt": "2026-12-22T10:14:28.000Z",
-      "summary": "Des archéologues ont révélé au sud du Caire une tombe liée à la famille royale de l'un des pharaons les plus illustres de l'Égypte antique, Ramsès II, a annoncé le gouvernement.",
-      "image": "https://s.france24.com/media/display/b5e68d14-fdee-11f1-82e5-b345180e84f4/w:1024/p:16x9/FR-20261222-101254-101425-CS.jpg",
-      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/egypte-une-tombe-liee-a-la-famille-de-ramses-ii-decouverte-au-sud-du-cai-4abb23afa4.html"
-    },
-    {
-      "title": "Procès Bolloré: l'opposant togolais Jean-Pierre Fabre demande des comptes à Faure Gnassingbé",
-      "url": "https://www.rfi.fr/fr/afrique/20261222-proc%C3%A8s-bollor%C3%A9-l-opposant-togolais-jean-pierre-fabre-demande-des-comptes-%C3%A0-faure-gnassingb%C3%A9",
+      "title": "Russie: le détournement satirique d'un site administratif, pour demander... à se faire fusiller",
+      "url": "https://www.rfi.fr/fr/europe/20261222-russie-le-d%C3%A9tournement-satirique-d-un-site-administratif-pour-demander-%C3%A0-se-faire-fusiller",
       "source": "RFI",
-      "publishedAt": "2026-12-22T10:11:12.000Z",
-      "summary": "Alors que le procès de Vincent Bolloré s'est achevé à Paris, l'opposant togolais Jean-Pierre Fabre demande des comptes sur l'impact de cette affaire sur la vie politique togolaise. L'homme d'affaires français est accusé d'avoir corrompu, il y a 15 ans, le président Faure Gnassingbé, notamment en sous-facturant des pres",
-      "image": "https://s.rfi.fr/media/display/e194288a-7ed6-11ee-9a63-005056bf30b7/w:1024/p:16x9/000_S87VX.jpg",
-      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/proces-bollore-l-opposant-togolais-jean-pierre-fabre-demande-des-comptes-d30bb083af.html"
+      "publishedAt": "2026-12-22T18:26:13.000Z",
+      "summary": "En Russie, une version parodique du site gouvernemental dédié aux démarches administratives propose aux internautes de réserver un créneau pour se faire fusiller. Une blague pleine d'humour noir, derrière laquelle se cache aussi une critique de l'administration, partie d'un post devenu viral sur les réseaux sociaux.",
+      "image": "https://s.rfi.fr/media/display/ae2bf91a-fe20-11f1-9d32-dda51d11c6f2/w:1024/p:16x9/AP23101617770038.jpg",
+      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/russie-le-detournement-satirique-d-un-site-administratif-pour-demander-a-46bd62f697.html"
     },
     {
-      "title": "En Équateur, la ville de San Vicente demande plus d'aide après la mort de 19 morts dans des inondations",
-      "url": "https://fr.euronews.com/2026/12/22/en-equateur-la-ville-de-san-vicente-demande-plus-daide-apres-la-mort-de-19-morts-dans-des-",
+      "title": "Face à la menace américaine, «Cuba est très isolée sur le plan militaire»",
+      "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261222-face-%C3%A0-la-menace-am%C3%A9ricaine-cuba-est-tr%C3%A8s-isol%C3%A9e-sur-le-plan-militaire",
+      "source": "RFI",
+      "publishedAt": "2026-12-22T18:19:40.000Z",
+      "summary": "La crainte d’une intervention américaine grandit à Cuba. Les États-Unis poursuivent des exercices militaires initiés le lundi 21 décembre près de Guantánamo, la base américaine à Cuba. Selon le média américain CNN, l'administration Trump étudie la possibilité d'une opération militaire sur l'île. Margault François, cher",
+      "image": "https://s.rfi.fr/media/display/a56f52ca-fe31-11f1-8034-93f4f5b28d02/w:1024/p:16x9/AP26086608584505.jpg",
+      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/face-a-la-menace-americaine-cuba-est-tres-isolee-sur-le-plan-militaire-9a909d2235.html"
+    },
+    {
+      "title": "Macron au micro de France 24 : \"Il ne peut pas y avoir de vide sécuritaire au Sud-Liban",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20261222-macron-au-micro-de-france-24-il-ne-peut-pas-y-avoir-de-vide-s%C3%A9curitaire-au-sud-liban",
+      "source": "France 24",
+      "publishedAt": "2026-12-22T18:16:36.000Z",
+      "summary": "Emmanuel Macron s’est exprimé au micro de France 24 sur le tarmac de l’aéroport de Beyrouth à l’issue d’une visite de deux jours au Liban auprès des Casques bleus français et lors de laquelle il s’est entretenu avec son homologue Joseph Aoun.Le chef de l’État français dit vouloir engager le dialogue avec le Premier min",
+      "image": "https://s.france24.com/media/display/a9fa40e6-fe33-11f1-b558-b345180e84f4/w:1024/p:16x9/minia-liban-2.jpg",
+      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/macron-au-micro-de-france-24-il-ne-peut-pas-y-avoir-de-vide-securitaire--2f7ca078f6.html"
+    },
+    {
+      "title": "Oubliez l’agent IA qui travaille pendant votre sommeil, Mistral réfléchit déjà à l’étape suivante",
+      "url": "https://www.frandroid.com/culture-tech/intelligence-artificielle/3372381_oubliez-lagent-ia-qui-travaille-pendant-votre-sommeil-mistral-reflechit-deja-a-letape-suivante",
+      "source": "Frandroid",
+      "publishedAt": "2026-12-22T17:45:54.000Z",
+      "summary": "Combien d’IA faut-il pour organiser deux semaines de vacances en Chine&nbsp;? Chez Mistral, Pierre Stock s’intéresse aux «&nbsp;essaims&nbsp;», des équipes d’agents capables de se répartir le travail. Encore faut-il savoir quand les laisser travailler à plusieurs et quand les renvoyer chez eux.",
+      "image": "https://img.frandroid.com/images.frandroid.com/wp-content/uploads/2026/12/mistral-vibe.png?resize=1200,675&key=b5353f87",
+      "category": "IA & Tech",
+      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/oubliez-l-agent-ia-qui-travaille-pendant-votre-sommeil-mistral-reflechit-fa5465cf25.html"
+    },
+    {
+      "title": "Volodymyr Zelensky et Donald Trump se sont entretenus avant les trêves de fin d'année en Ukraine",
+      "url": "https://www.rfi.fr/fr/europe/20261222-volodymyr-zelensky-et-donald-trump-se-sont-entretenus-avant-les-tr%C3%AAves-de-fin-d-ann%C3%A9e-en-ukraine",
+      "source": "RFI",
+      "publishedAt": "2026-12-22T17:31:45.000Z",
+      "summary": "Le président Volodymyr Zelensky a indiqué mardi 22 décembre avoir discuté au téléphone avec son homologue américain Donald Trump, à la veille du premier des trois cessez-le-feu qui doivent entrer en vigueur en Ukraine, à l'occasion des fêtes de fin d'année.",
+      "image": "https://s.rfi.fr/media/display/d8ecf244-b6b8-11f1-8067-e554abee39f5/w:1024/p:16x9/AP26265676242751.jpg",
+      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/volodymyr-zelensky-et-donald-trump-se-sont-entretenus-avant-les-treves-d-0ab086b348.html"
+    },
+    {
+      "title": "Images aériennes d'une ville équatorienne ensevelie après des glissements meurtriers",
+      "url": "https://fr.euronews.com/video/2026/12/22/images-aeriennes-dune-ville-equatorienne-ensevelie-apres-des-glissements-meurtriers",
       "source": "Euronews",
-      "publishedAt": "2026-12-22T09:55:28.000Z",
-      "summary": "À l'origine de ces pluies torrentielles, El Niño, phénomène climatique cyclique, qui réchauffe les eaux du Pacifique équatorial. Particulièrement intense cette année, il risque de se prolonger encore quelques mois.",
-      "image": "https://images.euronews.com/articles/stories/10/04/45/49/696x392_cmsv2_891dafce-c6ce-54a2-ba0f-b3be9a421aaf-10044549.jpg",
-      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/en-equateur-la-ville-de-san-vicente-demande-plus-d-aide-apres-la-mort-de-d330120ace.html"
+      "publishedAt": "2026-12-22T17:30:16.000Z",
+      "summary": "Des coulées de boue à San Vicente, en Équateur, ont fait 19 morts, enseveli des maisons sous les décombres et laissé une personne portée disparue, tandis que habitants et secouristes luttent en état d'urgence.",
+      "image": "https://images.euronews.com/articles/stories/10/04/53/37/696x392_cmsv2_6f89d13f-d842-5456-b056-f38bf34fc73d-10045337.jpg",
+      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/images-aeriennes-d-une-ville-equatorienne-ensevelie-apres-des-glissement-dfca3c764c.html"
+    },
+    {
+      "title": "Pollution du Mapocho au Chili: «Le système politique est très permissif en matière environnementale»",
+      "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261222-pollution-du-mapocho-au-chili-le-syst%C3%A8me-politique-est-tr%C3%A8s-permissif-en-mati%C3%A8re-environnementale",
+      "source": "RFI",
+      "publishedAt": "2026-12-22T17:24:09.000Z",
+      "summary": "Pour la chercheuse Cécile Faliès, la catastrophe environnementale en cours à Santiago est le résultat de plus de 30 ans d’inaction gouvernementale.",
+      "image": "https://s.rfi.fr/media/display/450f6be6-fe2b-11f1-ac6d-dda51d11c6f2/w:1024/p:16x9/2026-12-22T152750Z-362766554-RC23DPASCQRH-RTRMADP-3-CHILE-MINING-ANGLOAMERICAN.jpg",
+      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/pollution-du-mapocho-au-chili-le-systeme-politique-est-tres-permissif-en-7545f2d5b7.html"
+    },
+    {
+      "title": "Projet d'attentat déjoué en France : Qu'est-ce que la mouvance du \"nihilisme violent\" ?",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20261222-projet-d-attentat-d%C3%A9jou%C3%A9-en-france-qu-est-ce-que-la-mouvance-du-nihilisme-violent",
+      "source": "France 24",
+      "publishedAt": "2026-12-22T17:13:58.000Z",
+      "summary": "Ils sont soupçonnés d'avoir visé le siège parisien de LFI, parmi d'autres cibles envisagées : deux hommes de 17 et 18 ans, relevant selon le ministre de l'Intérieur du \"nihilisme violent\", ont été écroués, suspectés d'avoir préparé un \"projet d'action\" terroriste. Qu'est-ce que le nihilisme violent ? Pour en parler, La",
+      "image": "https://s.france24.com/media/display/50dfb50e-fe29-11f1-9c55-216aed18483f/w:1024/p:16x9/FR-20261221-200901-201420-CS.jpg",
+      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/projet-d-attentat-dejoue-en-france-qu-est-ce-que-la-mouvance-du-nihilism-7795984f87.html"
+    },
+    {
+      "title": "L'AFD au pouvoir en Saxe-Anhalt, un laboratoire pour l'extrême-droite ?",
+      "url": "https://www.france24.com/fr/%C3%A9missions/le-d%C3%A9bat/20261222-l-afd-au-pouvoir-en-saxe-anhalt-un-laboratoire-pour-l-extr%C3%AAme-droite",
+      "source": "France 24",
+      "publishedAt": "2026-12-22T17:07:59.000Z",
+      "summary": "L'extrême droite allemande, qui a décroché la semaine passée sa première région, a annoncé mardi la création immédiate en Saxe-Anhalt d'un service chargé de la \"remigration\" et d'autres mesures marquant un tournant radical dans la politique migratoire de cette région. Le parti considère sa victoire en Saxe-Anhalt comme",
+      "image": "https://s.france24.com/media/display/d56e3202-f4d1-11f1-a90b-79671445f994/w:1024/p:16x9/AP26342435314460.jpg",
+      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/l-afd-au-pouvoir-en-saxe-anhalt-un-laboratoire-pour-l-extreme-droite-88bf0f664c.html"
+    },
+    {
+      "title": "Pour la fin d’année, Boulanger brade à -25 % ce pack généreux avec le Xiaomi 17T, des écouteurs et un tracker Bluetooth",
+      "url": "https://www.frandroid.com/bons-plans/3308315_pour-la-fin-dannee-boulanger-brade-a-25-ce-pack-genereux-avec-le-xiaomi-17t-des-ecouteurs-et-un-tracker-bluetooth",
+      "source": "Frandroid",
+      "publishedAt": "2026-12-22T16:58:00.000Z",
+      "summary": "Vous cherchez le pack idéal pour renouveler votre équipement avant la fin de l'année ? Boulanger propose un lot Xiaomi complet à un tarif particulièrement attractif. Au programme : un smartphone solide avec le Xiaomi 17T, des écouteurs sans fil et un tracker Bluetooth pour ne plus rien égarer. L'ensemble passe ainsi de",
+      "image": "https://img.frandroid.com/images.frandroid.com/wp-content/uploads/2026/11/pack-xiaomi-17t.jpg?resize=1200,675&key=420be037",
+      "category": "IA & Tech",
+      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/pour-la-fin-d-annee-boulanger-brade-a-25-ce-pack-genereux-avec-le-xiaomi-bbede37ea0.html"
+    },
+    {
+      "title": "Fnac, E.Leclerc, Cdiscount… vos données ont fuité ? Ce que la Cnil vous conseille de vérifier",
+      "url": "https://www.01net.com/actualites/fnac-e-leclerc-cdiscount-vos-donnees-ont-fuite-le-reglage-que-la-cnil-vous-conseille-de-verifier.html",
+      "source": "01net",
+      "publishedAt": "2026-12-22T16:46:15.000Z",
+      "summary": "Les fuites de données se multiplient à l'approche de Noël, au point que la Cnil a ressorti son mode d'emploi pour les victimes. L'occasion de rappeler que tout le monde n'a pas les mêmes précautions à prendre face à ces vols répétés de données.",
+      "image": "https://www.01net.com/app/uploads/2026/12/cadenas-mot-de-passe-clavier-1344x896.jpg",
+      "category": "IA & Tech",
+      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/fnac-e-leclerc-cdiscount-vos-donnees-ont-fuite-ce-que-la-cnil-vous-conse-d182262eb8.html"
+    },
+    {
+      "title": "Restrictions sur l'exportation des puces américaines : Pékin menace de prendre des \"contre-mesures\"",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20261222-restrictions-sur-l-exportation-des-puces-am%C3%A9ricaines-p%C3%A9kin-menace-de-prendre-des-contre-mesures",
+      "source": "France 24",
+      "publishedAt": "2026-12-22T16:44:30.000Z",
+      "summary": "La Chine a accusé mardi les États-Unis de porter atteinte aux règles internationales et a menacé de prendre des \"contre-mesures\" après l'adoption par le Congrès américain d'une loi visant à renforcer les contrôles à l'exportation des puces électroniques essentielles à l'intelligence artificielle (IA). Les précisions de",
+      "image": "https://s.france24.com/media/display/d1d19efc-fe24-11f1-a7ce-b345180e84f4/w:1024/p:16x9/FR-20261222-170417-170630-CS.jpg",
+      "category": "IA & Tech",
+      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/restrictions-sur-l-exportation-des-puces-americaines-pekin-menace-de-pre-6a31651d75.html"
+    },
+    {
+      "title": "États-Unis : Le Congrès adopte des restrictions à l'exportation de puces",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20261222-%C3%A9tats-unis-le-congr%C3%A8s-adopte-des-restrictions-%C3%A0-l-exportation-de-puces",
+      "source": "France 24",
+      "publishedAt": "2026-12-22T16:41:07.000Z",
+      "summary": "Le Congrès américain a adopté un projet de loi phare pour restreindre les exportations de puces informatiques, un texte critiqué par des alliés européens et surtout par Pékin, accentuant le risque de reprise du conflit commercial entre les deux puissances. De son côté, l'Union européenne a dit mardi envisager de prendr",
+      "image": "https://s.france24.com/media/display/2cda180c-fe24-11f1-bdc4-dda51d11c6f2/w:1024/p:16x9/FR-20261222-170235-170415-CS.jpg",
+      "category": "IA & Tech",
+      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/etats-unis-le-congres-adopte-des-restrictions-a-l-exportation-de-puces-7531c30eb9.html"
     },
     {
       "title": "Égypte : une découverte archéologique \"exceptionnelle\" liée à la famille de Ramsès II",
-      "url": "https://www.france24.com/fr/culture/20261222-%C3%A9gypte-d%C3%A9couverte-arch%C3%A9ologique-exceptionnelle-li%C3%A9e-famille-rams%C3%A8s-ii",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20261222-%C3%A9gypte-une-d%C3%A9couverte-arch%C3%A9ologique-exceptionnelle-li%C3%A9e-%C3%A0-la-famille-de-rams%C3%A8s-ii",
       "source": "France 24",
-      "publishedAt": "2026-12-22T09:45:39.000Z",
+      "publishedAt": "2026-12-22T16:28:52.000Z",
       "summary": "Le gouvernement égyptien a annoncé lundi la découverte, au sud du Caire, d'une tombe liée à la famille royale de Ramsès II, l'un des pharaons les plus illustres de l'Égypte antique. Elle inclurait les sarcophages de son fils, le prince héritier Khâemouaset, et de sa deuxième épouse.",
-      "image": "https://s.france24.com/media/display/d5cefe32-fde8-11f1-a14e-b345180e84f4/w:1024/p:16x9/2026-12-21T095157Z-1870977227-RC28CPA6HKHP-RTRMADP-3-EGYPT-ARCHAEOLOGY-SAQQARA.jpg",
-      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/egypte-une-decouverte-archeologique-exceptionnelle-liee-a-la-famille-de--d1acc55970.html"
+      "image": "https://s.france24.com/media/display/242053a6-fe1b-11f1-8b79-216aed18483f/w:1024/p:16x9/vignette-FR-1.png",
+      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/egypte-une-decouverte-archeologique-exceptionnelle-liee-a-la-famille-de--a2ec20bf76.html"
     },
     {
-      "title": "Gadi Eisenkot face à Donald Trump: reconstruire la relation spéciale entre Israël et Washington",
-      "url": "https://www.rfi.fr/fr/moyen-orient/20261222-gadi-eisenkot-face-%C3%A0-donald-trump-reconstruire-la-relation-sp%C3%A9ciale-entre-isra%C3%ABl-et-washington",
-      "source": "RFI",
-      "publishedAt": "2026-12-22T09:13:42.000Z",
-      "summary": "Moins de deux semaines après sa prestation de serment, le nouveau Premier ministre israélien de centre droit, Gadi Eisenkot, se rend aux États-Unis. Dans la villa de Donald Trump ​de Mar-a-Lago, en Floride, il tentera ce mardi 22 décembre de tourner la page de l'ère Benyamin Netanyahu et de préserver la relation straté",
-      "image": "https://s.rfi.fr/media/display/8cd39cfe-fde5-11f1-b65f-dda51d11c6f2/w:1024/p:16x9/AP26354287865350.jpg",
-      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/gadi-eisenkot-face-a-donald-trump-reconstruire-la-relation-speciale-entr-08fd1fea9f.html"
-    },
-    {
-      "title": "« Ne pas tuer ou priver de pouvoir une grande partie de l’humanité » : voici les 7 nouveaux commandements de Claude",
-      "url": "https://www.01net.com/actualites/les-7-nouveaux-commandements-de-claude-revelent-ce-qui-inquiete-vraiment-anthropic.html",
-      "source": "01net",
-      "publishedAt": "2026-12-22T09:01:28.000Z",
-      "summary": "Lundi, Anthropic a mis à jour la « constitution de Claude » pour lui interdire explicitement de tuer ou de renverser l'humanité, ce qui est plutôt une bonne initiative. Ce texte fixe sept limites que l'intelligence artificielle ne devra jamais franchir.",
-      "image": "https://www.01net.com/app/uploads/2026/12/7-commandements-claude-anthropic-1344x896.jpg",
+      "title": "L’Allemagne autorise la conduite assistée (FSD) de Tesla : pourquoi la France attend encore",
+      "url": "https://www.frandroid.com/marques/tesla/3374777_lallemagne-autorise-la-conduite-assistee-fsd-de-tesla-pourquoi-la-france-attend-encore",
+      "source": "Frandroid",
+      "publishedAt": "2026-12-22T16:19:09.000Z",
+      "summary": "L'Allemagne vient d'autoriser la conduite assistée de Tesla, l'ex-FSD, en reconnaissant l'homologation néerlandaise. La France a pourtant voté pour le système à Bruxelles le 15 décembre, mais préfère attendre la décision de la Commission européenne, prévue en janvier 2027.",
+      "image": "https://img.frandroid.com/images.frandroid.com/wp-content/uploads/2026/04/image001-1.jpg?resize=1200,675&key=98af8d65",
       "category": "IA & Tech",
-      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/ne-pas-tuer-ou-priver-de-pouvoir-une-grande-partie-de-l-humanite-voici-l-56f9a7ada6.html"
+      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/l-allemagne-autorise-la-conduite-assistee-fsd-de-tesla-pourquoi-la-franc-234575c396.html"
     },
     {
-      "title": "Après l'explosion en Serbie, l'Europe face à un déficit de production d'explosifs",
-      "url": "https://www.rfi.fr/fr/podcasts/aujourd-hui-l-%C3%A9conomie/20261222-explosion-serbie-dependance-europe-explosifs-tnt",
-      "source": "RFI",
-      "publishedAt": "2026-12-22T09:00:23.000Z",
-      "summary": "L'explosion d'une usine d'explosifs en Serbie met en lumière la dépendance industrielle de l'Europe. Avec la disparition de l'un de ses derniers producteurs de TNT, le continent risque de voir son déficit se creuser, alors que les besoins militaires augmentent.",
-      "image": "https://s.rfi.fr/media/display/b5e0a848-f6cf-11f1-bb6b-250d84a13695/w:1024/p:16x9/AP26346355204900.jpg",
-      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/apres-l-explosion-en-serbie-l-europe-face-a-un-deficit-de-production-d-e-e789b5d09e.html"
-    },
-    {
-      "title": "Cyberattaques en Australie: des criminels «opportunistes» en cause, selon le renseignement",
-      "url": "https://www.rfi.fr/fr/asie-pacifique/20261222-cyberattaques-en-australie-des-criminels-opportunistes-en-cause-selon-le-renseignement",
-      "source": "RFI",
-      "publishedAt": "2026-12-22T08:55:15.000Z",
-      "summary": "Plus de 90 organisations australiennes, dont la première chaîne de supermarchés du pays, ont été touchées par des cyberattaques en décembre. Le renseignement australien les a attribuées, mardi 22 décembre, à des réseaux criminels, et non à des États. Le gouvernement redoute une deuxième vague, dopée par l'intelligence ",
-      "image": "https://s.rfi.fr/media/display/44bf77ac-141c-11f1-9c74-005056bfb2b6/w:1024/p:16x9/1813020-un-clavier-d-ordinateur-illustrant-les-risques-de-cyberattaque-photo-d-illustration.jpg",
-      "category": "IA & Tech",
-      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/cyberattaques-en-australie-des-criminels-opportunistes-en-cause-selon-le-e679ae2b89.html"
-    },
-    {
-      "title": "Égypte: découverte d'une tombe liée à la famille de Ramsès II",
-      "url": "https://www.rfi.fr/fr/moyen-orient/20261222-%C3%A9gypte-d%C3%A9couverte-d-une-tombe-li%C3%A9e-%C3%A0-la-famille-de-rams%C3%A8s-ii",
-      "source": "RFI",
-      "publishedAt": "2026-12-22T08:39:44.000Z",
-      "summary": "Des archéologues ont révélé au sud du Caire une tombe liée à la famille royale de l'un des pharaons les plus illustres de l'Égypte antique, Ramsès II. C'est ce qu'a annoncé lundi 21 décembre le gouvernement égyptien.",
-      "image": "https://s.rfi.fr/media/display/dd1dcf74-fdde-11f1-bf7a-93f4f5b28d02/w:1024/p:16x9/AFP-20261221-E3627UL-v1-MidRes-EgyptArchaeology.jpg",
-      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/egypte-decouverte-d-une-tombe-liee-a-la-famille-de-ramses-ii-2bcc6eefed.html"
-    },
-    {
-      "title": "Chute des recettes pétrolières, pénuries de gaz : l'impasse budgétaire de l'Iran",
-      "url": "https://www.france24.com/fr/%C3%A9missions/info-%C3%A9co/20261222-chute-des-recettes-p%C3%A9troli%C3%A8res-p%C3%A9nuries-de-gaz-l-impasse-budg%C3%A9taire-de-l-iran",
+      "title": "Gadi Eisenkot aux États-Unis pour rencontrer Donald Trump",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20261222-gadi-eisenkot-aux-%C3%A9tats-unis-pour-rencontrer-donald-trump",
       "source": "France 24",
-      "publishedAt": "2026-12-22T08:19:02.000Z",
-      "summary": "Le régime iranien a reporté à la semaine prochaine la présentation de son budget, initialement prévue ce mardi 22 décembre. Privé de l'essentiel de ses revenus pétroliers par le blocus maritime et les sanctions américaines, confronté à de graves pénuries énergétiques, il doit également composer avec une inflation hors ",
-      "image": "https://s.france24.com/media/display/96934d3a-fdda-11f1-bb79-dda51d11c6f2/w:1024/p:16x9/capture-8575b0fa.jpg",
-      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/chute-des-recettes-petrolieres-penuries-de-gaz-l-impasse-budgetaire-de-l-4380d29012.html"
-    },
-    {
-      "title": "Trump et Eisenkot se rencontrent pour la première fois : l'Iran, Gaza et la Syrie au cœur des discussions",
-      "url": "https://fr.euronews.com/2026/12/22/trump-et-eisenkot-se-rencontrent-pour-la-premiere-fois-liran-gaza-et-la-syrie-au-coeur-des",
-      "source": "Euronews",
-      "publishedAt": "2026-12-22T07:52:21.000Z",
-      "summary": "Aux États-Unis, les démocrates opposés à Trump ont largement remporté les élections au Congrès, en partie grâce au mécontentement suscité par l'implication de Washington dans les frappes contre l'Iran aux côtés de Netanyahu.",
-      "image": "https://images.euronews.com/articles/stories/10/04/45/50/696x392_cmsv2_9867feba-72a6-51bf-917a-8387fdfb9dda-10044550.jpg",
-      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/trump-et-eisenkot-se-rencontrent-pour-la-premiere-fois-l-iran-gaza-et-la-5ba5777ddb.html"
-    },
-    {
-      "title": "Chili: colère à Santiago après la pollution du fleuve Mapocho par une mine de cuivre",
-      "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261222-chili-col%C3%A8re-%C3%A0-santiago-apr%C3%A8s-la-pollution-du-fleuve-mapocho-par-une-mine-de-cuivre",
-      "source": "RFI",
-      "publishedAt": "2026-12-22T07:12:59.000Z",
-      "summary": "Depuis un mois, des déchets d'une mine de cuivre du groupe britannique « Anglo American » se déversent dans le fleuve Mapocho, qui traverse la capitale chilienne. Alerte sanitaire, irrigation coupée, cultures menacées : à Santiago, des manifestants dénoncent le manque de transparence du gouvernement, tandis que le prés",
-      "image": "https://s.rfi.fr/media/display/c29fd6a0-fdd0-11f1-8193-93f4f5b28d02/w:1024/p:16x9/2026-12-21T224434Z-1559764245-RC2JCPAVJOXC-RTRMADP-3-CHILE-MINING-ANGLOAMERICAN.jpg",
-      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/chili-colere-a-santiago-apres-la-pollution-du-fleuve-mapocho-par-une-min-4057cfdf14.html"
+      "publishedAt": "2026-12-22T16:17:29.000Z",
+      "summary": "Le nouveau Premier ministre israélien Gadi Eisenkot, en poste depuis le 10 décembre, a atterri mardi 22 décembre en Floride, où il va rencontrer pour la première fois le président américain Donald Trump à Mar-a-Lago, avec l'Iran en tête de l'ordre du jour. Le décryptage de Bruno Daroux.",
+      "image": "https://s.france24.com/media/display/ae15f204-fe21-11f1-829c-dda51d11c6f2/w:1024/p:16x9/FR-20261222-160552-161306-CS-01.jpg",
+      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/gadi-eisenkot-aux-etats-unis-pour-rencontrer-donald-trump-8e225c32df.html"
     }
   ]
 }
