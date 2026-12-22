@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T23:43:15.240Z",
+  "updatedAt": "2026-12-22T04:16:40.773Z",
   "items": [
     {
       "title": "Claude Opus 5.6 et Sonnet 5.6 sont disponibles : prix, performances et limites des nouveaux modèles d’Anthropic",
@@ -20,6 +20,42 @@
       "image": "https://s.rfi.fr/media/display/9525024a-cdce-11f1-aff3-4da0d2c6855d/w:1024/p:16x9/AP26252824127179.jpg",
       "category": "IA & Tech",
       "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/le-congres-americain-restreint-l-exportation-de-puces-informatiques-la-c-6b8da6ca5d.html"
+    },
+    {
+      "title": "En direct : Emmanuel Macron attendu à Beyrouth pour soutenir le président libanais",
+      "url": "https://www.france24.com/fr/moyen-orient/20261222-en-direct-moyen-orient-liban-emmanuel-macron-beyrouth-joseph-aoun-israel-eisenkot-trump",
+      "source": "France 24",
+      "publishedAt": "2026-12-22T03:15:42.000Z",
+      "summary": "Après un déplacement hautement symbolique auprès des Casques bleus français au Liban, Emmanuel Macron est attendu mardi à Beyrouth pour préparer l’après-Finul et apporter son soutien au président Joseph Aoun, mis sous pression par le Hezbollah qui refuse de se laisser désarmer. L'armée koweïtienne a signalé tôt mardi u",
+      "image": "https://s.france24.com/media/display/eec1fe18-fdb5-11f1-a90a-dda51d11c6f2/w:1024/p:16x9/AP26355546095964.jpg",
+      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/en-direct-emmanuel-macron-attendu-a-beyrouth-pour-soutenir-le-president--b99a09f942.html"
+    },
+    {
+      "title": "Sénégal: le conseil d'administration du FMI valide une aide de 2 milliards de dollars",
+      "url": "https://www.rfi.fr/fr/en-bref/20261222-s%C3%A9n%C3%A9gal-le-conseil-d-administration-du-fmi-valide-une-aide-de-2-milliards-de-dollars",
+      "source": "RFI",
+      "publishedAt": "2026-12-22T02:20:04.000Z",
+      "summary": "Le Fonds monétaire international (FMI) a annoncé lundi 22 décembre 2026 l'approbation finale, par son conseil d'administration, d'une aide de 2 milliards de dollars pour le Sénégal, une étape attendue depuis longtemps pour soutenir le pays très endetté.",
+      "image": "https://s.rfi.fr/media/display/f48af62a-390b-11f1-8497-005056bf30b7/w:1024/p:16x9/62927.jpg",
+      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/senegal-le-conseil-d-administration-du-fmi-valide-une-aide-de-2-milliard-9e7b1a32b0.html"
+    },
+    {
+      "title": "Kim Jong-un promet de renforcer les forces nucléaires de la Corée du Nord",
+      "url": "https://www.france24.com/fr/asie-pacifique/20261222-kim-jong-un-promet-de-renforcer-les-forces-nucl%C3%A9aires-de-la-cor%C3%A9e-du-nord",
+      "source": "France 24",
+      "publishedAt": "2026-12-22T00:39:46.000Z",
+      "summary": "Lors de la réunion plénière annuelle du parti au pouvoir, clôturée lundi à Pyongyang, le dirigeant nord-coréen Kim Jong-un a réaffirmé que le statut nucléaire du pays était irréversible et non négociable, évoquant des \"mesures décisives supplémentaires pour renforcer la posture nucléaire nationale\", sans plus de détail",
+      "image": "https://s.france24.com/media/display/9b3674d8-fc19-11f1-8aa8-c96e65c7c051/w:1024/p:16x9/b24215542fd77fda31d8beb06c2851c5ebaa796e.jpg",
+      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/kim-jong-un-promet-de-renforcer-les-forces-nucleaires-de-la-coree-du-nor-7489774d1e.html"
+    },
+    {
+      "title": "Israël : Gadi Eisenkot va rencontrer Donald Trump pour la première fois à Mar-a-Lago",
+      "url": "https://www.france24.com/fr/moyen-orient/20261222-israel-gadi-eisenkot-va-rencontrer-donald-trump-mar-a-lago-etats-unis",
+      "source": "France 24",
+      "publishedAt": "2026-12-22T00:00:38.000Z",
+      "summary": "Le nouveau Premier ministre israélien Gadi Eisenkot, en poste depuis le 10 décembre, doit rencontrer mardi pour la première fois le président américain Donald Trump à Mar-a-Lago, en Floride, avec l'Iran en tête de l'ordre du jour.",
+      "image": "https://s.france24.com/media/display/5cda7cca-fd9a-11f1-ac7f-c96e65c7c051/w:1024/p:16x9/AP26354284501581.jpg",
+      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/israel-gadi-eisenkot-va-rencontrer-donald-trump-pour-la-premiere-fois-a--3d71e3a924.html"
     },
     {
       "title": "Dans le sud du Liban, la Finul s'apprête à se retirer malgré la poursuite des bombardements israéliens",
@@ -47,122 +83,6 @@
       "summary": "Plus de 500 enseignants tchadiens risquent de passer les fêtes de fin d'année sans salaire. Le ministère de l'Éducation nationale a décidé de suspendre leur rémunération pour abandon présumé de poste depuis la rentrée scolaire, a-t-on appris ce 21 décembre. Si les syndicats ne contestent pas le principe des sanctions, ",
       "image": "https://s.rfi.fr/media/display/82e27626-fd8f-11f1-85b8-dda51d11c6f2/w:1024/p:16x9/AP10243900716.jpg",
       "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/tchad-plus-de-500-enseignants-accuses-d-abandon-de-poste-seront-prives-d-b0dbd809cc.html"
-    },
-    {
-      "title": "L'Australie met en garde contre une deuxième vague de cyberattaques",
-      "url": "https://www.france24.com/fr/asie-pacifique/20261221-l-australie-met-en-garde-contre-une-deuxi%C3%A8me-vague-de-cyberattaques",
-      "source": "France 24",
-      "publishedAt": "2026-12-21T22:31:46.000Z",
-      "summary": "Le ministre australien de l'Intérieur, Tony Burke, a averti mardi qu'une nouvelle série de cyberattaques pourrait frapper le pays, les données volées lors de la vague actuelle pouvant servir à tromper les victimes avec des voix générées par l'IA.",
-      "image": "https://s.france24.com/media/display/4d9314fe-fd8e-11f1-b25c-93f4f5b28d02/w:1024/p:16x9/bd20aac88124514b632988439a13f6daac463bcf.jpg",
-      "category": "IA & Tech",
-      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/l-australie-met-en-garde-contre-une-deuxieme-vague-de-cyberattaques-695303d4ab.html"
-    },
-    {
-      "title": "Nigeria: 27 morts dans une fusillade entre des «bandits» et une milice d'autodéfense",
-      "url": "https://www.rfi.fr/fr/afrique/20261221-nigeria-27-morts-dans-une-fusillade-entre-des-bandits-et-une-milice-d-autod%C3%A9fense",
-      "source": "RFI",
-      "publishedAt": "2026-12-21T21:51:34.000Z",
-      "summary": "Une fusillade entre une bande criminelle et un groupe local d'autodéfense a fait 27 morts au cours du week-end dans l'État de Zamfara, dans le nord-ouest du Nigeria, a-t-on appris ce lundi 21 décembre 2026 auprès de responsables locaux.",
-      "image": "https://s.rfi.fr/media/display/13050424-fd83-11f1-b03b-b345180e84f4/w:1024/p:16x9/carte-nigeria-bukkuyum.png",
-      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/nigeria-27-morts-dans-une-fusillade-entre-des-bandits-et-une-milice-d-au-dfdf036a72.html"
-    },
-    {
-      "title": "ONU: le Conseil de sécurité recommande de nommer Catherine Pollard secrétaire générale par intérim",
-      "url": "https://www.rfi.fr/fr/monde/20261221-onu-le-conseil-de-s%C3%A9curit%C3%A9-recommande-de-nommer-catherine-pollard-secr%C3%A9taire-g%C3%A9n%C3%A9rale-par-int%C3%A9rim",
-      "source": "RFI",
-      "publishedAt": "2026-12-21T21:48:04.000Z",
-      "summary": "Les membres du Conseil de sécurité de l'ONU se sont de nouveau réunis ce lundi 21 décembre pour trouver une solution provisoire le temps de trouver un accord sur le nom de celui ou celle qui succèdera à Antonio Guterres au poste de secrétaire général de l'ONU. Son mandat prend fin le 31 décembre prochain et face à l'im",
-      "image": "https://s.rfi.fr/media/display/b1861e74-fd85-11f1-9ad9-216aed18483f/w:1024/p:16x9/AFP-20230922-lamparski-2023unit230922-npJU6-v1-HighRes-2023UnitedNationsPeaceke.jpg",
-      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/onu-le-conseil-de-securite-recommande-de-nommer-catherine-pollard-secret-f8111ed0f0.html"
-    },
-    {
-      "title": "France: Canal+ menace de résilier ses accords de financement avec le cinéma",
-      "url": "https://www.rfi.fr/fr/culture/20261221-france-canal-menace-de-r%C3%A9silier-ses-accords-de-financement-avec-le-cin%C3%A9ma",
-      "source": "RFI",
-      "publishedAt": "2026-12-21T21:21:55.000Z",
-      "summary": "C'est un coup de tonnerre dans le cinéma français. Canal+, son premier financeur, a enclenché lundi 21 décembre une procédure de résiliation des accords le liant à la filière, en réaction à l'adoption du budget 2027 qui prévoit le doublement de sa TVA.",
-      "image": "https://s.rfi.fr/media/display/512ea9be-5633-11f1-9e20-005056bf30b7/w:1024/p:16x9/FRANCE-MEDIAS-CANAL-PLUS.jpg",
-      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/france-canal-menace-de-resilier-ses-accords-de-financement-avec-le-cinem-f0516fc1bb.html"
-    },
-    {
-      "title": "🔴 ONU : la Guyanienne Catherine Pollard désignée pour assurer la présidence par intérim",
-      "url": "https://www.france24.com/fr/am%C3%A9riques/20261221-conseil-s%C3%A9curit%C3%A9-onu-d%C3%A9signe-catherine-pollard-pour-presidence-par-interim-guterres",
-      "source": "France 24",
-      "publishedAt": "2026-12-21T21:19:07.000Z",
-      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/onu-la-guyanienne-catherine-pollard-designee-pour-assurer-la-presidence--3e02cb624b.html"
-    },
-    {
-      "title": "Irak: un chef des Kataëb Hezbollah et trois Iraniens tués dans une frappe dans le sud du pays",
-      "url": "https://www.rfi.fr/fr/moyen-orient/20261221-irak-un-chef-des-kata%C3%ABb-hezbollah-et-trois-iraniens-tu%C3%A9s-dans-une-frappe-dans-le-sud-du-pays",
-      "source": "RFI",
-      "publishedAt": "2026-12-21T21:15:29.000Z",
-      "summary": "Un haut responsable des Kataëb Hezbollah, groupe armé irakien proche de Téhéran, a été tué lundi 21 décembre 2026 dans une frappe dans le sud de l'Irak. Menée contre une voiture, la frappe a également tué trois Iraniens. Le Premier ministre irakien a ordonné l'ouverture d'une enquête « immédiate » et dénonce une « atta",
-      "image": "https://s.rfi.fr/media/display/90895c94-fd81-11f1-8f93-93f4f5b28d02/w:1024/p:16x9/AFP-20261221-AA-21122026-3094556-v1-HighRes-SupportersOfIranBackedKataibHezboll.jpg",
-      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/irak-un-chef-des-kataeb-hezbollah-et-trois-iraniens-tues-dans-une-frappe-c2521f7448.html"
-    },
-    {
-      "title": "Groenland: «préparé à tous les scénarios», le Premier ministre a anticipé son éventuelle capture par les États-Unis",
-      "url": "https://www.rfi.fr/fr/europe/20261221-groenland-pr%C3%A9par%C3%A9-%C3%A0-tous-les-sc%C3%A9narios-le-premier-ministre-a-anticip%C3%A9-son-%C3%A9ventuelle-capture-par-les-%C3%A9tats-unis",
-      "source": "RFI",
-      "publishedAt": "2026-12-21T20:29:42.000Z",
-      "summary": "Dans une interview accordée à la télévision publique danoise, et diffusée ce lundi 21 décembre 2026, le Premier ministre du Groenland, Jens-Frederik Nielsen, est revenu sur les inquiétudes suscitées par les convoitises de Donald Trump sur l'île. Le gouvernement dit avoir anticipé « tous les scénarios possibles », y com",
-      "image": "https://s.rfi.fr/media/display/15397372-fd76-11f1-a820-dda51d11c6f2/w:1024/p:16x9/2026-12-09T183617Z-1527823917-RC2A4PA08LCS-RTRMADP-3-USA-TRUMP-GREENLAND-PRIMEMINISTER.jpg",
-      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/groenland-prepare-a-tous-les-scenarios-le-premier-ministre-a-anticipe-so-24bfbb5ee0.html"
-    },
-    {
-      "title": "Explosion en Serbie : une enquête internationale pour redonner confiance dans la justice et en l'UE",
-      "url": "https://www.france24.com/fr/europe/20261221-explosion-serbie-enqu%C3%AAte-internationale-pour-redonner-confiance-justice-et-union-europeenne-ue-russie",
-      "source": "France 24",
-      "publishedAt": "2026-12-21T20:02:51.000Z",
-      "summary": "Après une catastrophe industrielle d'une ampleur inégalée à Baric, la Serbie accueille une équipe d'enquêteurs européens lundi, alors que les renseignements américains ont accusé la Russie d'avoir saboté une usine d'explosifs. L'événement a ravivé le souvenir du drame de la gare de Novi Sad en 2022, dans un pays qui vi",
-      "image": "https://s.france24.com/media/display/13c6d546-fd69-11f1-af65-93f4f5b28d02/w:1024/p:16x9/AP26351532416001.jpg",
-      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/explosion-en-serbie-une-enquete-internationale-pour-redonner-confiance-d-9d62d51f88.html"
-    },
-    {
-      "title": "Un marché de Noël a-t-il été attaqué en France lors des manifestations du 19 décembre ?",
-      "url": "https://www.france24.com/fr/france/20261221-march%C3%A9-de-no%C3%ABl-a-t-il-%C3%A9t%C3%A9-attaqu%C3%A9-france-manifestations-19-d%C3%A9cembre-intox",
-      "source": "France 24",
-      "publishedAt": "2026-12-21T19:34:22.000Z",
-      "summary": "À la suite des mobilisations du samedi 19 décembre, une vidéo montrant des installations de Noël incendiées ont circulé sur les réseaux sociaux. Si des utilisateurs affirment que ces images sont tournées en France, elles ont en réalité été captées dans un autre pays d’Europe.",
-      "image": "https://s.france24.com/media/display/5e0472f4-fd63-11f1-81ad-216aed18483f/w:1024/p:16x9/Design-sans-titre-2-6.jpg",
-      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/un-marche-de-noel-a-t-il-ete-attaque-en-france-lors-des-manifestations-d-55f5729ecb.html"
-    },
-    {
-      "title": "Au Liban, Emmanuel Macron appelle au déploiement d'une «nouvelle mission multinationale» après la Finul",
-      "url": "https://www.rfi.fr/fr/moyen-orient/20261221-au-liban-emmanuel-macron-appelle-au-d%C3%A9ploiement-d-une-nouvelle-mission-multinationale-apr%C3%A8s-la-finul",
-      "source": "RFI",
-      "publishedAt": "2026-12-21T18:44:38.000Z",
-      "summary": "Le président français Emmanuel Macron s'est exprimé ce lundi 21 décembre devant les troupes françaises de la Force intérimaire des Nations unies au Liban (Finul), au Liban, à l'occasion du traditionnel repas de Noël auprès des forces armées en opérations extérieures. Il a annoncé vouloir « éviter un retrait » prématuré",
-      "image": "https://s.rfi.fr/media/display/628342ae-fd51-11f1-8ee1-216aed18483f/w:1024/p:16x9/AP26355538949597.jpg",
-      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/au-liban-emmanuel-macron-appelle-au-deploiement-d-une-nouvelle-mission-m-c996888159.html"
-    },
-    {
-      "title": "J.D. Vance hué en Arizona: qui sont les «groypers», ces ultra-radicaux qui parasitent le parti républicain?",
-      "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261221-j-d-vance-hu%C3%A9-en-arizona-qui-sont-les-groypers-ces-ultra-radicaux-qui-parasitent-le-parti-r%C3%A9publicain",
-      "source": "RFI",
-      "publishedAt": "2026-12-21T18:23:45.000Z",
-      "summary": "Le vice-président états-unien a été largement chahuté samedi 19 décembre lors de la convention annuelle de l'organisation Turning Point USA. Derrière ces huées, des partisans de l'influenceur d'extrême droite Nick Fuentes.",
-      "image": "https://s.rfi.fr/media/display/7ba30eda-fd6b-11f1-9ea5-b345180e84f4/w:1024/p:16x9/2026-12-19T221215Z-126875957-RC29BPAKI7KI-RTRMADP-3-USA-TURNING-POINT.jpg",
-      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/j-d-vance-hue-en-arizona-qui-sont-les-groypers-ces-ultra-radicaux-qui-pa-805b23f3bf.html"
-    },
-    {
-      "title": "Pénuries d'énergie en Iran: un troisième jour férié annoncé, la vie quotidienne des habitants perturbée",
-      "url": "https://www.rfi.fr/fr/moyen-orient/20261221-p%C3%A9nuries-d-%C3%A9nergie-en-iran-un-troisi%C3%A8me-jour-f%C3%A9ri%C3%A9-annonc%C3%A9-la-vie-quotidienne-des-habitants-perturb%C3%A9e",
-      "source": "RFI",
-      "publishedAt": "2026-12-21T18:10:51.000Z",
-      "summary": "Le gouvernement iranien a annoncé que ce mardi 22 décembre sera la troisième journée fériée pour cause de manque d’énergie. La vie quotidienne des habitants se retrouve perturbée.",
-      "image": "https://s.rfi.fr/media/display/b8ab56d4-d1c1-11ef-b686-005056a90284/w:1024/p:16x9/Iran-T%C3%A9h%C3%A9ran-Ville.jpg",
-      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/penuries-d-energie-en-iran-un-troisieme-jour-ferie-annonce-la-vie-quotid-d5f9e21550.html"
-    },
-    {
-      "title": "Mali : 22 associations et ONG locales interdites par les autorités",
-      "url": "https://www.france24.com/fr/vid%C3%A9o/20261221-mali-22-associations-et-ong-locales-interdites-par-les-autorit%C3%A9s",
-      "source": "France 24",
-      "publishedAt": "2026-12-21T17:50:24.000Z",
-      "summary": "🇲🇱 Au Mali, 22 associations, la plupart critiques du pouvoir, perdent leur autorisation d’exercer. Les autorités militaires invoquent des infractions à la réglementation. Après les partis politiques et plusieurs médias, la société civile est à son tour visée.",
-      "image": "https://s.france24.com/media/display/4db7c594-fd5f-11f1-bccc-b345180e84f4/w:1024/p:16x9/Couv-MALI-2.jpg",
-      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/mali-22-associations-et-ong-locales-interdites-par-les-autorites-a3d000b54d.html"
     }
   ]
 }
