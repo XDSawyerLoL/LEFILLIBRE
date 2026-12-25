@@ -1,173 +1,60 @@
 {
-  "updatedAt": "2026-12-24T21:31:40.112Z",
+  "updatedAt": "2026-12-25T01:48:22.914Z",
   "items": [
     {
-      "title": "Une cyberattaque frappe le ministère de l’Intérieur la veille de Noël, que s’est-il passé ?",
-      "url": "https://www.01net.com/actualites/une-cyberattaque-frappe-le-ministere-de-linterieur-la-veille-de-noel-que-sest-il-passe.html",
-      "source": "01net",
-      "publishedAt": "2026-12-24T18:02:33.000Z",
-      "summary": "Des connexions suspectes et malveillantes ont été détectées dans Hesperis, le système de gestion des téléphones mobiles professionnels du ministère de l’Intérieur. Une enquête a été ouverte pour déterminer l’origine et l’ampleur de l’incident. Les agents concernés sont invités à utiliser d'autres applications en attend",
-      "image": "https://www.01net.com/app/uploads/2025/09/Ordinateur-Apple-phishing-cyberattaque-1344x896.jpg",
-      "category": "IA & Tech",
-      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/une-cyberattaque-frappe-le-ministere-de-l-interieur-la-veille-de-noel-qu-e607ba1526.html"
-    },
-    {
-      "title": "L’Ugreen Uno, cette batterie externe 45 W avec écran capable de recharger 3 appareils, est à -15 %",
-      "url": "https://www.frandroid.com/bons-plans/3377173_lugreen-uno-cette-batterie-externe-45-w-avec-ecran-capable-de-recharger-3-appareils-est-a-15",
-      "source": "Frandroid",
-      "publishedAt": "2026-12-24T17:29:00.000Z",
-      "summary": "Pour moins de 60 euros sur Amazon, vous pouvez obtenir l'Ugreen Uno, une petite batterie externe capable de recharger trois appareils comme un smartphone, une tablette et une montre connectée.",
-      "image": "https://img.frandroid.com/images.frandroid.com/wp-content/uploads/2026/12/sans-titre-29.png?resize=1200,675&key=948fc9f8",
-      "category": "IA & Tech",
-      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/l-ugreen-uno-cette-batterie-externe-45-w-avec-ecran-capable-de-recharger-0b49a6c08d.html"
-    },
-    {
-      "title": "Séismes au Venezuela: une étude estime à 34 800 le nombre de victimes, loin du bilan officiel",
-      "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261224-s%C3%A9ismes-au-venezuela-une-%C3%A9tude-estime-%C3%A0-34-800-le-nombre-de-victimes-loin-du-bilan-officiel",
+      "title": "France: un système de messagerie du ministère de l'Intérieur visé par une cyberattaque",
+      "url": "https://www.rfi.fr/fr/france/20261224-france-un-syst%C3%A8me-de-messagerie-du-minist%C3%A8re-de-l-int%C3%A9rieur-vis%C3%A9-par-une-cyberattaque",
       "source": "RFI",
-      "publishedAt": "2026-12-24T19:39:11.000Z",
-      "summary": "Au Venezuela, le double-séisme survenu le 24 juin 2026 pourrait bien avoir fait près de 35 000 victimes. Une étude d'un consultant privé estime que le bilan serait en réalité bien plus élevé que celui annoncé par le gouvernement, qui s'établit à 6 509 morts. Le bilan du consultant privé Anova estime également à 20 400 ",
-      "image": "https://s.rfi.fr/media/display/470a517a-ffd1-11f1-9787-b345180e84f4/w:1024/p:16x9/AP26349860652407.jpg",
-      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/seismes-au-venezuela-une-etude-estime-a-34-800-le-nombre-de-victimes-loi-680123eed3.html"
+      "publishedAt": "2026-12-24T22:37:18.000Z",
+      "summary": "Les autorités ont annoncé ce jeudi 24 décembre 2026 l'ouverture d'une enquête suite à une cyberattaque visant la messagerie des agents administratifs du ministère français de l'Intérieur, avec au moins une vingtaine de comptes touchés sur un total de 15 000. Le site de l'Agence de traitement automatisé des infractions ",
+      "image": "https://s.rfi.fr/media/display/9d0fd76a-ffe6-11f1-9a4e-c96e65c7c051/w:1024/p:16x9/AFP-20261219-HL-BVODANT-3425900-v1-HighRes-PoliticsPressConferenceNunezProtests.jpg",
+      "category": "IA & Tech",
+      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/france-un-systeme-de-messagerie-du-ministere-de-l-interieur-vise-par-une-d9d2beb17e.html"
     },
     {
-      "title": "Le cessez-le-feu de Noël entre la Russie et l'Ukraine globalement respecté, malgré des violations",
-      "url": "https://www.france24.com/fr/europe/20261224-cessez-feu-noel-entre-russie-ukraine-globalement-respecte-violations-attaque-drones-missiles-europe-guerre-treve",
+      "title": "Népal: des milliers de disparus de la catastrophe déclarés mort par les autorités",
+      "url": "https://www.rfi.fr/fr/asie-pacifique/20261225-n%C3%A9pal-des-milliers-de-disparus-de-la-catastrophe-d%C3%A9clar%C3%A9s-mort-par-les-autorit%C3%A9sa",
+      "source": "RFI",
+      "publishedAt": "2026-12-25T00:36:44.000Z",
+      "summary": "Suite aux violentes inondations qui ont frappé le Népal en août dernier, le gouvernement a modifié ce jeudi 24 décembre 2026 ses textes de loi pour déclarer officiellement mortes les personnes disparues. Cette mesure devrait permettre aux familles des victimes de recevoir des aides et régler des questions de succession",
+      "image": "https://s.rfi.fr/media/display/757d1f50-eee8-11f1-8518-7347ce762d59/w:1024/p:16x9/AP26337141652674.jpg",
+      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/nepal-des-milliers-de-disparus-de-la-catastrophe-declares-mort-par-les-a-d4bef5ea63.html"
+    },
+    {
+      "title": "Thaïlande: trois militants pro-démocratie emprisonnés pour crime de lèse-majesté",
+      "url": "https://www.rfi.fr/fr/asie-pacifique/20261224-tha%C3%AFlande-trois-militants-pro-d%C3%A9mocratie-emprisonn%C3%A9s-pour-crime-de-l%C3%A8se-majest%C3%A9",
+      "source": "RFI",
+      "publishedAt": "2026-12-24T23:36:47.000Z",
+      "summary": "Un tribunal thaïlandais a reconnu, jeudi 24 décembre, trois figures d'un mouvement réclamant une réforme de la monarchie en 2020, coupables de lèse-majesté. Ils ont été condamnés à deux ans de prison.",
+      "image": "https://s.rfi.fr/media/display/4526a560-fff0-11f1-9582-216aed18483f/w:1024/p:16x9/AFP-20261224-E3CQ49E-v1-HighRes-FilesThailandPolitics.jpg",
+      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/thailande-trois-militants-pro-democratie-emprisonnes-pour-crime-de-lese--27979d3ead.html"
+    },
+    {
+      "title": "Un juge américain suspend le plan d'expulsion de réfugiés somaliens de l'administration Trump",
+      "url": "https://www.rfi.fr/fr/afrique/20261224-un-juge-am%C3%A9ricain-suspend-le-plan-d-expulsion-de-r%C3%A9fugi%C3%A9s-somaliens-de-l-administration-trump",
+      "source": "RFI",
+      "publishedAt": "2026-12-24T22:48:20.000Z",
+      "summary": "Coup d’arrêt, au moins temporaire, à la politique migratoire de Donald Trump. Un juge fédéral américain a suspendu mercredi 23 décembre la décision de l’administration visant à expulser plus de 4 400 réfugiés somaliens. Arrivés depuis 2021, ils n'ont pas encore obtenu leur carte de résident permanent. Le département d'",
+      "image": "https://s.rfi.fr/media/display/0d99e3fe-ffec-11f1-b8a0-dda51d11c6f2/w:1024/p:16x9/AFP-20261224-E3DR2F6-v3-HighRes-UsPresidentDonaldTrumpMakesChristmasEveCallsToN.jpg",
+      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/un-juge-americain-suspend-le-plan-d-expulsion-de-refugies-somaliens-de-l-637ab99be8.html"
+    },
+    {
+      "title": "Syrie: l'explosion d'une voiture fait trois morts et sept blessés à Damas",
+      "url": "https://www.rfi.fr/fr/moyen-orient/20261224-syrie-l-explosion-d-une-voiture-fait-trois-morts-et-sept-bless%C3%A9s-%C3%A0-damas",
+      "source": "RFI",
+      "publishedAt": "2026-12-24T21:33:31.000Z",
+      "summary": "Une explosion meurtrière est survenue à Damas ce jeudi 24 décembre, à la veille de Noël. Au moins trois personnes ont été tuées et sept autre blessées, selon le ministère de la Santé, après la détonation d’un engin dans un taxi près d’un barrage, place al-Huda, dans le quartier de Mezzeh. Les forces de sécurité intérie",
+      "image": "https://s.rfi.fr/media/display/397e496a-ffdd-11f1-830d-93f4f5b28d02/w:1024/p:16x9/AFP-20261224-AA-24122026-3097716-v1-HighRes-TwoKilledSixInjuredInVehicleExplosi.jpg",
+      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/syrie-l-explosion-d-une-voiture-fait-trois-morts-et-sept-blesses-a-damas-356ad23070.html"
+    },
+    {
+      "title": "Sénégal: l'Ofnac ouvre une enquête anti-corruption après des propos d'Ousmane Sonko",
+      "url": "https://www.france24.com/fr/%C3%A9missions/journal-de-l-afrique/20261224-s%C3%A9n%C3%A9gal-l-ofnac-ouvre-une-enqu%C3%AAte-anti-corruption-apr%C3%A8s-des-propos-d-ousmane-sonko",
       "source": "France 24",
-      "publishedAt": "2026-12-24T19:34:27.000Z",
-      "summary": "La trêve temporaire entre la Russie et l'Ukraine, mise en place à l'occasion de Noël, semble tenir jeudi, selon les propos du président russe Vladimir Poutine qui affirme qu'\"elle est respectée par les deux parties\" malgré quelques \"violations mineures\". Des transgressions également relevées du côté ukrainien.",
-      "image": "https://s.france24.com/media/display/d07ba752-ffd0-11f1-abde-93f4f5b28d02/w:1024/p:16x9/2026-12-24T171347Z-82252117-RC2GEPAWDH4Q-RTRMADP-3-CHRISTMAS-SEASON-UKRAINE.jpg",
-      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/le-cessez-le-feu-de-noel-entre-la-russie-et-l-ukraine-globalement-respec-7257ffcc4a.html"
-    },
-    {
-      "title": "Emmanuel Macron demande au président iranien de cesser les «actions hostiles» contre la France",
-      "url": "https://www.rfi.fr/fr/moyen-orient/20261224-emmanuel-macron-demande-au-pr%C3%A9sident-iranien-de-cesser-les-actions-hostiles-contre-la-france",
-      "source": "RFI",
-      "publishedAt": "2026-12-24T18:56:40.000Z",
-      "summary": "Le président français a échangé au téléphone avec son homologue iranien jeudi 24 décembre 2026, fustigeant des actions menées à l'encontre de la France, sans en préciser la nature exacte. Le chef d'État iranien, Massoud Pezeshkian, a rejeté ces allégations, tout en critiquant le ministre des Affaires étrangères, Jean-N",
-      "image": "https://s.rfi.fr/media/display/d053b7a6-fcba-11f1-a196-216aed18483f/w:1024/p:16x9/2026-12-16T213359Z-1966089273-RC289PA1OH3A-RTRMADP-3-EU-SUMMIT.jpg",
-      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/emmanuel-macron-demande-au-president-iranien-de-cesser-les-actions-hosti-f65f8af9e4.html"
-    },
-    {
-      "title": "Israël: après les manifestations pro-Netanyahu, le gouvernement veut contenir les violences racistes",
-      "url": "https://www.rfi.fr/fr/moyen-orient/20261224-isra%C3%ABl-apr%C3%A8s-les-manifestations-pro-netanyahu-le-gouvernement-veut-contenir-les-violences-racistes",
-      "source": "RFI",
-      "publishedAt": "2026-12-24T18:29:03.000Z",
-      "summary": "Les autorités israéliennes tentent de contenir l'escalade de violences. En marge des manifestations contre le nouveau gouvernement arrivé au pouvoir avec le soutien des partis arabes israéliens, plusieurs villes ont été le théâtre d'émeutes et d'agressions racistes. Alors qu'une nouvelle mobilisation est prévue samedi ",
-      "image": "https://s.rfi.fr/media/display/a43b5510-ffc7-11f1-8080-93f4f5b28d02/w:1024/p:16x9/AFP-20261219-AA-20122026-3092826-v1-HighRes-NetanyahuSupportersRallyInTelAvivTo.jpg",
-      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/israel-apres-les-manifestations-pro-netanyahu-le-gouvernement-veut-conte-8eeedc23e8.html"
-    },
-    {
-      "title": "Le Nigéria ferme sa frontière avec le Niger face à l'afflux des réfugiés Mahamid",
-      "url": "https://www.france24.com/fr/vid%C3%A9o/20261224-le-nig%C3%A9ria-ferme-sa-fronti%C3%A8re-avec-le-niger-face-%C3%A0-l-afflux-des-r%C3%A9fugi%C3%A9s-mahamid",
-      "source": "France 24",
-      "publishedAt": "2026-12-24T18:08:38.000Z",
-      "summary": "🇳🇬 Le Nigeria ferme partiellement sa frontière avec le Niger. Abuja ne veut plus accueillir de réfugiés arabes Mahamid, cette communauté expulsée du Niger qui l'accuse de soutenir des groupes djihadistes armés.",
-      "image": "https://s.france24.com/media/display/436417fe-ffc2-11f1-8417-93f4f5b28d02/w:1024/p:16x9/Couv-NIGERIA-Afflux-Mahamid.jpg",
-      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/le-nigeria-ferme-sa-frontiere-avec-le-niger-face-a-l-afflux-des-refugies-b31bc0a5f1.html"
-    },
-    {
-      "title": "Présidentielle 2027: pour s'inviter dans les repas des fêtes, les candidat lancent leurs jeux de société",
-      "url": "https://www.rfi.fr/fr/europe/20261224-pr%C3%A9sidentielle-2027-pour-s-inviter-dans-les-repas-des-f%C3%AAtes-les-candidat-lancent-leurs-jeux-de-soci%C3%A9t%C3%A9",
-      "source": "RFI",
-      "publishedAt": "2026-12-24T18:03:52.000Z",
-      "summary": "Plusieurs candidats proposent des jeux de société, cahiers imprimés et applications en ligne pour lancer des discussion durant les fêtes. Tandis que certains y font la caricature des membres de la famille - de l'étudiante anticapitaliste à l'oncle antivax -, d'autres proposent des arguments pour briller dans les débats",
-      "image": "https://s.rfi.fr/media/display/285816ca-ffc4-11f1-ae12-216aed18483f/w:1024/p:16x9/AFP-20261217-HL-AMORCILLO-3423716-v1-HighRes-FranceIllustrationChristmasEveFami.jpg",
-      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/presidentielle-2027-pour-s-inviter-dans-les-repas-des-fetes-les-candidat-79950c4d8c.html"
-    },
-    {
-      "title": "Cancer du pancréas : la France obtient un \"accès accéléré\" au médicament Rasonque",
-      "url": "https://www.france24.com/fr/france/20261224-cancer-du-pancr%C3%A9as-le-labo-revolution-medicines-s-engage-%C3%A0-un-acc%C3%A8s-acc%C3%A9l%C3%A9r%C3%A9-%C3%A0-son-m%C3%A9dicament-rasonque",
-      "source": "France 24",
-      "publishedAt": "2026-12-24T17:19:51.000Z",
-      "summary": "Le gouvernement français, qui a accentué jeudi sa pression sur le laboratoire américain à l'origine du Rasonque a obtenu gain de cause. \"L’engagement du laboratoire vient d’être obtenu pour un accès accéléré en France\" à ce traitement innovant contre le cancer du pancréas, s'est félicité Emmanuel Macron. \"Tout est réun",
-      "image": "https://s.france24.com/media/display/39ef8806-ffbe-11f1-b085-c96e65c7c051/w:1024/p:16x9/Part-GTY-866755520-1-1-0.jpg",
-      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/cancer-du-pancreas-la-france-obtient-un-acces-accelere-au-medicament-ras-e861b86b2c.html"
-    },
-    {
-      "title": "La Thaïlande réclame l'aide de Moscou pour retrouver ses ressortissants engagés dans l'armée russe en Ukraine",
-      "url": "https://www.rfi.fr/fr/asie-pacifique/20261224-la-tha%C3%AFlande-r%C3%A9clame-l-aide-de-moscou-pour-retrouver-ses-ressortissants-engag%C3%A9s-dans-l-arm%C3%A9e-russe-en-ukraine",
-      "source": "RFI",
-      "publishedAt": "2026-12-24T16:36:33.000Z",
-      "summary": "Le ministre des Affraires étrangères thaïlandais a déclaré mercredi 23 décembre 2026 que des citoyens thaïlandais ont été trompés pour rejoindre l'armée russe dans sa guerre en Ukraine. Sihasak Phuangketkeow a rencontré à Bangkok l’ambassadeur de Russie, pour demander l'aide de Moscou dans ses recherches pour retrouver",
-      "image": "https://s.rfi.fr/media/display/4fac4ac4-4869-11f1-8d95-005056a90284/w:1024/p:16x9/AP24332400271378.jpg",
-      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/la-thailande-reclame-l-aide-de-moscou-pour-retrouver-ses-ressortissants--93b15633c9.html"
-    },
-    {
-      "title": "Quatre pétroliers incendiés par des mines marines dans le détroit d'Ormuz",
-      "url": "https://fr.euronews.com/2026/12/24/des-petroliers-incendies-par-des-mines-dans-le-detroit-dormuz-des-attaques-bloquent-le-pet",
-      "source": "Euronews",
-      "publishedAt": "2026-12-24T16:35:34.000Z",
-      "summary": "L'Institut pour l'étude de la guerre écrit dans un rapport que l'Iran menace de poursuivre ses attaques contre les navires transportant le pétrole irakien si le Premier ministre Ali al-Zaidi continue de limiter l'influence de Téhéran et des milices qu'elle soutient.",
-      "image": "https://images.euronews.com/articles/stories/10/04/69/72/696x392_cmsv2_f30f7c25-2282-57d3-8db6-cdcc1fd580a5-10046972.jpg",
-      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/quatre-petroliers-incendies-par-des-mines-marines-dans-le-detroit-d-ormu-35b636a5fd.html"
-    },
-    {
-      "title": "En Ukraine, un banquet de Noël pour sensibiliser à l'adoption des orphelins de guerre",
-      "url": "https://www.france24.com/fr/europe/20261224-ukraine-banquet-noel-sensibiliser-adoption-orphelins-guerre-russie",
-      "source": "France 24",
-      "publishedAt": "2026-12-24T16:34:25.000Z",
-      "summary": "En cette matinée de décembre, les Ouhorski roulent vers Lviv pour un banquet de Noël. Katia et Daria, sœurs biologiques, ont été accueillies par cette famille après la mort de leur mère. Alors que 18 000 enfants ukrainiens restent encore détenus en Russie, le gouvernement veut développer les dispositifs de familles d'a",
-      "image": "https://s.france24.com/media/display/9872aa68-ffa3-11f1-acb0-216aed18483f/w:1024/p:16x9/EN-NW-PKG-GULLIVER-XMAS-IN-UKRAINE-DO-NOT-PLAY-BEFORE-CHRISTMAS-BROWN-Juliette-transfer-Copy-03-frame-465.jpeg",
-      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/en-ukraine-un-banquet-de-noel-pour-sensibiliser-a-l-adoption-des-orpheli-bed04fce01.html"
-    },
-    {
-      "title": "Tesla livre son premier Cybercab, mais le robotaxi autonome soulève encore des questions",
-      "url": "https://www.01net.com/actualites/tesla-livre-son-premier-cybercab-mais-le-robotaxi-autonome-souleve-encore-des-questions.html",
-      "source": "01net",
-      "publishedAt": "2026-12-24T16:04:51.000Z",
-      "summary": "Tesla vient de livrer son tout premier Cybercab à un particulier, marquant une nouvelle étape dans le développement de ses voitures autonomes. Dépourvu de volant et de pédales, ce robotaxi entend révolutionner le transport individuel, mais son utilisation reste soumise à plusieurs contraintes.",
-      "image": "https://www.01net.com/app/uploads/2026/10/Tesla-Cybercab-1344x896.jpg",
-      "category": "IA & Tech",
-      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/tesla-livre-son-premier-cybercab-mais-le-robotaxi-autonome-souleve-encor-6a26f3bbf2.html"
-    },
-    {
-      "title": "Le papier comme valeur refuge : les cyberattaques dopées à l’IA font exploser les actions de Xerox et Kodak",
-      "url": "https://www.frandroid.com/culture-tech/3377583_le-papier-comme-valeur-refuge-les-cyberattaques-dopees-a-lia-font-exploser-les-actions-de-xerox-et-kodak",
-      "source": "Frandroid",
-      "publishedAt": "2026-12-24T15:55:17.000Z",
-      "summary": "L'action Xerox a plus que doublé en quatre séances à Wall Street, portée par des particuliers qui misent sur un retour du papier face aux cyberattaques dopées à l'IA. Kodak, qui relance la fabrication de microfilm, a pris environ 43 % en deux semaines.",
-      "image": "https://img.frandroid.com/images.frandroid.com/wp-content/uploads/2026/12/papier-xerox-cyberattaques.jpeg?resize=1200,675&key=87e2949a",
-      "category": "IA & Tech",
-      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/le-papier-comme-valeur-refuge-les-cyberattaques-dopees-a-l-ia-font-explo-59406b4cea.html"
-    },
-    {
-      "title": "Non, les candidats à la présidentielle ne touchent pas un million d'euros dès 500 parrainages",
-      "url": "https://www.france24.com/fr/france/20261224-non-candidats-pr%C3%A9sidentielle-ne-touchent-pas-un-million-d-euros-d%C3%A8s-500-parrainages-elections-comptes-campagne-intox",
-      "source": "France 24",
-      "publishedAt": "2026-12-24T15:44:23.000Z",
-      "summary": "Selon l'animateur français Cyril Hanouna, réunir 500 parrainages suffirait à toucher un million d'euros de l'État, de quoi \"faire vivre\" un parti sans dépenser un centime. La séquence, vue plus de 600 000 fois sur les réseaux sociaux, indigne les internautes. Mais que prévoit vraiment la loi ?",
-      "image": "https://s.france24.com/media/display/36e3a0bc-ffa9-11f1-b407-93f4f5b28d02/w:1024/p:16x9/photo-de-Matthew-Metro-sur-son-profil-Facebook-4-3.png",
-      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/non-les-candidats-a-la-presidentielle-ne-touchent-pas-un-million-d-euros-d69750505b.html"
-    },
-    {
-      "title": "ONU: ce que dit la crise de succession d'Antonio Guterres sur l'état des Nations unies",
-      "url": "https://www.rfi.fr/fr/monde/20261224-onu-ce-que-dit-la-crise-de-succession-d-antonio-guterres-sur-l-%C3%A9tat-des-nations-unies",
-      "source": "RFI",
-      "publishedAt": "2026-12-24T15:41:24.000Z",
-      "summary": "La crise de succession continue aux Nations unies, faute d'avoir pu désigner un nouveau secrétaire général avant le départ d'Antonio Guterres, dont le mandat s'achève le 31 décembre. Fait plutôt rare, la secrétaire générale adjointe, Catherine Pollard, a été désignée pour assurer l'intérim jusqu'au 28 février. C'est un",
-      "image": "https://s.rfi.fr/media/display/3be6c742-f991-11f1-a894-c96e65c7c051/w:1024/p:16x9/2026-12-16T174635Z-1521227410-RC249PA6DXBA-RTRMADP-3-UN-SECRETARYGENERAL.jpg",
-      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/onu-ce-que-dit-la-crise-de-succession-d-antonio-guterres-sur-l-etat-des--2a8b7e881f.html"
-    },
-    {
-      "title": "Fuite de données chez IKEA : des clients français sont touchés",
-      "url": "https://www.01net.com/actualites/fuite-de-donnees-chez-ikea-des-clients-francais-sont-touches.html",
-      "source": "01net",
-      "publishedAt": "2026-12-24T17:22:58.000Z",
-      "summary": "Après la Belgique et la Suisse, IKEA prévient ses clients français d'une fuite de données. La violation découle d'un incident survenu chez Yotpo, le prestataire qui gère les avis clients du géant suédois.",
-      "image": "https://www.01net.com/app/uploads/2025/06/ikea-arnaque-1344x896.jpg",
-      "category": "IA & Tech",
-      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/fuite-de-donnees-chez-ikea-des-clients-francais-sont-touches-cc6002376a.html"
-    },
-    {
-      "title": "Derrière le combat Jake Paul – Cédric Doumbé, DAZN envisage une vente et discute avec Disney",
-      "url": "https://www.01net.com/actualites/derriere-le-combat-jake-paul-cedric-doumbe-dazn-envisage-une-vente-et-discute-avec-disney.html",
-      "source": "01net",
-      "publishedAt": "2026-12-24T16:32:37.000Z",
-      "summary": "Alors qu'il diffuse ce soir le combat très attendu entre Jake Paul et Cédric Doumbé, DAZN chercherait une solution pour son avenir. Les pertes du diffuseur de la Liga et de la Serie A en France continuent de se creuser, si bien que la plateforme discuterait notamment avec Disney.",
-      "image": "https://www.01net.com/app/uploads/2026/12/dazn-01net-logo-1344x896.jpg",
-      "category": "IA & Tech",
-      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/derriere-le-combat-jake-paul-cedric-doumbe-dazn-envisage-une-vente-et-di-96853109ef.html"
+      "publishedAt": "2026-12-24T21:25:59.000Z",
+      "summary": "Au Sénégal, les déclarations d'Ousmane Sonko sont dans le viseur de l'Office nationale de lutte contre la corruption. Ce mardi lors d'une conférence de presse, le Président de l'Assemblée nationale a révélé avoir subi une tentative de corruption lorsqu'il était Premier ministre dans le but de faire passer certaines loi",
+      "image": "https://s.france24.com/media/display/a4ce7030-ffdf-11f1-8a5d-dda51d11c6f2/w:1024/p:16x9/capture-67d0f293-1.png",
+      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/senegal-l-ofnac-ouvre-une-enquete-anti-corruption-apres-des-propos-d-ous-8691af84f9.html"
     }
   ]
 }
