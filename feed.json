@@ -1,6 +1,16 @@
 {
-  "updatedAt": "2026-12-27T19:40:58.884Z",
+  "updatedAt": "2026-12-27T23:15:26.014Z",
   "items": [
+    {
+      "title": "Comment jouer à vos jeux PC sur Android grâce à… Apple",
+      "url": "https://www.frandroid.com/android/3378163_comment-jouer-a-vos-jeux-pc-sur-android-grace-a-apple",
+      "source": "Frandroid",
+      "publishedAt": "2026-12-27T20:38:42.000Z",
+      "summary": "Pour faire tourner vos jeux Steam sur Android, pourquoi s’embêter avec Windows quand on peut passer par le Mac&nbsp;? C’est l’idée derrière la dernière mise à jour de DroidDeck, avec des premiers résultats assez étonnants.",
+      "image": "https://img.frandroid.com/images.frandroid.com/wp-content/uploads/2026/12/image-310.png?resize=1200,675&key=b153cc75",
+      "category": "IA & Tech",
+      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/comment-jouer-a-vos-jeux-pc-sur-android-grace-a-apple-339841bef9.html"
+    },
     {
       "title": "Mistral AI confirme une intrusion et reconnaît ignorer ce qui a été copié",
       "url": "https://www.frandroid.com/culture-tech/intelligence-artificielle/3378151_mistral-ai-confirme-une-intrusion-et-reconnait-ignorer-ce-qui-a-ete-copie",
@@ -12,14 +22,56 @@
       "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/mistral-ai-confirme-une-intrusion-et-reconnait-ignorer-ce-qui-a-ete-copi-df600e9aa7.html"
     },
     {
-      "title": "J’ai testé la JBL Cove P1 : l’enceinte Wi-Fi qui passe du salon à la terrasse sans rien reconfigurer",
-      "url": "https://www.frandroid.com/marques/jbl/3367867_jai-teste-la-jbl-cove-p1-lenceinte-wi-fi-qui-passe-du-salon-a-la-terrasse-sans-rien-reconfigurer",
-      "source": "Frandroid",
-      "publishedAt": "2026-12-27T19:00:00.000Z",
-      "summary": "Un peu moins chère que la Sonos Move 2, la JBL Cove P1 est une enceinte Wi-Fi sur batterie, étanche et compatible Dolby Atmos. Nous l'avons testée pour savoir si cette nomade résidentielle de 3,26 kg peut vraiment remplacer une enceinte fixe dans le salon, sans rien sacrifier au son.",
-      "image": "https://img.frandroid.com/images.frandroid.com/wp-content/uploads/2026/08/jbl-cove-p1-lifestyle.jpg?resize=1200,675&key=a6d20833",
-      "category": "IA & Tech",
-      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/j-ai-teste-la-jbl-cove-p1-l-enceinte-wi-fi-qui-passe-du-salon-a-la-terra-5f5d4f9081.html"
+      "title": "RDC: après les inondations meurtrières, les familles des disparus kinois dénoncent l'inaction des autorités",
+      "url": "https://www.rfi.fr/fr/afrique/20261227-rdc-apr%C3%A8s-les-inondations-meurtri%C3%A8res-les-familles-des-disparus-kinois-d%C3%A9noncent-l-inaction-des-autorit%C3%A9s",
+      "source": "RFI",
+      "publishedAt": "2026-12-27T23:04:00.000Z",
+      "summary": "En République démocratique du Congo (RDC), cinq jours après les pluies diluviennes qui ont fait au moins 115 morts et une douzaine de disparus à Kinshasa, les familles des personnes portées disparues dénoncent l'inaction des autorités, alors que le gouvernement avait annoncé des opérations de recherche des corps. Si pl",
+      "image": "https://s.rfi.fr/media/display/27ad180c-0248-11f2-89b1-dda51d11c6f2/w:1024/p:16x9/AP26358424679117-1.jpg",
+      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/rdc-apres-les-inondations-meurtrieres-les-familles-des-disparus-kinois-d-0ce6eb71bc.html"
+    },
+    {
+      "title": "Des lieux, des vies: les «Drunken lectures» à Nairobi au Kenya, un espace de débats politiques",
+      "url": "https://www.rfi.fr/fr/podcasts/les-s%C3%A9ries-des-m%C3%A9dias-francophones-publics/20261227-des-lieux-des-vies-les-drunken-lectures-%C3%A0-nairobi-au-kenya-un-espace-de-d%C3%A9bats-politiques",
+      "source": "RFI",
+      "publishedAt": "2026-12-27T23:00:04.000Z",
+      "summary": "En 2024, la génération Z (ou Gen Z) kényane a secoué la vie politique du pays quand une mobilisation contre la loi de finances a culminé dans la prise du Parlement par les manifestants. Depuis lors, elle s’exprime comme elle le peut dans un climat politique tendu, et s’organisent des espaces de débats politiques. C’est",
+      "image": "https://s.rfi.fr/media/display/098d0542-0209-11f2-91da-93f4f5b28d02/w:1024/p:16x9/Photo-Drunken-Lecture-1000563299.jpg",
+      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/des-lieux-des-vies-les-drunken-lectures-a-nairobi-au-kenya-un-espace-de--c9f725a1fa.html"
+    },
+    {
+      "title": "Liban: l'armée israélienne bombarde l'est du pays, le Hezbollah jure de poursuivre le combat",
+      "url": "https://www.rfi.fr/fr/moyen-orient/20261227-liban-l-arm%C3%A9e-isra%C3%A9lienne-bombarde-l-est-du-pays-le-hezbollah-jure-de-poursuivre-le-combat",
+      "source": "RFI",
+      "publishedAt": "2026-12-27T22:27:26.000Z",
+      "summary": "L'armée israélienne a mené dimanche 27 décembre plusieurs frappes dans l'est du Liban. Au cours de la journée, les funérailles d'un haut responsable militaire du mouvement pro-iranien tué la veille par Israël se sont tenues au sud de la capitale. Des tensions ont suivi entre les partisans du mouvement et la police, à B",
+      "image": "https://s.rfi.fr/media/display/1c84b252-0205-11f2-96ac-c96e65c7c051/w:1024/p:16x9/AFP-20261227-AA-27122026-3100449-v1-HighRes-IsraeliArmyBombsBuildingInLebanonIt.jpg",
+      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/liban-l-armee-israelienne-bombarde-l-est-du-pays-le-hezbollah-jure-de-po-30bfc45662.html"
+    },
+    {
+      "title": "Le sélectionneur de la Guinée, Paulo Duarte, démissionne sur fond de salaires impayés",
+      "url": "https://www.rfi.fr/fr/afrique-foot/20261227-le-s%C3%A9lectionneur-de-la-guin%C3%A9e-paulo-duarte-d%C3%A9missionne-sur-fond-de-salaires-impay%C3%A9s",
+      "source": "RFI",
+      "publishedAt": "2026-12-27T22:11:49.000Z",
+      "summary": "Paulo Duarte a démissionné de son poste de sélectionneur de la Guinée ce dimanche 27 décembre. Le Portugais explique son choix par des salaires impayés de la part de la Fédération, alors que le Sily National a encore deux matches hautement importants à disputer dans les éliminatoires de la CAN.",
+      "image": "https://s.rfi.fr/media/display/e0f65a66-1156-11ea-9061-005056bf7c53/w:1024/p:16x9/paulo_duarte_coach-burkina_prw_img_7599_copie_0.jpg",
+      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/le-selectionneur-de-la-guinee-paulo-duarte-demissionne-sur-fond-de-salai-f8c46199cd.html"
+    },
+    {
+      "title": "Présidentielle en Serbie : la Liste étudiante revendique la victoire de son candidat Radomir Saicic",
+      "url": "https://www.france24.com/fr/europe/20261227-serbie-la-liste-%C3%A9tudiante-revendique-la-victoire-son-candidat-radomir-saicic-%C3%A9lu-pr%C3%A9sident",
+      "source": "France 24",
+      "publishedAt": "2026-12-27T20:41:15.000Z",
+      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/presidentielle-en-serbie-la-liste-etudiante-revendique-la-victoire-de-so-9888a74485.html"
+    },
+    {
+      "title": "Serbie: le candidat des étudiants Radomir Saicic donné vainqueur de l'élection présidentielle",
+      "url": "https://www.rfi.fr/fr/europe/20261227-pr%C3%A9sidentielle-en-serbie-le-candidat-des-%C3%A9tudiants-radomir-saicic-revendique-la-victoire",
+      "source": "RFI",
+      "publishedAt": "2026-12-27T20:29:26.000Z",
+      "summary": "La Liste étudiante a revendiqué dimanche 27 décembre la victoire à l'élection présidentielle serbe de son candidat, le professeur de chimie Radomir Saicic. Après le dépouillement de plus des deux tiers des bulletins, le candidat récolte plus de 85 % des suffrages. Une élection qui confirme la percée du mouvement étudia",
+      "image": "https://s.rfi.fr/media/display/b263f0c6-0232-11f2-9e8e-216aed18483f/w:1024/p:16x9/2026-12-27T201658Z-1248303303-RC2KGPAKJ9DE-RTRMADP-3-SERBIA-ELECTION-PRESIDENT.jpg",
+      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/serbie-le-candidat-des-etudiants-radomir-saicic-donne-vainqueur-de-l-ele-d787c45f2a.html"
     },
     {
       "title": "Bangladesh: à la frontière, des soutiens en nombre pour le retour de Sheikh Hasina et la sécurité renforcée",
@@ -31,40 +83,14 @@
       "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/bangladesh-a-la-frontiere-des-soutiens-en-nombre-pour-le-retour-de-sheik-8c5351892c.html"
     },
     {
-      "title": "Cuba: l'alliance Caricom se propose comme médiateur «diplomatique» dans la crise avec les États-Unis",
-      "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261227-cuba-l-alliance-caricom-se-propose-comme-m%C3%A9diateur-diplomatique-dans-la-crise-avec-les-%C3%A9tats-unis",
-      "source": "RFI",
-      "publishedAt": "2026-12-27T16:56:30.000Z",
-      "summary": "Tandis que Washington fait peser la menace d'une intervention militaire sur l'état insulaire, l'organisation caribéenne a proposé dimanche 27 décembre d'intervenir dans la crise afin de « désamorcer les tensions ». Elle fait part de ses préoccupations, tandis que des opérations militaires américaines ont eu lieu en Flo",
-      "image": "https://s.rfi.fr/media/display/8192859c-1e56-11ef-9137-005056bf30b7/w:1024/p:16x9/2024-05-28T171326Z_2131446083_RC2YP7A3YQGG_RTRMADP_3_USA-CUBA.JPG",
-      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/cuba-l-alliance-caricom-se-propose-comme-mediateur-diplomatique-dans-la--e8b850a1b5.html"
-    },
-    {
-      "title": "En Serbie, faible participation à la présidentielle après les explosions",
-      "url": "https://www.france24.com/fr/vid%C3%A9o/20261227-en-serbie-faible-participation-%C3%A0-la-pr%C3%A9sidentielle-apr%C3%A8s-les-explosions",
-      "source": "France 24",
-      "publishedAt": "2026-12-27T16:14:53.000Z",
-      "summary": "Les Serbes élisent dimanche leur président, un premier test électoral pour la Liste étudiante, majoritaire au Parlement depuis novembre. Le scrutin mobilise peu sur fond d'interrogations concernant les explosions qui ont fait vingt morts le 12 décembre dans une usine d'armement.",
-      "image": "https://s.france24.com/media/display/46ffa86a-0210-11f2-a799-b345180e84f4/w:1024/p:16x9/capture-469a7717.jpg",
-      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/en-serbie-faible-participation-a-la-presidentielle-apres-les-explosions-3c3fbe90d6.html"
-    },
-    {
-      "title": "RDC: à Beni, les attaques contre les structures de santé fragilisent la riposte contre Ebola",
-      "url": "https://www.rfi.fr/fr/afrique/20261227-rdc-%C3%A0-beni-les-attaques-contre-les-structures-de-sant%C3%A9-fragilisent-la-riposte-contre-ebola",
-      "source": "RFI",
-      "publishedAt": "2026-12-27T16:07:59.000Z",
-      "summary": "Dans l'est de la RDC, sept jeunes ont été interpellés à Beni après l'attaque, samedi 26 décembre, du centre hospitalier Sainte-Joséphine-Bakhita. Selon la police, du matériel a été détruit et un feu allumé à l'intérieur. Des manifestations avaient éclaté dans le quartier Butsili après la mort d'un jeune, la veille, au ",
-      "image": "https://s.rfi.fr/media/display/783e9bf4-d35b-11f1-96db-75c7729144f1/w:1024/p:16x9/AP26300598721908.jpg",
-      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/rdc-a-beni-les-attaques-contre-les-structures-de-sante-fragilisent-la-ri-7a0813a3bc.html"
-    },
-    {
-      "title": "Solstice à Stonehenge, Super Lune hivernale et arrivée du père Noël : la semaine en images",
-      "url": "https://www.france24.com/fr/europe/20261227-solstice-stonehenge-super-lune-hivernale-arriv%C3%A9e-p%C3%A8re-no%C3%ABl-la-semaine-en-images",
-      "source": "France 24",
-      "publishedAt": "2026-12-27T14:15:59.000Z",
-      "summary": "La célébration du solstice d'hiver au milieu du monument mégalithique de Stonehenge, la dernière Super Lune de l'année 2026 ou encore un Père Noël au milieu de la faune marine : retour en images sur les événements marquants de la semaine.",
-      "image": "https://s.france24.com/media/display/30f53e86-0111-11f2-b711-216aed18483f/w:1024/p:16x9/Semaine-solstice.jpg",
-      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/solstice-a-stonehenge-super-lune-hivernale-et-arrivee-du-pere-noel-la-se-449dc0a032.html"
+      "title": "J’ai testé la JBL Cove P1 : l’enceinte Wi-Fi qui passe du salon à la terrasse sans rien reconfigurer",
+      "url": "https://www.frandroid.com/marques/jbl/3367867_jai-teste-la-jbl-cove-p1-lenceinte-wi-fi-qui-passe-du-salon-a-la-terrasse-sans-rien-reconfigurer",
+      "source": "Frandroid",
+      "publishedAt": "2026-12-27T19:00:00.000Z",
+      "summary": "Un peu moins chère que la Sonos Move 2, la JBL Cove P1 est une enceinte Wi-Fi sur batterie, étanche et compatible Dolby Atmos. Nous l'avons testée pour savoir si cette nomade résidentielle de 3,26 kg peut vraiment remplacer une enceinte fixe dans le salon, sans rien sacrifier au son.",
+      "image": "https://img.frandroid.com/images.frandroid.com/wp-content/uploads/2026/08/jbl-cove-p1-lifestyle.jpg?resize=1200,675&key=a6d20833",
+      "category": "IA & Tech",
+      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/j-ai-teste-la-jbl-cove-p1-l-enceinte-wi-fi-qui-passe-du-salon-a-la-terra-5f5d4f9081.html"
     },
     {
       "title": "Amendes.gouv.fr toujours fermé trois jours après, mais les délais de paiement courent encore",
@@ -105,56 +131,6 @@
       "image": "https://www.01net.com/app/uploads/2026/12/Canva1920_128037-1344x896.jpg",
       "category": "IA & Tech",
       "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/un-pirate-s-est-infiltre-dans-les-coulisses-du-web-tous-les-mots-de-pass-3dedc2f5ba.html"
-    },
-    {
-      "title": "De nouvelles couleurs sur les cartes météo pour retranscrire les extrêmes climatiques",
-      "url": "https://www.rfi.fr/fr/environnement/20261227-de-nouvelles-couleurs-sur-les-cartes-m%C3%A9t%C3%A9o-pour-retranscrire-les-extr%C3%AAmes-climatiques",
-      "source": "RFI",
-      "publishedAt": "2026-12-27T16:19:42.000Z",
-      "summary": "Alors que les records de chaleur sont battus mois après mois à l'échelle mondiale à cause du changement climatique, les scientifiques sont à court de nuances de rouge pour retranscrire les extrêmes climatiques sur les cartes. Cette année, le programme satellite de l'Union européenne Copernicus estime que la température",
-      "image": "https://s.rfi.fr/media/display/33d8df60-5639-11f0-9766-005056a97e36/w:1024/p:16x9/AP25181402247978.jpg",
-      "category": "IA & Tech",
-      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/de-nouvelles-couleurs-sur-les-cartes-meteo-pour-retranscrire-les-extreme-8fbbdd99be.html"
-    },
-    {
-      "title": "Air fryer, four et cuiseur vapeur en un seul appareil : le Ninja Combi tombe à -29 % et cuisine pour 8 personnes",
-      "url": "https://www.frandroid.com/bons-plans/3376101_air-fryer-four-et-cuiseur-vapeur-en-un-seul-appareil-le-ninja-combi-tombe-a-29-et-cuisine-pour-8-personnes",
-      "source": "Frandroid",
-      "publishedAt": "2026-12-27T16:14:00.000Z",
-      "summary": "Le Ninja Combi est un cuiseur multifonction avec une capacité de 12,5 litres et 12 programmes que vous retrouvez sur Amazon à 199,99 euros au lieu de 279,99 euros.",
-      "image": "https://img.frandroid.com/images.frandroid.com/wp-content/uploads/2026/12/ninja-combi-cooker.jpg?resize=1200,675&key=ba6bab68",
-      "category": "IA & Tech",
-      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/air-fryer-four-et-cuiseur-vapeur-en-un-seul-appareil-le-ninja-combi-tomb-1a20cd18e6.html"
-    },
-    {
-      "title": "Nintendo Switch Online : prix, jeux, fonctionnalités, avantages… Tout ce qu’il faut savoir sur le service en ligne de Nintendo",
-      "url": "https://www.frandroid.com/marques/nintendo/1296269_tout-savoir-sur-le-nintendo-switch-online-prix-jeux-avantages-dlc",
-      "source": "Frandroid",
-      "publishedAt": "2026-12-27T16:02:00.000Z",
-      "summary": "Que l'on ait une Nintendo Switch ou une Nintendo Switch 2, on peut s'abonner au Nintendo Switch Online, un équivalent du Game Pass ou du PlayStation Plus, mais exclusivement réservé à la console phare de Big N. Voici tout ce qu'il faut savoir sur le Nintendo Switch Online.",
-      "image": "https://img.frandroid.com/images.frandroid.com/wp-content/uploads/2025/06/nintendo-switch-2-373-scaled.jpg?resize=1200,675&key=64bac199",
-      "category": "IA & Tech",
-      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/nintendo-switch-online-prix-jeux-fonctionnalites-avantages-tout-ce-qu-il-c2f607bb71.html"
-    },
-    {
-      "title": "Et si nous avions six doigts ? Ce pouce robot révèle l’incroyable capacité d’adaptation du cerveau humain",
-      "url": "https://www.01net.com/actualites/et-si-nous-avions-six-doigts-ce-pouce-robot-revele-lincroyable-capacite-dadaptation-du-cerveau-humain.html",
-      "source": "01net",
-      "publishedAt": "2026-12-27T15:03:52.000Z",
-      "summary": "Plus de cent volontaires ont porté un pouce robotisé supplémentaire, piloté par leurs orteils. Au bout de sept jours, leur cerveau le traitait presque comme un doigt de chair. L'appareil n'embarque pourtant aucun capteur de toucher.",
-      "image": "https://www.01net.com/app/uploads/2026/12/Canva1920_128035-1344x896.jpg",
-      "category": "IA & Tech",
-      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/et-si-nous-avions-six-doigts-ce-pouce-robot-revele-l-incroyable-capacite-6b51a4460d.html"
-    },
-    {
-      "title": "Affiché à -500 €, l’étonnant système home cinéma Sony Bravia Trio sépare ses enceintes pour élargir la scène sonore",
-      "url": "https://www.frandroid.com/bons-plans/3375591_affiche-a-500-e-letonnant-systeme-home-cinema-sony-bravia-trio-separe-ses-enceintes-pour-elargir-la-scene-sonore",
-      "source": "Frandroid",
-      "publishedAt": "2026-12-27T14:28:00.000Z",
-      "summary": "Avec ses trois enceintes physiques, sa compatibilité Dolby Atmos et DTS:X pour une puissance de 405 W, la Sony Bravia Trio séduit aussi avec son prix de 1 490 euros au lieu de 1 990 euros sur Son-Vidéo.com.",
-      "image": "https://img.frandroid.com/images.frandroid.com/wp-content/uploads/2026/12/sony-bravia-trio.jpg?resize=1200,675&key=228b824e",
-      "category": "IA & Tech",
-      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/affiche-a-500-l-etonnant-systeme-home-cinema-sony-bravia-trio-separe-ses-2bf7d6ee3b.html"
     }
   ]
 }
