@@ -1,174 +1,89 @@
 {
-  "updatedAt": "2026-12-30T15:40:33.183Z",
+  "updatedAt": "2026-12-30T21:39:52.349Z",
   "items": [
     {
-      "title": "Test de l’Apple Mac Studio M5 Ultra : j’ai passé quinze jours avec un ordinateur à 14 079 € et je sais désormais lequel acheter",
-      "url": "https://www.frandroid.com/test/3380969_test-apple-mac-studio-m5-ultra",
-      "source": "Frandroid",
-      "publishedAt": "2026-12-30T15:35:00.000Z",
-      "summary": "Apple nous a prêté un Mac Studio M5 Ultra à 14&nbsp;079&nbsp;€, avec 256&nbsp;Go de mémoire et 4&nbsp;To de stockage. Après quinze jours à compiler du code, à générer des images et à faire tourner des IA de 200&nbsp;Go, je sais surtout quelles options je garderais sur le bon de commande.",
-      "category": "IA & Tech",
-      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/test-de-l-apple-mac-studio-m5-ultra-j-ai-passe-quinze-jours-avec-un-ordi-303c6ecf56.html"
-    },
-    {
-      "title": "SteamOS : ASRock défie la Steam Machine de Valve avec un mini-PC de salon à 16 Go de VRAM",
-      "url": "https://www.frandroid.com/produits-android/ordinateurs/3381259_steamos-asrock-defie-la-steam-machine-de-valve-avec-un-mini-pc-de-salon-a-16-go-de-vram",
-      "source": "Frandroid",
-      "publishedAt": "2026-12-30T15:32:28.000Z",
-      "summary": "ASRock exposera au CES 2027, du 6 au 9 janvier à Las Vegas, un PC de salon de 8 litres sous SteamOS, équipé d'une Radeon RX 9060 XT PRO à 16 Go de mémoire vidéo. Il aura deux fois plus de mémoire vidéo que la Steam Machine de Valve, vendue 1 039 euros.",
-      "image": "https://img.frandroid.com/images.frandroid.com/wp-content/uploads/2026/12/Asrock-Steamos-1.webp?resize=1200,675&key=17f0c715",
-      "category": "IA & Tech",
-      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/steamos-asrock-defie-la-steam-machine-de-valve-avec-un-mini-pc-de-salon--b07f2eccd8.html"
-    },
-    {
-      "title": "Israël : le nouveau gouvernement prend ses distances avec l'extrême droite européenne",
-      "url": "https://www.france24.com/fr/vid%C3%A9o/20261230-isra%C3%ABl-le-nouveau-gouvernement-prend-ses-distances-avec-l-extr%C3%AAme-droite-europ%C3%A9enne",
-      "source": "France 24",
-      "publishedAt": "2026-12-30T15:23:36.000Z",
-      "summary": "C'est un changement de cap dans la diplomatie israélienne, qui pourrait fragiliser les liens entre Israël et l'extrême droite européenne. Le nouveau ministre des Affaires étrangères, Yair Lapid, vient d'adresser une lettre à l'ensemble des ambassades israéliennes pour encadrer leurs relations avec les partis situés aux",
-      "image": "https://s.france24.com/media/display/11a9e89a-0460-11f2-b8a8-595a5dbdf734/w:1024/p:16x9/FR-20261230-150530-151047-CS.jpg",
-      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/israel-le-nouveau-gouvernement-prend-ses-distances-avec-l-extreme-droite-8198477633.html"
-    },
-    {
-      "title": "Cyberattaque de l’Assemblée nationale : des données sensibles potentiellement volées, le gouvernement prend la parole",
-      "url": "https://www.01net.com/actualites/cyberattaque-de-lassemblee-nationale-des-donnees-sensibles-potentiellement-volees-le-gouvernement-prend-la-parole.html",
+      "title": "Tesla rattrape son retard sur Renault et Volkswagen avec cette nouveauté, mais il y a un hic",
+      "url": "https://www.01net.com/actualites/tesla-rattrape-son-retard-sur-renault-et-volkswagen-avec-cette-nouveaute-mais-il-y-a-un-hic.html",
       "source": "01net",
-      "publishedAt": "2026-12-30T14:52:15.000Z",
-      "summary": "Le site de l’Assemblée nationale a été piraté par un hacker surnommé 0xRuby. Selon les informations d’un hacker éthique, le pirate aurait mis en vente la base de données de l’Assemblée nationale. Un échantillon est même disponible en ligne, et autant dire que des informations confidentielles s’y trouvent. Face aux cybe",
-      "image": "https://www.01net.com/app/uploads/2026/12/France-1344x896.jpg",
+      "publishedAt": "2026-12-30T17:45:11.000Z",
+      "summary": "Tesla déploie enfin sa fonction de recharge bidirectionnelle V2L en France. Baptisée Powershare, elle permettra aux propriétaires de certaines Model 3 et Model Y d'alimenter des appareils électriques. Mais attention, tous les véhicules ne seront pas compatibles.",
+      "image": "https://www.01net.com/app/uploads/2026/10/tesla-model-y-7-1344x896.jpg",
       "category": "IA & Tech",
-      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/cyberattaque-de-l-assemblee-nationale-des-donnees-sensibles-potentiellem-01f0d35f0e.html"
+      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/tesla-rattrape-son-retard-sur-renault-et-volkswagen-avec-cette-nouveaute-e06dde3a2c.html"
     },
     {
-      "title": "« Même un développeur de 12 ans ferait mieux » : le pirate de l’Assemblée nationale se moque de la sécurité de l’État",
-      "url": "https://www.frandroid.com/culture-tech/3381183_meme-un-developpeur-de-12-ans-ferait-mieux-le-pirate-de-lassemblee-nationale-se-moque-de-la-securite-de-letat",
-      "source": "Frandroid",
-      "publishedAt": "2026-12-30T14:33:27.000Z",
-      "summary": "« Même un développeur de 12 ans ferait mieux en matière de sécurité » : dans un entretien publié ce mercredi 30 décembre, le pirate présumé du cadastre et de l’Assemblée nationale affirme être entré dans les systèmes de l'État en une dizaine de minutes.",
-      "image": "https://img.frandroid.com/images.frandroid.com/wp-content/uploads/2026/12/0xruby-pochoir-frandroid.jpg?resize=1200,675&key=a785159b",
-      "category": "IA & Tech",
-      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/meme-un-developpeur-de-12-ans-ferait-mieux-le-pirate-de-l-assemblee-nati-10f938033f.html"
-    },
-    {
-      "title": "Irak, Iran et Cuba: comment les États-Unis ont justifié des guerres et opérations contestées",
-      "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261230-irak-iran-et-cuba-comment-les-%C3%A9tats-unis-ont-justifi%C3%A9-des-guerres-et-op%C3%A9rations-contest%C3%A9es",
+      "title": "Cyberattaques: des secrets de l'IA de Google piratés, l'ampleur du vol encore inconnue",
+      "url": "https://www.rfi.fr/fr/technologies/20261230-cyberattaques-des-secrets-de-l-ia-de-google-pirat%C3%A9s-l-ampleur-du-vol-encore-inconnue",
       "source": "RFI",
-      "publishedAt": "2026-12-30T14:12:22.000Z",
-      "summary": "Les États-Unis justifient leurs frappes à Cuba lundi 28 décembre par la menace que le régime castriste fait peser sur la sécurité du pays. Selon l'agence Reuters, les renseignements israéliens auraient alerté l'administration Trump sur des livraisons iraniennes de drones à Cuba et, selon ces mêmes renseignements, ces d",
-      "image": "https://s.rfi.fr/media/display/21c5f10e-0458-11f2-a76c-dda51d11c6f2/w:1024/p:16x9/AP26364062565780.jpg",
-      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/irak-iran-et-cuba-comment-les-etats-unis-ont-justifie-des-guerres-et-ope-2b181651f3.html"
-    },
-    {
-      "title": "Sénégal : Idrissa Seck veut bâtir une coalition d’opposition pour son retour en politique",
-      "url": "https://www.france24.com/fr/vid%C3%A9o/20261230-s%C3%A9n%C3%A9gal-idrissa-seck-veut-b%C3%A2tir-une-coalition-d-opposition-pour-son-retour-en-politique",
-      "source": "France 24",
-      "publishedAt": "2026-12-30T14:12:17.000Z",
-      "summary": "🇸🇳 Au Sénégal, Idrissa Seck veut bâtir une coalition d’opposition. L’ancien Premier ministre l’a annoncé mardi, lors de son retour sur la scène politique. Son ambition : offrir une alternative autre que Diomaye Faye et Ousmane Sonko.",
-      "image": "https://s.france24.com/media/display/a1de2b3e-0455-11f2-ada7-59ec80bf33d0/w:1024/p:16x9/Couv-SENEGAL-Idrassa-Seck.jpg",
-      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/senegal-idrissa-seck-veut-batir-une-coalition-d-opposition-pour-son-reto-46f97bb20e.html"
-    },
-    {
-      "title": "« Reprendre l’avantage sur les attaquants » : la France mise sur Mistral AI pour traquer ses failles de sécurité avec un timing cruel",
-      "url": "https://www.frandroid.com/culture-tech/intelligence-artificielle/3381129_reprendre-lavantage-sur-les-attaquants-la-france-mise-sur-mistral-ai-pour-traquer-ses-failles-de-securite-avec-un-timing-cruel",
-      "source": "Frandroid",
-      "publishedAt": "2026-12-30T14:07:14.000Z",
-      "summary": "Sébastien Lecornu a cité Mistral AI parmi les partenaires de l'État pour bâtir une cyberdéfense fondée sur l'IA. Le chantier a déjà commencé, avec une plateforme censée trouver et corriger les failles des logiciels publics. Mais l'entreprise française vient elle-même de confirmer une intrusion dans son assistant Vibe.",
-      "image": "https://img.frandroid.com/images.frandroid.com/wp-content/uploads/2026/12/mistral-securite-sebastien-lecornu.png?resize=1200,675&key=bf885ea1",
+      "publishedAt": "2026-12-30T17:41:12.000Z",
+      "summary": "Google a révélé mardi 29 décembre que ses secrets de fabrication de modèles d'intelligence artificielle, dont le plus puissant, ont été volés. Même les géants de l'intelligence artificielle n'échappent donc pas aux piratages informatiques, qu'ils viennent d'États ou de criminels.",
+      "image": "https://s.rfi.fr/media/display/a94f6766-046e-11f2-8b15-b345180e84f4/w:1024/p:16x9/AP26343571520430.jpg",
       "category": "IA & Tech",
-      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/reprendre-l-avantage-sur-les-attaquants-la-france-mise-sur-mistral-ai-po-6d8259617c.html"
+      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/cyberattaques-des-secrets-de-l-ia-de-google-pirates-l-ampleur-du-vol-enc-558717914c.html"
     },
     {
-      "title": "Après l’Assemblée nationale et le cadastre, 16 millions de comptes Urssaf seraient exposés",
-      "url": "https://www.frandroid.com/culture-tech/3381117_apres-lassemblee-nationale-et-le-cadastre-16-millions-de-comptes-urssaf-seraient-exposes",
-      "source": "Frandroid",
-      "publishedAt": "2026-12-30T13:52:30.000Z",
-      "summary": "L'entrepreneur Pierre Bouquet affirme, ce mardi 29 décembre, que 16 millions de comptes Urssaf seraient exposés par une faille dont on ignore la nature. L'alerte tombe entre le piratage du cadastre et celui du site de l'Assemblée nationale.",
-      "image": "https://img.frandroid.com/images.frandroid.com/wp-content/uploads/2026/09/image-209.png?resize=1200,675&key=65d570f9",
-      "category": "IA & Tech",
-      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/apres-l-assemblee-nationale-et-le-cadastre-16-millions-de-comptes-urssaf-bd844668ce.html"
-    },
-    {
-      "title": "« Défiguré par 0xRuby » : les sites de l’Assemblée nationale et des élections législatives victimes d’un piratage",
-      "url": "https://www.01net.com/actualites/defigure-par-0xruby-les-sites-de-lassemblee-nationale-et-des-elections-legislatives-victimes-dun-piratage.html",
-      "source": "01net",
-      "publishedAt": "2026-12-30T13:48:12.000Z",
-      "summary": "Les sites de l’Assemblée nationale et des élections législatives ont été piratés dans la nuit du 29 au 30 décembre par le pirate 0xRuby. Ce dernier serait également derrière le piratage du site du cadastre, qui a entraîné le vol revendiqué de 81 millions d’enregistrements.",
-      "image": "https://www.01net.com/app/uploads/2026/12/Cyberattaque-1-1344x896.jpg",
-      "category": "IA & Tech",
-      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/defigure-par-0xruby-les-sites-de-l-assemblee-nationale-et-des-elections--5fb28b99cf.html"
-    },
-    {
-      "title": "« Interruptions temporaires » : la France débranche elle-même ses sites face aux vagues de cyberattaques",
-      "url": "https://www.frandroid.com/culture-tech/securite-applications/3380649_interruptions-temporaires-la-france-debranche-elle-meme-ses-sites-face-aux-vagues-de-cyberattaques",
-      "source": "Frandroid",
-      "publishedAt": "2026-12-30T13:47:48.000Z",
-      "summary": "Face à une vague de cyberattaques « sans précédent », Sébastien Lecornu prévient les Français : l'État continuera de couper volontairement certains services publics en ligne, le temps de corriger les failles. Il va falloir « accepter ces interruptions temporaires ».",
-      "image": "https://img.frandroid.com/images.frandroid.com/wp-content/uploads/2026/12/vague-de-piratage-en-france.jpg?resize=1200,675&key=1a3fee7d",
-      "category": "IA & Tech",
-      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/interruptions-temporaires-la-france-debranche-elle-meme-ses-sites-face-a-58980682bf.html"
-    },
-    {
-      "title": "L’Union européenne interdit l’importation de produits liés à la déforestation",
-      "url": "https://www.rfi.fr/fr/environnement/20261230-l-union-europ%C3%A9enne-interdit-l-importation-de-produits-li%C3%A9s-%C3%A0-la-d%C3%A9forestation",
+      "title": "Irak: le groupe armé pro-iranien Al-Noujaba accepte le démantèlement d'une de ses brigades",
+      "url": "https://www.rfi.fr/fr/moyen-orient/20261230-irak-le-groupe-arm%C3%A9-pro-iranien-al-noujaba-accepte-le-d%C3%A9mant%C3%A8lement-d-une-de-ses-brigades",
       "source": "RFI",
-      "publishedAt": "2026-12-30T13:19:02.000Z",
-      "summary": "À partir de mercredi 30 décembre, il n'est plus possible d'importer dans l'Union européenne (UE) certains produits agricoles liés à la déforestation. Publié en 2023 et deux fois reporté, le règlement européen sur la déforestation importée est une avancée dans la protection de la planète, mais qui inquiète producteurs e",
-      "image": "https://s.rfi.fr/media/display/3250884c-14db-11ee-80b4-005056bfb2b6/w:1024/p:16x9/AP23031721177498.jpg",
-      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/l-union-europeenne-interdit-l-importation-de-produits-lies-a-la-deforest-bb5359c954.html"
+      "publishedAt": "2026-12-30T19:35:08.000Z",
+      "summary": "Le groupe armé irakien, pro-iranien, Al-Noujaba, a annoncé mercredi 30 décembre 2026 respecter la décision du gouvernement de démanteler une de ses brigades. Le groupe a cependant indiqué qu'il continuera à soutenir à la République islamique.",
+      "image": "https://s.rfi.fr/media/display/1514cdc0-0487-11f2-a0bc-b345180e84f4/w:1024/p:16x9/AFP-20190531-1H36LD-v2-HighRes-IraqAlQudsDay.jpg",
+      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/irak-le-groupe-arme-pro-iranien-al-noujaba-accepte-le-demantelement-d-un-d2ca83a289.html"
     },
     {
-      "title": "En Israël, Benyamin Netanyahu refuse de quitter la résidence du Premier ministre à Jérusalem",
-      "url": "https://www.rfi.fr/fr/moyen-orient/20261230-en-isra%C3%ABl-benyamin-netanyahu-refuse-de-quitter-la-r%C3%A9sidence-du-premier-ministre-%C3%A0-j%C3%A9rusalem",
+      "title": "L'Iran met la Corée du sud en garde après l'expansion de sa mission navale près du détroit d'Ormuz",
+      "url": "https://www.rfi.fr/fr/moyen-orient/20261230-l-iran-met-la-cor%C3%A9e-du-sud-en-garde-apr%C3%A8s-l-expansion-de-sa-mission-navale-pr%C3%A8s-du-d%C3%A9troit-d-ormuz",
       "source": "RFI",
-      "publishedAt": "2026-12-30T12:41:45.000Z",
-      "summary": "En Israël, la passation de pouvoir entre Gadi Eisenkot et Benyamin Netanyahu vire au bras de fer immobilier. Selon les médias sur place, l’ancien Premier ministre refuserait de quitter le logement de fonction de Jérusalem, malgré un accord initial pour partir avant le 10 janvier. Une situation qui rappelle de vives ten",
-      "image": "https://s.rfi.fr/media/display/f55d4c9e-c3bf-11f1-a100-c55799ef8309/w:1024/p:16x9/2026-10-05T112307Z-585819929-RC2WWNA6B4RK-RTRMADP-3-ISRAEL-PALESTINIANS-GAZA-OCT-7-STATE-MEMORIAL.jpg",
-      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/en-israel-benyamin-netanyahu-refuse-de-quitter-la-residence-du-premier-m-d9132c9962.html"
+      "publishedAt": "2026-12-30T19:21:16.000Z",
+      "summary": "Après le vote mardi 29 décembre au parlement sud-coréen pour étendre un peu plus le champ d'action d'une de ses missions navales près des eaux du détroit d'Ormuz, l'Iran a mis Séoul en garde, et l'a accusé de faire le jeu du « bellicisme américain ».",
+      "image": "https://s.rfi.fr/media/display/bbec89ac-0474-11f2-a731-c96e65c7c051/w:1024/p:16x9/AP25269078109926.jpg",
+      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/l-iran-met-la-coree-du-sud-en-garde-apres-l-expansion-de-sa-mission-nava-2cf27d4745.html"
     },
     {
-      "title": "Trump, au côté d'alliés d'Amérique latine, promet de \"libérer\" Cuba",
-      "url": "https://www.france24.com/fr/vid%C3%A9o/20261230-trump-au-c%C3%B4t%C3%A9-d-alli%C3%A9s-d-am%C3%A9rique-latine-promet-de-lib%C3%A9rer-cuba",
-      "source": "France 24",
-      "publishedAt": "2026-12-30T12:01:41.000Z",
-      "summary": "Donald Trump a défendu ​mardi soir sa décision d'attaquer Cuba promettant, lors d'un sommet en Floride auquel participaient des alliés d'Amérique latine, d'éradiquer le communisme dans la région et de \"libérer\" l'île caraïbéenne.",
-      "image": "https://s.france24.com/media/display/8e6a6016-0448-11f2-b9cb-b345180e84f4/w:1024/p:16x9/Screenshot-2026-12-30-125240.png",
-      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/trump-au-cote-d-allies-d-amerique-latine-promet-de-liberer-cuba-73fbe9bcc1.html"
-    },
-    {
-      "title": "Tchad-Niger : une relation de voisinage marquée par le soupçon, sur fond de crise sécuritaire",
-      "url": "https://www.france24.com/fr/afrique/20261230-tchad-niger-relation-voisinage-marqu%C3%A9e-soup%C3%A7on-fond-crise-s%C3%A9curitaire",
-      "source": "France 24",
-      "publishedAt": "2026-12-30T11:55:04.000Z",
-      "summary": "Après l'attaque meurtrière menée jeudi dernier par Boko Haram au Tchad, qui a coûté la vie à 56 soldats, le président Mahamat Idriss Déby a affirmé que les assaillants étaient venus du Niger. De quoi enflammer un peu plus les tensions déjà vives avec son voisin sahélien. En parallèle, l'Algérie a entamé une médiation d",
-      "image": "https://s.france24.com/media/display/ce144e76-03d4-11f2-a6f4-59ec80bf33d0/w:1024/p:16x9/mix.png",
-      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/tchad-niger-une-relation-de-voisinage-marquee-par-le-soupcon-sur-fond-de-44abcd2fbf.html"
-    },
-    {
-      "title": "Présidentielle 2027 : les candidats à la recherche des 500 parrainages",
-      "url": "https://www.france24.com/fr/vid%C3%A9o/20261230-pr%C3%A9sidentielle-2027-les-candidats-%C3%A0-la-recherche-des-500-parrainages",
-      "source": "France 24",
-      "publishedAt": "2026-12-30T11:37:35.000Z",
-      "summary": "À un peu plus de trois mois de l’élection présidentielle de 2027, les candidats multiplient les déplacements et les rencontres avec les élus pour obtenir les 500 parrainages indispensables à leur candidature.",
-      "image": "https://s.france24.com/media/display/bd0be5d6-0441-11f2-bd7a-dda51d11c6f2/w:1024/p:16x9/FR-20261230-110734-110841-CS.jpg",
-      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/presidentielle-2027-les-candidats-a-la-recherche-des-500-parrainages-61c08677ca.html"
-    },
-    {
-      "title": "En 2026, la Chine a battu un record de lancements spatiaux avec 99 fusées",
-      "url": "https://www.rfi.fr/fr/asie-pacifique/20261230-en-2026-la-chine-a-battu-un-record-de-lancements-spatiaux-avec-99-fus%C3%A9es",
+      "title": "La Turquie se sépare de ses systèmes antiaériens russes S-400 et fait un pas vers l'obtention d'avions F-35",
+      "url": "https://www.rfi.fr/fr/moyen-orient/20261230-la-turquie-se-s%C3%A9pare-de-ses-syst%C3%A8mes-antia%C3%A9riens-russes-s-400-et-fait-un-pas-vers-l-obtention-d-avions-f-35",
       "source": "RFI",
-      "publishedAt": "2026-12-30T11:13:24.000Z",
-      "summary": "En 2026, la Chine a envoyé 99 fusées dans l’espace – dont une grande partie est du spatial commercial –, un chiffre record. Grâce au soutien des autorités, les entreprises chinoises font tout pour rattraper leur retard vis-à-vis des géants américains.",
-      "image": "https://s.rfi.fr/media/display/37713192-043c-11f2-9e67-c96e65c7c051/w:1024/p:16x9/AP26329031410230-1.jpg",
-      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/en-2026-la-chine-a-battu-un-record-de-lancements-spatiaux-avec-99-fusees-b433291109.html"
+      "publishedAt": "2026-12-30T17:23:46.000Z",
+      "summary": "Après plusieurs semaines de tractations, le ministère turc de la Défense a annoncé mercredi 30 décembre 2026 que le système de défense aérienne russe S-400 a quitté le territoire turc. Un pas en direction de Washington, qui pourra permettre à Ankara d’être réintégrée dans le programme des avions de chasse F-35 et de re",
+      "image": "https://s.rfi.fr/media/display/8b3dc6a8-0466-11f2-a292-b345180e84f4/w:1024/p:16x9/AFP-20151126-DV2188546-v2-MidRes.jpg",
+      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/la-turquie-se-separe-de-ses-systemes-antiaeriens-russes-s-400-et-fait-un-7be6969db0.html"
     },
     {
-      "title": "Frappes sur Cuba : les alliés de Donald Trump font front commun",
-      "url": "https://www.france24.com/fr/vid%C3%A9o/20261230-frappes-sur-cuba-les-alli%C3%A9s-de-donald-trump-font-front-commun",
-      "source": "France 24",
-      "publishedAt": "2026-12-30T11:08:05.000Z",
-      "summary": "Le président américain ⁠Donald Trump a défendu mardi soir sa décision d'attaquer Cuba, décriée par des dirigeants à travers le monde, promettant lors d'un sommet en Floride auquel participaient des alliés d'Amérique latine d'éradiquer le communisme dans la région et de \"libérer\" l'île caraïbéenne.",
-      "image": "https://s.france24.com/media/display/32d0079a-043b-11f2-893c-dda51d11c6f2/w:1024/p:16x9/FR-20261230-110437-110620-CS.jpg",
-      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/frappes-sur-cuba-les-allies-de-donald-trump-font-front-commun-068e07afe5.html"
+      "title": "Interdit d'exporter sa viande vers l'UE, le Brésil menace de prendre des mesures de «réciprocité»",
+      "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261230-interdit-d-exporter-sa-viande-vers-l-ue-le-br%C3%A9sil-menace-de-prendre-des-mesures-de-r%C3%A9ciprocit%C3%A9",
+      "source": "RFI",
+      "publishedAt": "2026-12-30T17:08:20.000Z",
+      "summary": "Après la suspension des importations de viande bovine, de volaille et de miel brésiliens par l'Union européenne, le gouvernement de Lula a dénoncé mardi 29 décembre des restrictions injustifiées et un traitement discriminatoire, et menacé de mesures de rétorsion en retour, dans un contexte déjà tendu autour de l'accord",
+      "image": "https://s.rfi.fr/media/display/34911e3a-0462-11f2-8731-595a5dbdf734/w:1024/p:16x9/AP26246755898101.jpg",
+      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/interdit-d-exporter-sa-viande-vers-l-ue-le-bresil-menace-de-prendre-des--29ead57da3.html"
+    },
+    {
+      "title": "Covid long: avec l'ouverture d'une plateforme de suivi, les malades espèrent «voir l’avenir de manière plus sereine»",
+      "url": "https://www.rfi.fr/fr/france/20261230-covid-long-avec-l-ouverture-d-une-plateforme-de-suivi-les-malades-esp%C3%A8rent-voir-l-avenir-de-mani%C3%A8re-plus-sereine",
+      "source": "RFI",
+      "publishedAt": "2026-12-30T16:36:20.000Z",
+      "summary": "Le décret d'application de la loi votée il y a près de cinq ans en France a été publié ce mardi 29 décembre 2026 au Journal officiel. Il permet de créer une plateforme de suivi des personnes souffrant de symptômes, même longtemps après avoir contracté le Covid-19, dans le but d'améliorer leur prise en charge. On en sai",
+      "image": "https://s.rfi.fr/media/display/5238035a-046b-11f2-a103-59ec80bf33d0/w:1024/p:16x9/AFP-20231005-33XJ9HN-v1-MidRes-FranceCorsicaHealthVirus.jpg",
+      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/covid-long-avec-l-ouverture-d-une-plateforme-de-suivi-les-malades-espere-1eb23bf28c.html"
+    },
+    {
+      "title": "Liban: l'armée israélienne frappe un car, l'accusant de transporter des armes pour le Hezbollah",
+      "url": "https://www.rfi.fr/fr/moyen-orient/20261230-liban-l-arm%C3%A9e-isra%C3%A9lienne-dit-avoir-frapp%C3%A9-un-v%C3%A9hicule-transportant-des-armes-pour-le-hezbollah",
+      "source": "RFI",
+      "publishedAt": "2026-12-30T15:59:53.000Z",
+      "summary": "L'armée israélienne a indiqué ce mercredi 30 décembre 2026 avoir frappé un véhicule civil qui transportait des armes du Hezbollah, au nord du Liban, dans la région de Tripoli. Selon une source sécuritaire libanaise etdes agences de presse, un car aurait été pris pour cible. Le Hezbollah a démenti la présence d'armes da",
+      "image": "https://s.rfi.fr/media/display/87689848-0469-11f2-9e7b-59ec80bf33d0/w:1024/p:16x9/AP26364554084865.jpg",
+      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/liban-l-armee-israelienne-frappe-un-car-l-accusant-de-transporter-des-ar-51e8fac8b3.html"
+    },
+    {
+      "title": "Xiaomi Poco X8 Pro Max : cet excellent smartphone gaming noté 9/10 perd 154 € en cette fin d’année",
+      "url": "https://www.frandroid.com/bons-plans/3374033_xiaomi-poco-x8-pro-max-cet-excellent-smartphone-gaming-note-9-10-perd-154-euros-en-cette-fin-dannee",
+      "source": "Frandroid",
+      "publishedAt": "2026-12-30T17:00:43.000Z",
+      "summary": "Avec ses performances de haut vol, son énorme batterie et sa grande résistance aux chocs, le Xiaomi Poco X8 Pro Max nous a clairement séduits. Bonne nouvelle, son prix passe de 703 euros à 549 euros sur Amazon, quelques jours avant Noël.",
+      "image": "https://img.frandroid.com/images.frandroid.com/wp-content/uploads/2026/04/xiaomi-poco-x8-pro-max-2.jpg?resize=1200,675&key=a91c74a5",
+      "category": "IA & Tech",
+      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/xiaomi-poco-x8-pro-max-cet-excellent-smartphone-gaming-note-9-10-perd-15-ec06dd84b7.html"
     }
   ]
 }
