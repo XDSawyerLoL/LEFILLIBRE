@@ -1,60 +1,168 @@
 {
-  "updatedAt": "2026-12-31T01:55:56.535Z",
+  "updatedAt": "2026-12-31T08:51:48.041Z",
   "items": [
     {
-      "title": "Cyberattaques : la France à la merci des pirates ?",
-      "url": "https://www.france24.com/fr/%C3%A9missions/les-cl%C3%A9s-de-l-info/20261230-cyberattaques-la-france-%C3%A0-la-merci-des-pirates",
-      "source": "France 24",
-      "publishedAt": "2026-12-30T20:54:23.000Z",
-      "summary": "Après le cadastre et le ministère de l'Intérieur, c'est au tour des sites internet de l'Assemblée nationale et des élections législatives d'être victimes d'une cyberattaque. Le Premier ministre, Sébastien Lecornu, évoque une vague de cyberattaques d'une ampleur et d'une intensité sans précédent. Comment faire face ? On",
-      "image": "https://s.france24.com/media/display/54544074-0491-11f2-920c-dda51d11c6f2/w:1024/p:16x9/FR-20261230-210323-210823-CS.jpg",
+      "title": "Amende impayée : attention à ces faux messages de l’ANTAI qui pourraient vous coûter très cher",
+      "url": "https://www.01net.com/actualites/amende-impayee-attention-a-ces-faux-messages-de-lantai-qui-pourraient-vous-couter-tres-cher.html",
+      "source": "01net",
+      "publishedAt": "2026-12-31T08:38:44.000Z",
+      "summary": "De faux avis de contravention usurpant le nom de l'ANTAI circulent, avec des montants à payer et des données personnelles parfois très précises. Ces messages frauduleux cherchent à récupérer les données bancaires des victimes. Heureusement, certains réflexes permettent de détecter ces arnaques et d'éviter tout problème",
+      "image": "https://www.01net.com/app/uploads/2026/12/Carte-bancaire-1344x896.jpg",
       "category": "IA & Tech",
-      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/cyberattaques-la-france-a-la-merci-des-pirates-3d97dbce5b.html"
+      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/amende-impayee-attention-a-ces-faux-messages-de-l-antai-qui-pourraient-v-70cddcd3c9.html"
     },
     {
-      "title": "Premiers pas vers une réouverture des vols entre les États-Unis et Cuba",
-      "url": "https://www.france24.com/fr/vid%C3%A9o/20261231-premiers-pas-vers-une-r%C3%A9ouverture-des-vols-entre-les-%C3%A9tats-unis-et-cuba",
+      "title": "Raison sociale et IBAN exposés : pourquoi la fuite chez la Caisse d’Épargne intéresse les escrocs",
+      "url": "https://www.frandroid.com/culture-tech/securite-applications/3381543_raison-sociale-et-iban-exposes-pourquoi-la-fuite-chez-la-caisse-depargne-interesse-les-escrocs",
+      "source": "Frandroid",
+      "publishedAt": "2026-12-31T08:17:32.000Z",
+      "summary": "La Caisse d'Épargne prévient ses clients professionnels que leur raison sociale et leur IBAN ont pu être exposés lors d'un incident de sécurité survenu le 25 décembre 2026 chez iPaidThat, son prestataire de facturation électronique.",
+      "image": "https://img.frandroid.com/images.frandroid.com/wp-content/uploads/2026/12/caisse-epargne-pochoir.jpg?resize=1200,675&key=1275118c",
+      "category": "IA & Tech",
+      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/raison-sociale-et-iban-exposes-pourquoi-la-fuite-chez-la-caisse-d-epargn-d405670cab.html"
+    },
+    {
+      "title": "Au moins 60 morts redoutés après une avalanche au Cachemire indien, selon les autorités",
+      "url": "https://fr.euronews.com/2026/12/31/au-moins-60-morts-redoutes-apres-une-avalanche-au-cachemire-indien-selon-les-autorites",
+      "source": "Euronews",
+      "publishedAt": "2026-12-31T08:47:41.000Z",
+      "summary": "L'Inde et le Pakistan, deux puissances nucléaires rivales, administrent chacun une partie de la région himalayenne du Cachemire, mais revendiquent tous deux l'intégralité du territoire.",
+      "image": "https://images.euronews.com/articles/stories/10/05/36/68/696x392_cmsv2_61d6f8da-dff2-5182-88e4-1a5c61c8bbbe-10053668.jpg",
+      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/au-moins-60-morts-redoutes-apres-une-avalanche-au-cachemire-indien-selon-ee5adcde92.html"
+    },
+    {
+      "title": "«L'homme doit se chercher une nouvelle place dans le monde de l'IA», estime le chercheur Hubert Étienne",
+      "url": "https://www.rfi.fr/fr/podcasts/le-grand-invit%C3%A9-international/20261231-l-homme-doit-se-chercher-une-nouvelle-place-dans-le-monde-de-l-ia-estime-le-chercheur-hubert-%C3%A9tienne",
+      "source": "RFI",
+      "publishedAt": "2026-12-31T07:36:29.000Z",
+      "summary": "Hubert Étienne, chercheur en interactions homme-machine, président de Quintessence AI, professeur associé à Sciences Po et HEC en éthique de l’IA, ancien responsable de l'éthique de l’IA générative de Meta, est l'invité de RFI. Philosophe de formation, il constate l'accélération de l'intelligence artificielle et les dé",
+      "image": "https://s.rfi.fr/media/display/55838a14-04ea-11f2-9f28-dda51d11c6f2/w:1024/p:16x9/e242f5dc-5ebf-4648-a82e-b285cf31ea04.jpg",
+      "category": "IA & Tech",
+      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/l-homme-doit-se-chercher-une-nouvelle-place-dans-le-monde-de-l-ia-estime-ed32d8c458.html"
+    },
+    {
+      "title": "Un an après l'incendie meurtrier dans un bar, Crans-Montana rend hommage aux victimes",
+      "url": "https://www.france24.com/fr/europe/20261231-suisse-un-an-apr%C3%A8s-incendie-meurtrier-bar-crans-montana-rend-hommage-victimes-constellation",
       "source": "France 24",
-      "publishedAt": "2026-12-31T00:29:31.000Z",
-      "summary": "\"Beaucoup d'incertitudes persistent pour les personnes qui veulent se rendre à Cuba\", constate Pierrick Leurent, correspondant pour France 24 à Miami. Il constate des signes annonciateurs d'une amélioration de la situation aérienne : une reprise des vols charter et les premiers vols américains qui ont survolé la partie",
-      "image": "https://s.france24.com/media/display/1173cdca-049a-11f2-8939-59ec80bf33d0/w:1024/p:16x9/NW330905-O-01-20261230-01.jpg",
-      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/premiers-pas-vers-une-reouverture-des-vols-entre-les-etats-unis-et-cuba-dac4e5f05f.html"
+      "publishedAt": "2026-12-31T07:16:05.000Z",
+      "summary": "Marquée par le souvenir du drame, la station suisse de Crans-Montana s'apprête à vivre une Saint-Sylvestre particulière. Un an après l'incendie du bar Le Constellation, qui a fait 41 morts et 115 blessés, familles endeuillées, proches et habitants se réuniront jeudi soir pour rendre hommage aux victimes, avant une céré",
+      "image": "https://s.france24.com/media/display/55238e8c-04e7-11f2-8197-dda51d11c6f2/w:1024/p:16x9/AP26358562293173.jpg",
+      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/un-an-apres-l-incendie-meurtrier-dans-un-bar-crans-montana-rend-hommage--b1f35b8fa6.html"
     },
     {
-      "title": "Avant son départ, Antonio Guterres salue la Finul et appelle les Houthis à libérer les employés de l'ONU",
-      "url": "https://www.france24.com/fr/moyen-orient/20261230-avant-depart-antonio-guterres-salue-finul-appelle-houthis-yemen-liberer-employes-onu-nations-unies-mandat-liban-humanitaire",
+      "title": "Google va supprimer une fonctionnalité photo pourtant très pratique de ses Pixel",
+      "url": "https://www.01net.com/actualites/google-va-supprimer-une-fonctionnalite-photo-pourtant-tres-pratique-de-ses-pixel.html",
+      "source": "01net",
+      "publishedAt": "2026-12-31T07:03:39.000Z",
+      "summary": "Google va supprimer Camera Coach de ses Pixel 10 et Pixel 11 à partir du 31 janvier 2027, faute d'une utilisation suffisante. Lancé il y a environ un an et demi, cet outil basé sur Gemini permettait de guider les utilisateurs dans la prise de photos.",
+      "image": "https://www.01net.com/app/uploads/2026/08/test-google-pixel-11-camera-1344x896.jpg",
+      "category": "IA & Tech",
+      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/google-va-supprimer-une-fonctionnalite-photo-pourtant-tres-pratique-de-s-c3e793fdb7.html"
+    },
+    {
+      "title": "Moussa Kaka «est une voix connue et respectée dans la région du Sahel», dit le chercheur Seidik Abba",
+      "url": "https://www.rfi.fr/fr/podcasts/le-grand-invit%C3%A9-afrique/20261231-moussa-kaka-est-une-voix-connue-dans-la-r%C3%A9gion-du-sahel-qui-est-respect%C3%A9-dit-le-chercheur-seidik-abba",
+      "source": "RFI",
+      "publishedAt": "2026-12-31T06:48:33.000Z",
+      "summary": "Depuis l'apparition du terrorisme jihadiste, l'instauration progressive des pouvoirs militaires et la fondation de l'Alliance des États du Sahel, la région désertique n'a jamais été autant au centre de l'attention africaine et mondiale. Raison pour laquelle le journaliste et chercheur Seidik Abba publie Le Sahel de A à",
+      "image": "https://s.rfi.fr/media/display/ba6d4a5e-ecae-11f1-8963-f9cf020caef6/w:1024/p:16x9/AFP-20081007-Par2201425-v1001-HighRes-NigerFranceCourtMediaMoussaKaka.jpg",
+      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/moussa-kaka-est-une-voix-connue-et-respectee-dans-la-region-du-sahel-dit-5b291ad323.html"
+    },
+    {
+      "title": "Cyberattaques : quelques \"gestes barrières\" pour réduire les risques d'intrusion",
+      "url": "https://www.france24.com/fr/%C3%A9co-tech/20261231-cyberattaques-quelques-gestes-barri%C3%A8res-r%C3%A9duire-risques-intrusion",
       "source": "France 24",
-      "publishedAt": "2026-12-30T23:38:21.000Z",
-      "summary": "Le secrétaire général de l'ONU Antonio Guterres a salué, mercredi, le travail de la Force intérimaire des Nations unies au Liban (Finul), dont le mandat s'achève jeudi. Avant son départ de l'institution, il a exhorté les Houthis à libérer les employés des Nations unies détenus au Yémen.",
-      "image": "https://s.france24.com/media/display/bc779e40-04a9-11f2-aea7-595a5dbdf734/w:1024/p:16x9/2026-12-29T153227Z-475364196-RC2RHPAUCB2X-RTRMADP-3-CUBA-CRISIS-USA-UN.jpg",
-      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/avant-son-depart-antonio-guterres-salue-la-finul-et-appelle-les-houthis--16436847ce.html"
+      "publishedAt": "2026-12-31T06:29:50.000Z",
+      "summary": "L'année 2026 a été ternie par une succession de cyberattaques, de la commission de la carte d'identité des journalistes professionnels au site de l'Assemblée nationale, en passant par la Direction des finances publiques. Voici quelques bonnes pratiques pour limiter la casse.",
+      "image": "https://s.france24.com/media/display/5e26eb5c-0490-11f2-a982-59ec80bf33d0/w:1024/p:16x9/AP26364311227898.jpg",
+      "category": "IA & Tech",
+      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/cyberattaques-quelques-gestes-barrieres-pour-reduire-les-risques-d-intru-96cb39fb0a.html"
     },
     {
-      "title": "Présidentielle 2027: Jean-Luc Mélenchon attaqué pour son «deux poids deux mesures» sur Cuba",
-      "url": "https://www.rfi.fr/fr/france/20261230-pr%C3%A9sidentielle-2027-jean-luc-m%C3%A9lenchon-attaqu%C3%A9-pour-son-deux-poids-deux-mesures-sur-cuba",
-      "source": "RFI",
-      "publishedAt": "2026-12-30T23:14:38.000Z",
-      "summary": "L'attaque américaine à Cuba s’est invitée dans la campagne présidentielle française. Le candidat de La France insoumise, Jean-Luc Mélenchon, se retrouve attaqué à droite et au centre pour sa défense du régime cubain et le refus des Insoumis de qualifier ce dernier de dictature.",
-      "image": "https://s.rfi.fr/media/display/71acb380-04a1-11f2-b3f7-59ec80bf33d0/w:1024/p:16x9/AP26362740592811.jpg",
-      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/presidentielle-2027-jean-luc-melenchon-attaque-pour-son-deux-poids-deux--37bb8f7c59.html"
+      "title": "La Russie et l'Ukraine échangent 350 prisonniers de guerre de chaque camp",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20261231-la-russie-et-l-ukraine-%C3%A9changent-350-prisonniers-de-guerre-de-chaque-camp",
+      "source": "France 24",
+      "publishedAt": "2026-12-31T06:28:32.000Z",
+      "summary": "La Russie et l'Ukraine ont procédé à un échange de 350 prisonniers de guerre de chaque camp, dans le cadre d'un accord conclu sous médiation américaine en novembre, et impliquant au total 3 404 personnes. La seconde partie de l'échange, comprenant de nouveau 350 personnes de chaque camp, doit avoir lieu jeudi.",
+      "image": "https://s.france24.com/media/display/0979628a-04e3-11f2-8310-b345180e84f4/w:1024/p:16x9/FR-20261231-070120-070251-CS.jpg",
+      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/la-russie-et-l-ukraine-echangent-350-prisonniers-de-guerre-de-chaque-cam-6512231208.html"
     },
     {
-      "title": "RDC: le gouvernement répond à l'enquête de RFI sur l'exposition à l'uranium près des mines de cobalt",
-      "url": "https://www.rfi.fr/fr/afrique/20261230-rdc-le-gouvernement-r%C3%A9pond-%C3%A0-l-enqu%C3%AAte-de-rfi-sur-l-exposition-%C3%A0-l-uranium-pr%C3%A8s-des-mines-de-cobalt",
+      "title": "Iran: la télévision d'État accuse Israël d'avoir assassiné un scientifique près de Téhéran",
+      "url": "https://www.rfi.fr/fr/moyen-orient/20261231-iran-la-t%C3%A9l%C3%A9vision-d-%C3%A9tat-accuse-isra%C3%ABl-d-avoir-assassin%C3%A9-un-scientifique-pr%C3%A8s-de-t%C3%A9h%C3%A9ra",
       "source": "RFI",
-      "publishedAt": "2026-12-30T22:27:07.000Z",
-      "summary": "En République démocratique du Congo (RDC), le gouvernement a répondu à l'enquête de RFI et de ses partenaires sur l'uranium dans les mines de cobalt. Publiée le 17 décembre, elle révèle que des centaines de riverains, dans le Haut-Katanga et le Lualaba, sont exposés à une radioactivité trop élevée, sans en être informé",
-      "image": "https://s.rfi.fr/media/display/5a710888-fa2e-11f1-995d-b345180e84f4/w:1024/p:16x9/1-411.png",
-      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/rdc-le-gouvernement-repond-a-l-enquete-de-rfi-sur-l-exposition-a-l-urani-63c7762361.html"
+      "publishedAt": "2026-12-31T06:07:19.000Z",
+      "summary": "Israël est pointé du doigt en Iran, dix jours après un assassinat à la voiture piégée à Téhéran. Mercredi 30 décembre, la télévision d'État iranienne a dévoilé le nom de la victime, présentée comme « un scientifique ». Le média officiel accuse Israël, qui ne commente pas. Depuis une quinzaine d'années, plusieurs scient",
+      "image": "https://s.rfi.fr/media/display/8bdde9b0-fd24-11ec-88d7-005056a97e36/w:1024/p:16x9/AP20211287643615.jpg",
+      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/iran-la-television-d-etat-accuse-israel-d-avoir-assassine-un-scientifiqu-85556b5d24.html"
     },
     {
-      "title": "France: le Conseil constitutionnel valide l'essentiel du budget de l'État pour 2027",
-      "url": "https://www.rfi.fr/fr/france/20261230-france-le-conseil-constitutionnel-valide-l-essentiel-du-budget-de-l-%C3%A9tat-pour-2027",
-      "source": "RFI",
-      "publishedAt": "2026-12-30T22:01:06.000Z",
-      "summary": "Le Conseil constitutionnel a validé mercredi 30 décembre 2026 la majeure partie du budget de l'État pour 2027. Il a en revanche intégralement censuré la « taxe lapin », pénalité financière pour les patients qui n'honorent pas leurs rendez-vous.",
-      "image": "https://s.rfi.fr/media/display/a55537e4-049b-11f2-9a10-595a5dbdf734/w:1024/p:16x9/AP26345388631531.jpg",
-      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/france-le-conseil-constitutionnel-valide-l-essentiel-du-budget-de-l-etat-2469de5053.html"
+      "title": "« Ne dites pas ce que je veux entendre » : ce juge britannique en a marre de l’IA, mais donne ses conseils pour bien l’utiliser",
+      "url": "https://www.01net.com/actualites/ne-dites-pas-ce-que-je-veux-entendre-ce-juge-britannique-en-a-marre-de-lia-mais-donne-ses-conseils-pour-bien-lutiliser.html",
+      "source": "01net",
+      "publishedAt": "2026-12-31T06:05:33.000Z",
+      "summary": "Le juge Barry Clarke, président des Employment Tribunals d'Angleterre et du pays de Galles, en a eu marre des demandes de procédures rédigées par l'intelligence artificielle par des justiciables. Il a publié ce 21 décembre un guide complet sur l'IA pour mieux lancer des procédures judiciaires.",
+      "image": "https://www.01net.com/app/uploads/2025/09/justice-illustration-1344x896.jpg",
+      "category": "IA & Tech",
+      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/ne-dites-pas-ce-que-je-veux-entendre-ce-juge-britannique-en-a-marre-de-l-9b6fc2c0dd.html"
+    },
+    {
+      "title": "Les partisans du Hezbollah bloquent des routes à Beyrouth pour protester contre le gouvernement",
+      "url": "https://fr.euronews.com/video/2026/12/31/les-partisans-du-hezbollah-bloquent-des-routes-a-beyrouth-pour-protester-contre-le-gouvern",
+      "source": "Euronews",
+      "publishedAt": "2026-12-31T05:15:42.000Z",
+      "summary": "Les partisans du Hezbollah bloquent des routes à Beyrouth, brûlent des pneus et protestent contre les mesures du gouvernement pour désarmer le groupe et poursuivre des passeurs présumés.",
+      "image": "https://images.euronews.com/articles/stories/10/05/29/90/696x392_cmsv2_38e658f6-9bf1-572c-90bc-ee29ef7db5ed-10052990.jpg",
+      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/les-partisans-du-hezbollah-bloquent-des-routes-a-beyrouth-pour-protester-b74ef105c8.html"
+    },
+    {
+      "title": "Donald Trump envisage une nouvelle salve de frappes sur l'Iran, selon plusieurs médias",
+      "url": "https://www.france24.com/fr/moyen-orient/20261231-donald-trump-envisage-nouvelle-salve-frappes-sur-iran-selon-plusieurs-medias-axios-reunion",
+      "source": "France 24",
+      "publishedAt": "2026-12-31T04:55:53.000Z",
+      "summary": "Le président américain n'exclut pas une nouvelle série de frappes contre l'Iran. Le sujet aurait été évoqué lors d'une réunion entre Donald Trump et ses plus proches conseillers, mercredi, dont le vice-président JD Vance et le chef de la diplomatie américaine Marco Rubio, précise Axios.",
+      "image": "https://s.france24.com/media/display/7bf9d946-03e1-11f2-9a2c-b345180e84f4/w:1024/p:16x9/2026-12-29T202533Z-1264052689-RC22HPAQU4S6-RTRMADP-3-CUBA-CRISIS-DONROE-DOCTRINE.jpg",
+      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/donald-trump-envisage-une-nouvelle-salve-de-frappes-sur-l-iran-selon-plu-f2eebb642c.html"
+    },
+    {
+      "title": "iOS 28 : Siri pourrait enfin agir à votre place, mais pas forcément en France",
+      "url": "https://www.frandroid.com/os/ios/3381549_ios-28-siri-pourrait-enfin-agir-a-votre-place-mais-pas-forcement-en-france",
+      "source": "Frandroid",
+      "publishedAt": "2026-12-31T08:11:58.000Z",
+      "summary": "Apple travaillerait à un Siri capable de mener des tâches de bout en bout, avec iOS 28 en ligne de mire. En France, la nouvelle version de l’assistant manque pourtant toujours à l’appel sur iPhone.",
+      "image": "https://img.frandroid.com/images.frandroid.com/wp-content/uploads/2026/06/jy175rhfcs.jpg?resize=1200,675&key=b4babdae",
+      "category": "IA & Tech",
+      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/ios-28-siri-pourrait-enfin-agir-a-votre-place-mais-pas-forcement-en-fran-ababec7f14.html"
+    },
+    {
+      "title": "Cet écran PC 27 pouces à 180 Hz finit l’année avec un prix inférieur à 100 euros",
+      "url": "https://www.frandroid.com/bons-plans/3380417_cet-ecran-pc-27-pouces-a-180-hz-finit-lannee-avec-un-prix-inferieur-a-100-euros",
+      "source": "Frandroid",
+      "publishedAt": "2026-12-31T07:34:00.000Z",
+      "summary": "Sur le site de PC Componentes, le Gigabyte GS27FA passe sous la barre des 100 euros. Cet écran Full HD de 27 pouces grimpe à 180 Hz, est compatible avec l'AMD FreeSync et dispose d'un traitement pour limiter l'émission de la lumière bleue.",
+      "image": "https://img.frandroid.com/images.frandroid.com/wp-content/uploads/2026/12/sans-titre-37.png?resize=1200,675&key=e3dfbb3a",
+      "category": "IA & Tech",
+      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/cet-ecran-pc-27-pouces-a-180-hz-finit-l-annee-avec-un-prix-inferieur-a-1-88bea90731.html"
+    },
+    {
+      "title": "« J’ai un bruit » : ChatGPT pourrait bientôt trouver la panne à votre place",
+      "url": "https://www.01net.com/actualites/jai-un-bruit-chatgpt-pourrait-bientot-trouver-la-panne-a-votre-place.html",
+      "source": "01net",
+      "publishedAt": "2026-12-31T05:40:13.000Z",
+      "summary": "ChatGPT pourrait bientôt devenir un allié précieux des automobilistes. Grâce à son nouveau modèle GPT-6.3 Astra, l'intelligence artificielle est capable d'analyser directement des enregistrements audio et pourrait ainsi identifier certaines pannes mécaniques en écoutant simplement le moteur.",
+      "image": "https://www.01net.com/app/uploads/2026/12/garage-garagiste-voiture-1344x896.jpg",
+      "category": "IA & Tech",
+      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/j-ai-un-bruit-chatgpt-pourrait-bientot-trouver-la-panne-a-votre-place-044e75cc7b.html"
+    },
+    {
+      "title": "Cyberattaque chez Monoprix : les données personnelles des clients potentiellement dérobées",
+      "url": "https://www.01net.com/actualites/cyberattaque-chez-monoprix-les-donnees-personnelles-des-clients-potentiellement-derobees.html",
+      "source": "01net",
+      "publishedAt": "2026-12-31T05:03:26.000Z",
+      "summary": "Monoprix a été victime d’une cyberattaque ayant potentiellement exposé les données personnelles de ses clients, notamment leurs noms, adresses, numéros de téléphone et dates de naissance. Si les mots de passe et les données bancaires ne seraient pas concernés, les risques de campagnes de phishing et d’arnaques sont bie",
+      "image": "https://www.01net.com/app/uploads/2026/12/Monoprix-1344x896.jpg",
+      "category": "IA & Tech",
+      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/cyberattaque-chez-monoprix-les-donnees-personnelles-des-clients-potentie-3325123459.html"
     }
   ]
 }
