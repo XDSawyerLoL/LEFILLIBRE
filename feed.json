@@ -1,89 +1,60 @@
 {
-  "updatedAt": "2026-12-30T21:39:52.349Z",
+  "updatedAt": "2026-12-31T01:55:56.535Z",
   "items": [
     {
-      "title": "Tesla rattrape son retard sur Renault et Volkswagen avec cette nouveauté, mais il y a un hic",
-      "url": "https://www.01net.com/actualites/tesla-rattrape-son-retard-sur-renault-et-volkswagen-avec-cette-nouveaute-mais-il-y-a-un-hic.html",
-      "source": "01net",
-      "publishedAt": "2026-12-30T17:45:11.000Z",
-      "summary": "Tesla déploie enfin sa fonction de recharge bidirectionnelle V2L en France. Baptisée Powershare, elle permettra aux propriétaires de certaines Model 3 et Model Y d'alimenter des appareils électriques. Mais attention, tous les véhicules ne seront pas compatibles.",
-      "image": "https://www.01net.com/app/uploads/2026/10/tesla-model-y-7-1344x896.jpg",
+      "title": "Cyberattaques : la France à la merci des pirates ?",
+      "url": "https://www.france24.com/fr/%C3%A9missions/les-cl%C3%A9s-de-l-info/20261230-cyberattaques-la-france-%C3%A0-la-merci-des-pirates",
+      "source": "France 24",
+      "publishedAt": "2026-12-30T20:54:23.000Z",
+      "summary": "Après le cadastre et le ministère de l'Intérieur, c'est au tour des sites internet de l'Assemblée nationale et des élections législatives d'être victimes d'une cyberattaque. Le Premier ministre, Sébastien Lecornu, évoque une vague de cyberattaques d'une ampleur et d'une intensité sans précédent. Comment faire face ? On",
+      "image": "https://s.france24.com/media/display/54544074-0491-11f2-920c-dda51d11c6f2/w:1024/p:16x9/FR-20261230-210323-210823-CS.jpg",
       "category": "IA & Tech",
-      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/tesla-rattrape-son-retard-sur-renault-et-volkswagen-avec-cette-nouveaute-e06dde3a2c.html"
+      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/cyberattaques-la-france-a-la-merci-des-pirates-3d97dbce5b.html"
     },
     {
-      "title": "Cyberattaques: des secrets de l'IA de Google piratés, l'ampleur du vol encore inconnue",
-      "url": "https://www.rfi.fr/fr/technologies/20261230-cyberattaques-des-secrets-de-l-ia-de-google-pirat%C3%A9s-l-ampleur-du-vol-encore-inconnue",
+      "title": "Premiers pas vers une réouverture des vols entre les États-Unis et Cuba",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20261231-premiers-pas-vers-une-r%C3%A9ouverture-des-vols-entre-les-%C3%A9tats-unis-et-cuba",
+      "source": "France 24",
+      "publishedAt": "2026-12-31T00:29:31.000Z",
+      "summary": "\"Beaucoup d'incertitudes persistent pour les personnes qui veulent se rendre à Cuba\", constate Pierrick Leurent, correspondant pour France 24 à Miami. Il constate des signes annonciateurs d'une amélioration de la situation aérienne : une reprise des vols charter et les premiers vols américains qui ont survolé la partie",
+      "image": "https://s.france24.com/media/display/1173cdca-049a-11f2-8939-59ec80bf33d0/w:1024/p:16x9/NW330905-O-01-20261230-01.jpg",
+      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/premiers-pas-vers-une-reouverture-des-vols-entre-les-etats-unis-et-cuba-dac4e5f05f.html"
+    },
+    {
+      "title": "Avant son départ, Antonio Guterres salue la Finul et appelle les Houthis à libérer les employés de l'ONU",
+      "url": "https://www.france24.com/fr/moyen-orient/20261230-avant-depart-antonio-guterres-salue-finul-appelle-houthis-yemen-liberer-employes-onu-nations-unies-mandat-liban-humanitaire",
+      "source": "France 24",
+      "publishedAt": "2026-12-30T23:38:21.000Z",
+      "summary": "Le secrétaire général de l'ONU Antonio Guterres a salué, mercredi, le travail de la Force intérimaire des Nations unies au Liban (Finul), dont le mandat s'achève jeudi. Avant son départ de l'institution, il a exhorté les Houthis à libérer les employés des Nations unies détenus au Yémen.",
+      "image": "https://s.france24.com/media/display/bc779e40-04a9-11f2-aea7-595a5dbdf734/w:1024/p:16x9/2026-12-29T153227Z-475364196-RC2RHPAUCB2X-RTRMADP-3-CUBA-CRISIS-USA-UN.jpg",
+      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/avant-son-depart-antonio-guterres-salue-la-finul-et-appelle-les-houthis--16436847ce.html"
+    },
+    {
+      "title": "Présidentielle 2027: Jean-Luc Mélenchon attaqué pour son «deux poids deux mesures» sur Cuba",
+      "url": "https://www.rfi.fr/fr/france/20261230-pr%C3%A9sidentielle-2027-jean-luc-m%C3%A9lenchon-attaqu%C3%A9-pour-son-deux-poids-deux-mesures-sur-cuba",
       "source": "RFI",
-      "publishedAt": "2026-12-30T17:41:12.000Z",
-      "summary": "Google a révélé mardi 29 décembre que ses secrets de fabrication de modèles d'intelligence artificielle, dont le plus puissant, ont été volés. Même les géants de l'intelligence artificielle n'échappent donc pas aux piratages informatiques, qu'ils viennent d'États ou de criminels.",
-      "image": "https://s.rfi.fr/media/display/a94f6766-046e-11f2-8b15-b345180e84f4/w:1024/p:16x9/AP26343571520430.jpg",
-      "category": "IA & Tech",
-      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/cyberattaques-des-secrets-de-l-ia-de-google-pirates-l-ampleur-du-vol-enc-558717914c.html"
+      "publishedAt": "2026-12-30T23:14:38.000Z",
+      "summary": "L'attaque américaine à Cuba s’est invitée dans la campagne présidentielle française. Le candidat de La France insoumise, Jean-Luc Mélenchon, se retrouve attaqué à droite et au centre pour sa défense du régime cubain et le refus des Insoumis de qualifier ce dernier de dictature.",
+      "image": "https://s.rfi.fr/media/display/71acb380-04a1-11f2-b3f7-59ec80bf33d0/w:1024/p:16x9/AP26362740592811.jpg",
+      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/presidentielle-2027-jean-luc-melenchon-attaque-pour-son-deux-poids-deux--37bb8f7c59.html"
     },
     {
-      "title": "Irak: le groupe armé pro-iranien Al-Noujaba accepte le démantèlement d'une de ses brigades",
-      "url": "https://www.rfi.fr/fr/moyen-orient/20261230-irak-le-groupe-arm%C3%A9-pro-iranien-al-noujaba-accepte-le-d%C3%A9mant%C3%A8lement-d-une-de-ses-brigades",
+      "title": "RDC: le gouvernement répond à l'enquête de RFI sur l'exposition à l'uranium près des mines de cobalt",
+      "url": "https://www.rfi.fr/fr/afrique/20261230-rdc-le-gouvernement-r%C3%A9pond-%C3%A0-l-enqu%C3%AAte-de-rfi-sur-l-exposition-%C3%A0-l-uranium-pr%C3%A8s-des-mines-de-cobalt",
       "source": "RFI",
-      "publishedAt": "2026-12-30T19:35:08.000Z",
-      "summary": "Le groupe armé irakien, pro-iranien, Al-Noujaba, a annoncé mercredi 30 décembre 2026 respecter la décision du gouvernement de démanteler une de ses brigades. Le groupe a cependant indiqué qu'il continuera à soutenir à la République islamique.",
-      "image": "https://s.rfi.fr/media/display/1514cdc0-0487-11f2-a0bc-b345180e84f4/w:1024/p:16x9/AFP-20190531-1H36LD-v2-HighRes-IraqAlQudsDay.jpg",
-      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/irak-le-groupe-arme-pro-iranien-al-noujaba-accepte-le-demantelement-d-un-d2ca83a289.html"
+      "publishedAt": "2026-12-30T22:27:07.000Z",
+      "summary": "En République démocratique du Congo (RDC), le gouvernement a répondu à l'enquête de RFI et de ses partenaires sur l'uranium dans les mines de cobalt. Publiée le 17 décembre, elle révèle que des centaines de riverains, dans le Haut-Katanga et le Lualaba, sont exposés à une radioactivité trop élevée, sans en être informé",
+      "image": "https://s.rfi.fr/media/display/5a710888-fa2e-11f1-995d-b345180e84f4/w:1024/p:16x9/1-411.png",
+      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/rdc-le-gouvernement-repond-a-l-enquete-de-rfi-sur-l-exposition-a-l-urani-63c7762361.html"
     },
     {
-      "title": "L'Iran met la Corée du sud en garde après l'expansion de sa mission navale près du détroit d'Ormuz",
-      "url": "https://www.rfi.fr/fr/moyen-orient/20261230-l-iran-met-la-cor%C3%A9e-du-sud-en-garde-apr%C3%A8s-l-expansion-de-sa-mission-navale-pr%C3%A8s-du-d%C3%A9troit-d-ormuz",
+      "title": "France: le Conseil constitutionnel valide l'essentiel du budget de l'État pour 2027",
+      "url": "https://www.rfi.fr/fr/france/20261230-france-le-conseil-constitutionnel-valide-l-essentiel-du-budget-de-l-%C3%A9tat-pour-2027",
       "source": "RFI",
-      "publishedAt": "2026-12-30T19:21:16.000Z",
-      "summary": "Après le vote mardi 29 décembre au parlement sud-coréen pour étendre un peu plus le champ d'action d'une de ses missions navales près des eaux du détroit d'Ormuz, l'Iran a mis Séoul en garde, et l'a accusé de faire le jeu du « bellicisme américain ».",
-      "image": "https://s.rfi.fr/media/display/bbec89ac-0474-11f2-a731-c96e65c7c051/w:1024/p:16x9/AP25269078109926.jpg",
-      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/l-iran-met-la-coree-du-sud-en-garde-apres-l-expansion-de-sa-mission-nava-2cf27d4745.html"
-    },
-    {
-      "title": "La Turquie se sépare de ses systèmes antiaériens russes S-400 et fait un pas vers l'obtention d'avions F-35",
-      "url": "https://www.rfi.fr/fr/moyen-orient/20261230-la-turquie-se-s%C3%A9pare-de-ses-syst%C3%A8mes-antia%C3%A9riens-russes-s-400-et-fait-un-pas-vers-l-obtention-d-avions-f-35",
-      "source": "RFI",
-      "publishedAt": "2026-12-30T17:23:46.000Z",
-      "summary": "Après plusieurs semaines de tractations, le ministère turc de la Défense a annoncé mercredi 30 décembre 2026 que le système de défense aérienne russe S-400 a quitté le territoire turc. Un pas en direction de Washington, qui pourra permettre à Ankara d’être réintégrée dans le programme des avions de chasse F-35 et de re",
-      "image": "https://s.rfi.fr/media/display/8b3dc6a8-0466-11f2-a292-b345180e84f4/w:1024/p:16x9/AFP-20151126-DV2188546-v2-MidRes.jpg",
-      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/la-turquie-se-separe-de-ses-systemes-antiaeriens-russes-s-400-et-fait-un-7be6969db0.html"
-    },
-    {
-      "title": "Interdit d'exporter sa viande vers l'UE, le Brésil menace de prendre des mesures de «réciprocité»",
-      "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261230-interdit-d-exporter-sa-viande-vers-l-ue-le-br%C3%A9sil-menace-de-prendre-des-mesures-de-r%C3%A9ciprocit%C3%A9",
-      "source": "RFI",
-      "publishedAt": "2026-12-30T17:08:20.000Z",
-      "summary": "Après la suspension des importations de viande bovine, de volaille et de miel brésiliens par l'Union européenne, le gouvernement de Lula a dénoncé mardi 29 décembre des restrictions injustifiées et un traitement discriminatoire, et menacé de mesures de rétorsion en retour, dans un contexte déjà tendu autour de l'accord",
-      "image": "https://s.rfi.fr/media/display/34911e3a-0462-11f2-8731-595a5dbdf734/w:1024/p:16x9/AP26246755898101.jpg",
-      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/interdit-d-exporter-sa-viande-vers-l-ue-le-bresil-menace-de-prendre-des--29ead57da3.html"
-    },
-    {
-      "title": "Covid long: avec l'ouverture d'une plateforme de suivi, les malades espèrent «voir l’avenir de manière plus sereine»",
-      "url": "https://www.rfi.fr/fr/france/20261230-covid-long-avec-l-ouverture-d-une-plateforme-de-suivi-les-malades-esp%C3%A8rent-voir-l-avenir-de-mani%C3%A8re-plus-sereine",
-      "source": "RFI",
-      "publishedAt": "2026-12-30T16:36:20.000Z",
-      "summary": "Le décret d'application de la loi votée il y a près de cinq ans en France a été publié ce mardi 29 décembre 2026 au Journal officiel. Il permet de créer une plateforme de suivi des personnes souffrant de symptômes, même longtemps après avoir contracté le Covid-19, dans le but d'améliorer leur prise en charge. On en sai",
-      "image": "https://s.rfi.fr/media/display/5238035a-046b-11f2-a103-59ec80bf33d0/w:1024/p:16x9/AFP-20231005-33XJ9HN-v1-MidRes-FranceCorsicaHealthVirus.jpg",
-      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/covid-long-avec-l-ouverture-d-une-plateforme-de-suivi-les-malades-espere-1eb23bf28c.html"
-    },
-    {
-      "title": "Liban: l'armée israélienne frappe un car, l'accusant de transporter des armes pour le Hezbollah",
-      "url": "https://www.rfi.fr/fr/moyen-orient/20261230-liban-l-arm%C3%A9e-isra%C3%A9lienne-dit-avoir-frapp%C3%A9-un-v%C3%A9hicule-transportant-des-armes-pour-le-hezbollah",
-      "source": "RFI",
-      "publishedAt": "2026-12-30T15:59:53.000Z",
-      "summary": "L'armée israélienne a indiqué ce mercredi 30 décembre 2026 avoir frappé un véhicule civil qui transportait des armes du Hezbollah, au nord du Liban, dans la région de Tripoli. Selon une source sécuritaire libanaise etdes agences de presse, un car aurait été pris pour cible. Le Hezbollah a démenti la présence d'armes da",
-      "image": "https://s.rfi.fr/media/display/87689848-0469-11f2-9e7b-59ec80bf33d0/w:1024/p:16x9/AP26364554084865.jpg",
-      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/liban-l-armee-israelienne-frappe-un-car-l-accusant-de-transporter-des-ar-51e8fac8b3.html"
-    },
-    {
-      "title": "Xiaomi Poco X8 Pro Max : cet excellent smartphone gaming noté 9/10 perd 154 € en cette fin d’année",
-      "url": "https://www.frandroid.com/bons-plans/3374033_xiaomi-poco-x8-pro-max-cet-excellent-smartphone-gaming-note-9-10-perd-154-euros-en-cette-fin-dannee",
-      "source": "Frandroid",
-      "publishedAt": "2026-12-30T17:00:43.000Z",
-      "summary": "Avec ses performances de haut vol, son énorme batterie et sa grande résistance aux chocs, le Xiaomi Poco X8 Pro Max nous a clairement séduits. Bonne nouvelle, son prix passe de 703 euros à 549 euros sur Amazon, quelques jours avant Noël.",
-      "image": "https://img.frandroid.com/images.frandroid.com/wp-content/uploads/2026/04/xiaomi-poco-x8-pro-max-2.jpg?resize=1200,675&key=a91c74a5",
-      "category": "IA & Tech",
-      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/xiaomi-poco-x8-pro-max-cet-excellent-smartphone-gaming-note-9-10-perd-15-ec06dd84b7.html"
+      "publishedAt": "2026-12-30T22:01:06.000Z",
+      "summary": "Le Conseil constitutionnel a validé mercredi 30 décembre 2026 la majeure partie du budget de l'État pour 2027. Il a en revanche intégralement censuré la « taxe lapin », pénalité financière pour les patients qui n'honorent pas leurs rendez-vous.",
+      "image": "https://s.rfi.fr/media/display/a55537e4-049b-11f2-9a10-595a5dbdf734/w:1024/p:16x9/AP26345388631531.jpg",
+      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/france-le-conseil-constitutionnel-valide-l-essentiel-du-budget-de-l-etat-2469de5053.html"
     }
   ]
 }
