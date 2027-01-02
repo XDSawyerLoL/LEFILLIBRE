@@ -1,97 +1,15 @@
 {
-  "updatedAt": "2027-01-02T00:10:12.718Z",
+  "updatedAt": "2027-01-02T05:59:09.665Z",
   "items": [
     {
-      "title": "Prix des SSD : la baisse s’amorce déjà",
-      "url": "https://www.frandroid.com/produits-android/hardware/memoire/3382763_prix-des-ssd-la-baisse-samorce-des-le-debut-2027",
-      "source": "Frandroid",
-      "publishedAt": "2027-01-01T20:05:00.000Z",
-      "summary": "Après plus d'un an de flambée, la mémoire de nos SSD devrait enfin reculer au premier trimestre 2027. La baisse touche d'abord les tarifs négociés par les fabricants de PC, et mettra du temps à se voir en rayon.",
-      "image": "https://img.frandroid.com/images.frandroid.com/wp-content/uploads/2027/01/image-13.png?resize=1200,675&key=736bb6e1",
+      "title": "Corée du Sud: les exportations s'envolent grâce à l'essor de l'intelligence artificielle",
+      "url": "https://www.rfi.fr/fr/asie-pacifique/20270102-cor%C3%A9e-du-sud-les-exportations-s-envolent-gr%C3%A2ce-%C3%A0-l-essor-de-l-intelligence-artificielle",
+      "source": "RFI",
+      "publishedAt": "2027-01-02T05:01:59.000Z",
+      "summary": "La Corée du Sud profite pleinement de l'essor spectaculaire de l'intelligence artificielle. Dopées par les ventes de puces électroniques dont la demande mondiale ne cesse de progresser, les exportations du pays ont bondi, en 2026, de plus de 68%, leur plus forte progression depuis 53 ans.",
+      "image": "https://s.rfi.fr/media/display/5bb29d52-d6a1-11f1-aa47-695cb59fade5/w:1024/p:16x9/AP26289259936992.jpg",
       "category": "IA & Tech",
-      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/prix-des-ssd-la-baisse-s-amorce-deja-b28909f759.html"
-    },
-    {
-      "title": "« Jusqu’à 30 % plus rapide » : ce concurrent gratuit du DLSS fonctionne sur les cartes graphiques Nvidia, AMD et Intel",
-      "url": "https://www.frandroid.com/produits-android/hardware/cartes-graphiques/3382777_jusqua-30-plus-rapide-ce-concurrent-gratuit-du-dlss-fonctionne-sur-les-cartes-graphiques-nvidia-amd-et-intel",
-      "source": "Frandroid",
-      "publishedAt": "2027-01-01T18:16:13.000Z",
-      "summary": "Apex Neural Rendering s’attaque désormais à deux des fonctions les plus intéressantes du DLSS de Nvidia. Cette alternative gratuite promet de meilleures performances, mais son principal atout est ailleurs. Elle fonctionne aussi sur des cartes graphiques que Nvidia a laissées de côté, ainsi que chez AMD et Intel.",
-      "image": "https://img.frandroid.com/images.frandroid.com/wp-content/uploads/2027/01/image-16.png?resize=1200,675&key=44f77f64",
-      "category": "IA & Tech",
-      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/jusqu-a-30-plus-rapide-ce-concurrent-gratuit-du-dlss-fonctionne-sur-les--d5dadc74ce.html"
-    },
-    {
-      "title": "«Entre chiens et louves»: le Cirque Le Roux entre en piste au théâtre des Champs-Elysées",
-      "url": "https://www.rfi.fr/fr/podcasts/reportage-culture/20270101-entre-chiens-et-louves-le-cirque-le-roux-entre-en-piste-au-th%C3%A9%C3%A2tre-des-champs-elys%C3%A9es",
-      "source": "RFI",
-      "publishedAt": "2027-01-01T23:53:24.000Z",
-      "summary": "C'est une première historique sous les dorures du théâtre des Champs-Élysées à Paris. Le temple de la musique classique s'ouvre aux arts du cirque. Connus pour leurs spectacles oniriques, à la croisée du drame et de la comédie, de la danse et de l'acrobatie, les huit artistes du Cirque Le Roux, âgés de 28 à 42 ans, pré",
-      "image": "https://s.rfi.fr/media/display/c6bb67f0-05fe-11f2-92ad-595a5dbdf734/w:1024/p:16x9/TCE-Entre-Chiens-et-louves.jpg",
-      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/entre-chiens-et-louves-le-cirque-le-roux-entre-en-piste-au-theatre-des-c-31b8a396be.html"
-    },
-    {
-      "title": "Est de la RDC: la trêve déjà fragilisée, le FRN dénonce des attaques",
-      "url": "https://www.rfi.fr/fr/afrique/20270101-est-de-la-rdc-la-tr%C3%AAve-d%C3%A9j%C3%A0-fragilis%C3%A9e-le-frn-d%C3%A9noncent-des-attaques",
-      "source": "RFI",
-      "publishedAt": "2027-01-01T22:19:14.000Z",
-      "summary": "Dans l'est de la RDC, les rebelles du Front pour la refondation de la nation (FRN) ont dénoncé, vendredi 1er janvier, des attaques subies quelques heures seulement après l'entrée en vigueur de la « pause humanitaire » d'un mois renouvelable, signée avec le gouvernement congolais. La plupart des observateurs se font peu",
-      "image": "https://s.rfi.fr/media/display/3c8cd65a-13f2-11ea-8cf5-005056bf7c53/w:1024/p:16x9/Uvira-RDC_0.jpg",
-      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/est-de-la-rdc-la-treve-deja-fragilisee-le-frn-denonce-des-attaques-3dc327bc01.html"
-    },
-    {
-      "title": "Les ventes de voiture neuves en hausse en France en 2026, portées par l'électrique",
-      "url": "https://www.rfi.fr/fr/france/20270101-les-ventes-de-voiture-neuves-en-hausse-en-france-en-2026-port%C3%A9es-par-l-%C3%A9lectrique",
-      "source": "RFI",
-      "publishedAt": "2027-01-01T20:37:26.000Z",
-      "summary": "En France, l'année 2026 aura été celle du rebond pour le secteur automobile. Après plusieurs années de recul, les ventes de voitures neuves sont reparties à la hausse : +6,55% en un an, soit 1 739 059 voitures particulières immatriculées contre 1 632 140 en 2025. Derrière ce chiffre, il y a l'essor de l'électrique, fav",
-      "image": "https://s.rfi.fr/media/display/f0cdd34c-0622-11f2-8f64-dda51d11c6f2/w:1024/p:16x9/FRANCE-AUTOMOBILE-BYD-VOITURES-ELECTRIQUES.jpg",
-      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/les-ventes-de-voiture-neuves-en-hausse-en-france-en-2026-portees-par-l-e-5e2dd3460f.html"
-    },
-    {
-      "title": "Au Royaume-Uni, une loi pionnière entre en vigueur pour une génération sans tabac",
-      "url": "https://www.france24.com/fr/europe/20270101-au-royaume-uni-une-loi-pionni%C3%A8re-entre-en-vigueur-pour-une-g%C3%A9n%C3%A9ration-sans-tabac",
-      "source": "France 24",
-      "publishedAt": "2027-01-01T20:15:15.000Z",
-      "summary": "À partir du 1er janvier, les Britanniques nés après 2008 ne pourront plus acheter de tabac. Une mesure pionnière en Europe pour empêcher l'entrée dans le tabagisme de toute une génération.",
-      "image": "https://s.france24.com/media/display/7c0933e8-058d-11f2-a361-595a5dbdf734/w:1024/p:16x9/9093c53f8e255f53bb864c1218854b005f0a820a.jpg",
-      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/au-royaume-uni-une-loi-pionniere-entre-en-vigueur-pour-une-generation-sa-84f66b5b65.html"
-    },
-    {
-      "title": "Les sept élections qui pourraient changer le visage de l'Europe en 2027",
-      "url": "https://www.rfi.fr/fr/europe/20270101-les-sept-%C3%A9lections-qui-pourraient-changer-le-visage-de-l-europe-en-2027",
-      "source": "RFI",
-      "publishedAt": "2027-01-01T19:51:34.000Z",
-      "summary": "L'année 2027 sera riche en rendez-vous électoraux en Europe, avec pas moins de sept pays de l'Union européenne appelés aux urnes. Ce super-cycle électoral pourrait profondément bousculer les équilibres politiques au sein de l'Union et la faire basculer vers l'extrême droite.",
-      "image": "https://s.rfi.fr/media/display/f8916424-0616-11f2-be02-c96e65c7c051/w:1024/p:16x9/Blank-3-Grids-Collage-2.jpg",
-      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/les-sept-elections-qui-pourraient-changer-le-visage-de-l-europe-en-2027-cc6bfb9e94.html"
-    },
-    {
-      "title": "Mali: une frappe de drone de l'armée tue 15 civils dans la région de Ménaka",
-      "url": "https://www.rfi.fr/fr/afrique/20270101-mali-une-frappe-de-drone-de-l-arm%C3%A9e-tue-15-civils-dans-la-r%C3%A9gion-de-m%C3%A9naka",
-      "source": "RFI",
-      "publishedAt": "2027-01-01T19:02:22.000Z",
-      "summary": "Au Mali, 15 civils ont été tués, mardi 29 décembre, par une frappe de drone de l'armée dans la région de Ménaka. L'Etat-major n'a pas communiqué sur cette frappe, mais c'est ce que RFI a pu recouper auprès de nombreuses sources locales. La région de Ménaka est largement contrôlée par les jihadistes du groupe État islam",
-      "image": "https://s.rfi.fr/media/display/45b18960-d635-11ee-adbb-005056a97e36/w:1024/p:16x9/000_8VX6MA.jpg",
-      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/mali-une-frappe-de-drone-de-l-armee-tue-15-civils-dans-la-region-de-mena-8e4cd93641.html"
-    },
-    {
-      "title": "Donald Trump exhume une vieille loi anti-communiste contre la gauche américaine qui défend Cuba",
-      "url": "https://www.rfi.fr/fr/am%C3%A9riques/20270101-donald-trump-exhume-une-vieille-loi-anti-communiste-contre-la-gauche-am%C3%A9ricaine-qui-d%C3%A9fend-cuba",
-      "source": "RFI",
-      "publishedAt": "2027-01-01T18:38:47.000Z",
-      "summary": "Le président américain n'a pas hésité à déterrer une vieille loi de 1954, de l'époque de la fin du Maccarthysme, pour s'en prendre aux figures de l'aile gauche du Parti démocrate. Ces dernières avaient dénoncé la frappe ordonnée par le président américain sur Cuba, le 28 décembre dernier. Un retour de la « chasse aux s",
-      "image": "https://s.rfi.fr/media/display/53b01ee4-0609-11f2-ac5d-dda51d11c6f2/w:1024/p:16x9/AP26362561897708.jpg",
-      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/donald-trump-exhume-une-vieille-loi-anti-communiste-contre-la-gauche-ame-2e31373262.html"
-    },
-    {
-      "title": "Routes coupées, trains annulés, pannes de courant: la tempête Éric perturbe le début d'année en France",
-      "url": "https://www.rfi.fr/fr/france/20270101-routes-coup%C3%A9es-trains-annul%C3%A9s-pannes-de-courant-la-temp%C3%AAte-%C3%A9ric-perturbe-le-d%C3%A9but-d-ann%C3%A9e-en-france",
-      "source": "RFI",
-      "publishedAt": "2027-01-01T18:28:10.000Z",
-      "summary": "La France débute l'année 2027 sous de fortes intempéries avec la tempête Éric, qui balaie vendredi 1er janvier une grande partie du pays, notamment sa façade ouest, accompagnée de vents violents, de fortes pluies et de chutes de neige en montagne. Deux blessés, dont un grave, sont à déplorer dans la Manche et un troisi",
-      "image": "https://s.rfi.fr/media/display/06d31f74-0611-11f2-87c7-dda51d11c6f2/w:1024/p:16x9/FRANCE-TEMPETE-ERIC-BRETAGNE.jpg",
-      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/routes-coupees-trains-annules-pannes-de-courant-la-tempete-eric-perturbe-7143f786b3.html"
+      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/coree-du-sud-les-exportations-s-envolent-grace-a-l-essor-de-l-intelligen-310de7fa45.html"
     }
   ]
 }
