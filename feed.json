@@ -1,178 +1,97 @@
 {
-  "updatedAt": "2027-01-01T18:39:26.646Z",
+  "updatedAt": "2027-01-02T00:10:12.718Z",
   "items": [
     {
-      "title": "Gaz et électricité : ce qui change vraiment sur la facture au 1er janvier 2027",
-      "url": "https://www.frandroid.com/survoltes/energie/3382719_gaz-et-electricite-ce-qui-change-vraiment-sur-la-facture-au-1er-janvier-2027",
+      "title": "Prix des SSD : la baisse s’amorce déjà",
+      "url": "https://www.frandroid.com/produits-android/hardware/memoire/3382763_prix-des-ssd-la-baisse-samorce-des-le-debut-2027",
       "source": "Frandroid",
-      "publishedAt": "2027-01-01T18:10:00.000Z",
-      "summary": "La hausse du 1er&nbsp;janvier paraît modérée, mais le prix repère du gaz a grimpé d'environ 56&nbsp;% en un an. Côté électricité, le tarif reste figé pour un mois seulement, avant la révision du 1er&nbsp;février.",
-      "image": "https://img.frandroid.com/images.frandroid.com/wp-content/uploads/2025/07/gaz.jpg?resize=1200,675&key=981bca1a",
+      "publishedAt": "2027-01-01T20:05:00.000Z",
+      "summary": "Après plus d'un an de flambée, la mémoire de nos SSD devrait enfin reculer au premier trimestre 2027. La baisse touche d'abord les tarifs négociés par les fabricants de PC, et mettra du temps à se voir en rayon.",
+      "image": "https://img.frandroid.com/images.frandroid.com/wp-content/uploads/2027/01/image-13.png?resize=1200,675&key=736bb6e1",
       "category": "IA & Tech",
-      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/gaz-et-electricite-ce-qui-change-vraiment-sur-la-facture-au-1er-janvier--445a49850f.html"
+      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/prix-des-ssd-la-baisse-s-amorce-deja-b28909f759.html"
     },
     {
-      "title": "Hacker pour protéger: Martha Root, la hackeuse allemande déguisée en Power Ranger",
-      "url": "https://www.rfi.fr/fr/europe/20270101-hacker-pour-prot%C3%A9ger-martha-root-la-hackeuse-allemande-d%C3%A9guis%C3%A9e-en-power-ranger",
-      "source": "RFI",
-      "publishedAt": "2027-01-01T17:20:17.000Z",
-      "summary": "Martha Root fait partie des hackeurs et hackeuses dits « éthiques », c'est-à-dire des pirates informatiques qui mettent leurs compétences au service de la protection d'autrui. Le 30 décembre, l'Allemande a expliqué avoir infiltré et détourné une plateforme qui commercialisait des vidéos intimes de femmes filmées à leur",
-      "image": "https://s.rfi.fr/media/display/16d862dc-0600-11f2-88af-595a5dbdf734/w:1024/p:16x9/Capture-d-e%CC%81cran-2027-01-01-a%CC%80-17-25-46.png",
+      "title": "« Jusqu’à 30 % plus rapide » : ce concurrent gratuit du DLSS fonctionne sur les cartes graphiques Nvidia, AMD et Intel",
+      "url": "https://www.frandroid.com/produits-android/hardware/cartes-graphiques/3382777_jusqua-30-plus-rapide-ce-concurrent-gratuit-du-dlss-fonctionne-sur-les-cartes-graphiques-nvidia-amd-et-intel",
+      "source": "Frandroid",
+      "publishedAt": "2027-01-01T18:16:13.000Z",
+      "summary": "Apex Neural Rendering s’attaque désormais à deux des fonctions les plus intéressantes du DLSS de Nvidia. Cette alternative gratuite promet de meilleures performances, mais son principal atout est ailleurs. Elle fonctionne aussi sur des cartes graphiques que Nvidia a laissées de côté, ainsi que chez AMD et Intel.",
+      "image": "https://img.frandroid.com/images.frandroid.com/wp-content/uploads/2027/01/image-16.png?resize=1200,675&key=44f77f64",
       "category": "IA & Tech",
-      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/hacker-pour-proteger-martha-root-la-hackeuse-allemande-deguisee-en-power-731ad96b2d.html"
+      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/jusqu-a-30-plus-rapide-ce-concurrent-gratuit-du-dlss-fonctionne-sur-les--d5dadc74ce.html"
+    },
+    {
+      "title": "«Entre chiens et louves»: le Cirque Le Roux entre en piste au théâtre des Champs-Elysées",
+      "url": "https://www.rfi.fr/fr/podcasts/reportage-culture/20270101-entre-chiens-et-louves-le-cirque-le-roux-entre-en-piste-au-th%C3%A9%C3%A2tre-des-champs-elys%C3%A9es",
+      "source": "RFI",
+      "publishedAt": "2027-01-01T23:53:24.000Z",
+      "summary": "C'est une première historique sous les dorures du théâtre des Champs-Élysées à Paris. Le temple de la musique classique s'ouvre aux arts du cirque. Connus pour leurs spectacles oniriques, à la croisée du drame et de la comédie, de la danse et de l'acrobatie, les huit artistes du Cirque Le Roux, âgés de 28 à 42 ans, pré",
+      "image": "https://s.rfi.fr/media/display/c6bb67f0-05fe-11f2-92ad-595a5dbdf734/w:1024/p:16x9/TCE-Entre-Chiens-et-louves.jpg",
+      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/entre-chiens-et-louves-le-cirque-le-roux-entre-en-piste-au-theatre-des-c-31b8a396be.html"
+    },
+    {
+      "title": "Est de la RDC: la trêve déjà fragilisée, le FRN dénonce des attaques",
+      "url": "https://www.rfi.fr/fr/afrique/20270101-est-de-la-rdc-la-tr%C3%AAve-d%C3%A9j%C3%A0-fragilis%C3%A9e-le-frn-d%C3%A9noncent-des-attaques",
+      "source": "RFI",
+      "publishedAt": "2027-01-01T22:19:14.000Z",
+      "summary": "Dans l'est de la RDC, les rebelles du Front pour la refondation de la nation (FRN) ont dénoncé, vendredi 1er janvier, des attaques subies quelques heures seulement après l'entrée en vigueur de la « pause humanitaire » d'un mois renouvelable, signée avec le gouvernement congolais. La plupart des observateurs se font peu",
+      "image": "https://s.rfi.fr/media/display/3c8cd65a-13f2-11ea-8cf5-005056bf7c53/w:1024/p:16x9/Uvira-RDC_0.jpg",
+      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/est-de-la-rdc-la-treve-deja-fragilisee-le-frn-denonce-des-attaques-3dc327bc01.html"
+    },
+    {
+      "title": "Les ventes de voiture neuves en hausse en France en 2026, portées par l'électrique",
+      "url": "https://www.rfi.fr/fr/france/20270101-les-ventes-de-voiture-neuves-en-hausse-en-france-en-2026-port%C3%A9es-par-l-%C3%A9lectrique",
+      "source": "RFI",
+      "publishedAt": "2027-01-01T20:37:26.000Z",
+      "summary": "En France, l'année 2026 aura été celle du rebond pour le secteur automobile. Après plusieurs années de recul, les ventes de voitures neuves sont reparties à la hausse : +6,55% en un an, soit 1 739 059 voitures particulières immatriculées contre 1 632 140 en 2025. Derrière ce chiffre, il y a l'essor de l'électrique, fav",
+      "image": "https://s.rfi.fr/media/display/f0cdd34c-0622-11f2-8f64-dda51d11c6f2/w:1024/p:16x9/FRANCE-AUTOMOBILE-BYD-VOITURES-ELECTRIQUES.jpg",
+      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/les-ventes-de-voiture-neuves-en-hausse-en-france-en-2026-portees-par-l-e-5e2dd3460f.html"
+    },
+    {
+      "title": "Au Royaume-Uni, une loi pionnière entre en vigueur pour une génération sans tabac",
+      "url": "https://www.france24.com/fr/europe/20270101-au-royaume-uni-une-loi-pionni%C3%A8re-entre-en-vigueur-pour-une-g%C3%A9n%C3%A9ration-sans-tabac",
+      "source": "France 24",
+      "publishedAt": "2027-01-01T20:15:15.000Z",
+      "summary": "À partir du 1er janvier, les Britanniques nés après 2008 ne pourront plus acheter de tabac. Une mesure pionnière en Europe pour empêcher l'entrée dans le tabagisme de toute une génération.",
+      "image": "https://s.france24.com/media/display/7c0933e8-058d-11f2-a361-595a5dbdf734/w:1024/p:16x9/9093c53f8e255f53bb864c1218854b005f0a820a.jpg",
+      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/au-royaume-uni-une-loi-pionniere-entre-en-vigueur-pour-une-generation-sa-84f66b5b65.html"
+    },
+    {
+      "title": "Les sept élections qui pourraient changer le visage de l'Europe en 2027",
+      "url": "https://www.rfi.fr/fr/europe/20270101-les-sept-%C3%A9lections-qui-pourraient-changer-le-visage-de-l-europe-en-2027",
+      "source": "RFI",
+      "publishedAt": "2027-01-01T19:51:34.000Z",
+      "summary": "L'année 2027 sera riche en rendez-vous électoraux en Europe, avec pas moins de sept pays de l'Union européenne appelés aux urnes. Ce super-cycle électoral pourrait profondément bousculer les équilibres politiques au sein de l'Union et la faire basculer vers l'extrême droite.",
+      "image": "https://s.rfi.fr/media/display/f8916424-0616-11f2-be02-c96e65c7c051/w:1024/p:16x9/Blank-3-Grids-Collage-2.jpg",
+      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/les-sept-elections-qui-pourraient-changer-le-visage-de-l-europe-en-2027-cc6bfb9e94.html"
+    },
+    {
+      "title": "Mali: une frappe de drone de l'armée tue 15 civils dans la région de Ménaka",
+      "url": "https://www.rfi.fr/fr/afrique/20270101-mali-une-frappe-de-drone-de-l-arm%C3%A9e-tue-15-civils-dans-la-r%C3%A9gion-de-m%C3%A9naka",
+      "source": "RFI",
+      "publishedAt": "2027-01-01T19:02:22.000Z",
+      "summary": "Au Mali, 15 civils ont été tués, mardi 29 décembre, par une frappe de drone de l'armée dans la région de Ménaka. L'Etat-major n'a pas communiqué sur cette frappe, mais c'est ce que RFI a pu recouper auprès de nombreuses sources locales. La région de Ménaka est largement contrôlée par les jihadistes du groupe État islam",
+      "image": "https://s.rfi.fr/media/display/45b18960-d635-11ee-adbb-005056a97e36/w:1024/p:16x9/000_8VX6MA.jpg",
+      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/mali-une-frappe-de-drone-de-l-armee-tue-15-civils-dans-la-region-de-mena-8e4cd93641.html"
+    },
+    {
+      "title": "Donald Trump exhume une vieille loi anti-communiste contre la gauche américaine qui défend Cuba",
+      "url": "https://www.rfi.fr/fr/am%C3%A9riques/20270101-donald-trump-exhume-une-vieille-loi-anti-communiste-contre-la-gauche-am%C3%A9ricaine-qui-d%C3%A9fend-cuba",
+      "source": "RFI",
+      "publishedAt": "2027-01-01T18:38:47.000Z",
+      "summary": "Le président américain n'a pas hésité à déterrer une vieille loi de 1954, de l'époque de la fin du Maccarthysme, pour s'en prendre aux figures de l'aile gauche du Parti démocrate. Ces dernières avaient dénoncé la frappe ordonnée par le président américain sur Cuba, le 28 décembre dernier. Un retour de la « chasse aux s",
+      "image": "https://s.rfi.fr/media/display/53b01ee4-0609-11f2-ac5d-dda51d11c6f2/w:1024/p:16x9/AP26362561897708.jpg",
+      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/donald-trump-exhume-une-vieille-loi-anti-communiste-contre-la-gauche-ame-2e31373262.html"
     },
     {
       "title": "Routes coupées, trains annulés, pannes de courant: la tempête Éric perturbe le début d'année en France",
       "url": "https://www.rfi.fr/fr/france/20270101-routes-coup%C3%A9es-trains-annul%C3%A9s-pannes-de-courant-la-temp%C3%AAte-%C3%A9ric-perturbe-le-d%C3%A9but-d-ann%C3%A9e-en-france",
       "source": "RFI",
       "publishedAt": "2027-01-01T18:28:10.000Z",
-      "summary": "La France débute l'année 2027 sous de fortes intempéries avec la tempête Éric, qui balaie vendredi 1er janvier une grande partie du pays, notamment sa façade ouest, accompagnée de vents violents, de fortes pluies et de chutes de neige en montagne.",
+      "summary": "La France débute l'année 2027 sous de fortes intempéries avec la tempête Éric, qui balaie vendredi 1er janvier une grande partie du pays, notamment sa façade ouest, accompagnée de vents violents, de fortes pluies et de chutes de neige en montagne. Deux blessés, dont un grave, sont à déplorer dans la Manche et un troisi",
       "image": "https://s.rfi.fr/media/display/06d31f74-0611-11f2-87c7-dda51d11c6f2/w:1024/p:16x9/FRANCE-TEMPETE-ERIC-BRETAGNE.jpg",
       "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/routes-coupees-trains-annules-pannes-de-courant-la-tempete-eric-perturbe-7143f786b3.html"
-    },
-    {
-      "title": "Chine: les défis de Xi Jinping en 2027 avant de viser un quatrième mandat",
-      "url": "https://www.rfi.fr/fr/podcasts/l-asie-en-mouvement/20270101-chine-les-d%C3%A9fis-de-xi-jinping-en-2027-avant-de-viser-un-quatri%C3%A8me-mandat",
-      "source": "RFI",
-      "publishedAt": "2027-01-01T17:59:13.000Z",
-      "summary": "Cela fait 15 ans qu'il dirige la Chine... Et Xi Jinping compte bien rempiler pour cinq ans de plus. D'ailleurs, dans ses vœux de fin d'année, il a donné rendez-vous aux Chinois à l'automne 2027 pour le 21e congrès du Parti communiste. L'année s'annonce chargée : purges au sommet, économie qui s'essouffle, tensions comm",
-      "image": "https://s.rfi.fr/media/display/30e1a3d6-05c5-11f2-9c02-c96e65c7c051/w:1024/p:16x9/AP26365507420456.jpg",
-      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/chine-les-defis-de-xi-jinping-en-2027-avant-de-viser-un-quatrieme-mandat-fc1d7105ba.html"
-    },
-    {
-      "title": "Sénégal : Diomaye Faye évoque le prêt du FMI dans son message à la Nation",
-      "url": "https://www.france24.com/fr/vid%C3%A9o/20270101-s%C3%A9n%C3%A9gal-diomaye-faye-%C3%A9voque-le-pr%C3%AAt-du-fmi-dans-son-message-%C3%A0-la-nation",
-      "source": "France 24",
-      "publishedAt": "2027-01-01T17:58:07.000Z",
-      "summary": "🇸🇳 Bassirou Diomaye Faye espère une année 2027 \"moins rude\" pour le Sénégal. Après une année de tensions autour de la dette, le président salue l’obtention d’un prêt du FMI. Selon lui, cet accord lève l’incertitude sur les finances du pays.",
-      "image": "https://s.france24.com/media/display/e33e2658-060b-11f2-a8d5-b345180e84f4/w:1024/p:16x9/Couv-SENEGAL-Discours-Diomaye.jpg",
-      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/senegal-diomaye-faye-evoque-le-pret-du-fmi-dans-son-message-a-la-nation-9a3cf0c343.html"
-    },
-    {
-      "title": "L'Iran resserre son blocus sur le détroit d'Ormuz contre les navires transitant par Israël",
-      "url": "https://www.rfi.fr/fr/moyen-orient/20270101-l-iran-resserre-son-blocus-sur-le-d%C3%A9troit-d-ormuz-contre-les-navires-transitant-par-isra%C3%ABl",
-      "source": "RFI",
-      "publishedAt": "2027-01-01T17:00:08.000Z",
-      "summary": "Il n'y a « rien d'imminent » concernant une éventuelle reprise de la guerre contre l'Iran, assure Donald Trump. Mais le président américain prévient : Téhéran « se comporte mal ». Le pensionnaire de la Maison Blanche fait notamment allusion à la poursuite du blocus dans le détroit d'Ormuz, où un nouveau tour de vis doi",
-      "image": "https://s.rfi.fr/media/display/bdaf65d4-0604-11f2-8c4f-59ec80bf33d0/w:1024/p:16x9/IRAN-ORMUZ-DETROIT.jpg",
-      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/l-iran-resserre-son-blocus-sur-le-detroit-d-ormuz-contre-les-navires-tra-3bfe167f3e.html"
-    },
-    {
-      "title": "Les gamers peuvent commencer l’année en beauté avec la souris Razer Basilisk V3 X Hyperspeed à -44 %",
-      "url": "https://www.frandroid.com/bons-plans/3381377_les-gamers-peuvent-commencer-lannee-en-beaute-avec-la-souris-razer-basilisk-v3-x-hyperspeed-a-44",
-      "source": "Frandroid",
-      "publishedAt": "2027-01-01T16:37:00.000Z",
-      "summary": "Ergonomique, dotée de boutons programmables et offrant de bonnes performances, la Razer Basilisk V3 X HyperSpeed coche bien des cases pour les joueurs exigeants, y compris ceux qui disposent d'un budget restreint. Actuellement, Amazon et Joybuy la proposent à 44,99 euros au lieu de 79,99 euros.",
-      "image": "https://img.frandroid.com/images.frandroid.com/wp-content/uploads/2026/12/razer-basilisk-v3-x-hyperspeed.jpg?resize=1200,675&key=728bd319",
-      "category": "IA & Tech",
-      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/les-gamers-peuvent-commencer-l-annee-en-beaute-avec-la-souris-razer-basi-97c0e8ff89.html"
-    },
-    {
-      "title": "Impôts, CAF, Assemblée nationale : pourquoi la France restera une cible facile pour les pirates en 2027",
-      "url": "https://www.frandroid.com/culture-tech/securite-applications/3381263_impots-caf-assemblee-nationale-pourquoi-la-france-restera-une-cible-facile-pour-les-pirates-en-2027",
-      "source": "Frandroid",
-      "publishedAt": "2027-01-01T15:01:00.000Z",
-      "summary": "2027 commence à peine, et le Premier ministre a prévenu dès le 30 décembre : d’autres services publics en ligne seront coupés pour contenir les cyberattaques. Après une année 2026 catastrophique, on voit mal comment les pirates pourraient s’arrêter là.",
-      "image": "https://img.frandroid.com/images.frandroid.com/wp-content/uploads/2026/02/france-piratage-securite-illustration-gemini.jpeg?resize=1200,675&key=5de6b398",
-      "category": "IA & Tech",
-      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/impots-caf-assemblee-nationale-pourquoi-la-france-restera-une-cible-faci-5a7b5d6462.html"
-    },
-    {
-      "title": "Le guide pour détecter les images générées par intelligence artificielle",
-      "url": "https://www.rfi.fr/fr/podcasts/les-dessous-de-l-infox-la-chronique/20270101-le-guide-pour-d%C3%A9tecter-les-images-g%C3%A9n%C3%A9r%C3%A9es-par-intelligence-artificielle",
-      "source": "RFI",
-      "publishedAt": "2027-01-01T13:58:09.000Z",
-      "summary": "Elles sont toujours plus réalistes, faciles à fabriquer et de plus en plus difficiles à repérer. Les images générées par intelligence artificielle sont désormais omniprésentes sur les réseaux sociaux. Guerres, catastrophes naturelles, élections : plus aucun événement n'échappe à ces contenus synthétiques, devenus un ou",
-      "image": "https://s.rfi.fr/media/display/f2e8861a-0436-11f2-a299-b345180e84f4/w:1024/p:16x9/Detecter-l-IA-Une.png",
-      "category": "IA & Tech",
-      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/le-guide-pour-detecter-les-images-generees-par-intelligence-artificielle-067ceff1fb.html"
-    },
-    {
-      "title": "L'entrée d'Israël au Conseil d'administration de l'Unicef est «inacceptable», fustige Médecins sans frontières",
-      "url": "https://www.rfi.fr/fr/moyen-orient/20270101-l-entr%C3%A9e-d-isra%C3%ABl-au-conseil-d-administration-de-l-unicef-est-inacceptable-fustige-m%C3%A9decins-sans-fronti%C3%A8res",
-      "source": "RFI",
-      "publishedAt": "2027-01-01T13:43:58.000Z",
-      "summary": "Alors que l'armée israélienne continue de frapper dans la bande de Gaza, Israël fait son entrée au Conseil d'administration de l'Unicef, le fonds des Nations unies pour l'enfance. Un changement qui fait réagir, notamment les ONG humanitaires comme Médecins sans frontières. MSF rappelle que la guerre d'anéantissement me",
-      "image": "https://s.rfi.fr/media/display/bc6c4f32-05e8-11f2-9576-59ec80bf33d0/w:1024/p:16x9/AP25313566863100.jpg",
-      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/l-entree-d-israel-au-conseil-d-administration-de-l-unicef-est-inacceptab-f8371e131f.html"
-    },
-    {
-      "title": "Royaume-Uni : une loi pionnière pour une génération sans tabac",
-      "url": "https://www.france24.com/fr/vid%C3%A9o/20270101-royaume-uni-une-loi-pionni%C3%A8re-pour-une-g%C3%A9n%C3%A9ration-sans-tabac",
-      "source": "France 24",
-      "publishedAt": "2027-01-01T13:27:18.000Z",
-      "summary": "Une loi pionnière visant à créer progressivement une génération sans tabac au Royaume-Uni, en interdisant à vie la vente de cigarettes aux personnes nées après 2008, entre en vigueur vendredi, une première en Europe.",
-      "image": "https://s.france24.com/media/display/35173d64-05e6-11f2-90a0-595a5dbdf734/w:1024/p:16x9/FR-20270101-141320-141455-CS.jpg",
-      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/royaume-uni-une-loi-pionniere-pour-une-generation-sans-tabac-7a8ab4c25f.html"
-    },
-    {
-      "title": "Haïti : plus de 300 militaires ivoiriens arrivés pour lutter contre les gangs",
-      "url": "https://www.france24.com/fr/vid%C3%A9o/20270101-ha%C3%AFti-plus-de-300-militaires-ivoiriens-arriv%C3%A9s-pour-lutter-contre-les-gangs",
-      "source": "France 24",
-      "publishedAt": "2027-01-01T13:12:54.000Z",
-      "summary": "Un premier contingent de plus de 300 militaires ivoiriens est arrivé jeudi en Haïti pour rejoindre la Force de répression des gangs soutenue par l'ONU, a annoncé le Bureau d'appui des Nations unies en Haïti (UNSOH). Roromme Chantal, ancien journaliste haïtien et professeur de sciences politiques à l'Université de Montr",
-      "image": "https://s.france24.com/media/display/2f033b2a-05e2-11f2-b547-c96e65c7c051/w:1024/p:16x9/FR-20270101-131108-131600-CS.jpg",
-      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/haiti-plus-de-300-militaires-ivoiriens-arrives-pour-lutter-contre-les-ga-b5654b80e9.html"
-    },
-    {
-      "title": "Voiture électrique : ce réflexe simple sauve vos freins de la contre-visite et de la rouille",
-      "url": "https://www.frandroid.com/survoltes/voitures-electriques/3367491_voiture-electrique-ce-reflexe-simple-sauve-vos-freins-de-la-contre-visite-et-de-la-rouille",
-      "source": "Frandroid",
-      "publishedAt": "2027-01-01T13:01:00.000Z",
-      "summary": "C’est l’un des grands atouts de la conduite en voiture électrique : pouvoir gérer l’accélération et une grande partie du ralentissement avec une seule pédale séduit rapidement en ville ou dans les bouchons. En revanche, derrière le confort du mode One Pedal, nos réflexes et la mécanique ne réagissent pas toujours comme",
-      "image": "https://img.frandroid.com/images.frandroid.com/wp-content/uploads/2026/06/renault-4-e-tech-electric-plein-sud-techno-rouge-carmin-13.jpg?resize=1200,675&key=2a6f30f1",
-      "category": "IA & Tech",
-      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/voiture-electrique-ce-reflexe-simple-sauve-vos-freins-de-la-contre-visit-1dc333a3fe.html"
-    },
-    {
-      "title": "GTA 6 sur PC a été entièrement recompilé par un développeur, et on comprend mieux pourquoi Rockstar prend son temps",
-      "url": "https://www.frandroid.com/produits-android/console/3382755_gta-6-sur-pc-a-ete-entierement-recompile-par-un-developpeur-et-on-comprend-mieux-pourquoi-rockstar-prend-son-temps",
-      "source": "Frandroid",
-      "publishedAt": "2027-01-01T17:05:08.000Z",
-      "summary": "Un développeur affirme avoir entièrement recompilé GTA&nbsp;6 pour le faire tourner nativement sur PC. Une prouesse technique qui permet aussi de mesurer tout le chemin qu’il reste à parcourir avant de pouvoir se passer de Rockstar.",
-      "image": "https://img.frandroid.com/images.frandroid.com/wp-content/uploads/2027/01/image-11.png?resize=1200,675&key=4283440d",
-      "category": "IA & Tech",
-      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/gta-6-sur-pc-a-ete-entierement-recompile-par-un-developpeur-et-on-compre-538772b5d5.html"
-    },
-    {
-      "title": "J’ai testé la JBL PartyBox 130 : encore plus de muscle pour la fête",
-      "url": "https://www.frandroid.com/marques/jbl/3361691_jai-teste-la-jbl-partybox-130-encore-plus-de-muscle-pour-la-fete",
-      "source": "Frandroid",
-      "publishedAt": "2027-01-01T17:00:00.000Z",
-      "summary": "Reprendre la recette de la PartyBox 330 dans un gabarit qu'on soulève d'une main : voilà la promesse de la JBL PartyBox 130. Elle remplace la PartyBox Club 120 avec 200 W RMS, des haut-parleurs de grave plus grands, 15 heures d'autonomie annoncées, une batterie amovible et une signature sonore légèrement retouchée. Voy",
-      "image": "https://img.frandroid.com/images.frandroid.com/wp-content/uploads/2026/12/jbl-partybox-130-2.jpg?resize=1200,675&key=8a0da546",
-      "category": "IA & Tech",
-      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/j-ai-teste-la-jbl-partybox-130-encore-plus-de-muscle-pour-la-fete-d32bdf641c.html"
-    },
-    {
-      "title": "Serveurs en panne chez Dreame et Ecovacs : voilà ce qu’il reste de votre aspirateur robot sans Internet",
-      "url": "https://www.frandroid.com/produits-android/maison-connectee/robot-aspirateur/3382751_serveurs-en-panne-chez-dreame-et-ecovacs-voila-ce-quil-reste-de-votre-aspirateur-robot-sans-internet",
-      "source": "Frandroid",
-      "publishedAt": "2027-01-01T16:56:26.000Z",
-      "summary": "Ce 1er&nbsp;janvier, une panne cloud a coupé l'accès à l'application de nombreux aspirateurs robots Dreame en Europe, tandis que des modèles Ecovacs décrochaient en Chine. L'incident rappelle à quel point ces appareils restent dépendants des serveurs de leurs fabricants.",
-      "image": "https://img.frandroid.com/images.frandroid.com/wp-content/uploads/2026/09/ecovacs-deebot-ifa-2026-1.jpg?resize=1200,675&key=b195d62e",
-      "category": "IA & Tech",
-      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/serveurs-en-panne-chez-dreame-et-ecovacs-voila-ce-qu-il-reste-de-votre-a-ce25712daf.html"
-    },
-    {
-      "title": "Canal+ augmente ses options jusqu’à +50 % dès ce 1er janvier, avant la hausse des abonnements en février",
-      "url": "https://www.frandroid.com/culture-tech/economie/3382725_canal-augmente-ses-options-jusqua-50-des-ce-1er-janvier-avant-la-hausse-des-abonnements-en-fevrier",
-      "source": "Frandroid",
-      "publishedAt": "2027-01-01T16:54:00.000Z",
-      "summary": "Canal+ augmente ses options sport, musique et découverte dès ce 1er&nbsp;janvier 2027. Pour certains abonnés, la facture grimpe déjà de plusieurs dizaines d'euros par an, avant même la hausse des abonnements prévue en février.",
-      "image": "https://img.frandroid.com/images.frandroid.com/wp-content/uploads/2026/12/piratage-canal.jpg?resize=1200,675&key=5136c46d",
-      "category": "IA & Tech",
-      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/canal-augmente-ses-options-jusqu-a-50-des-ce-1er-janvier-avant-la-hausse-c339d9e719.html"
-    },
-    {
-      "title": "Des chercheurs développent une IA capable d’anticiper les risques cardiovasculaires",
-      "url": "https://www.01net.com/actualites/des-chercheurs-developpent-une-ia-capable-danticiper-les-risques-cardiovasculaires.html",
-      "source": "01net",
-      "publishedAt": "2027-01-01T16:52:23.000Z",
-      "summary": "Des chercheurs ont développé un nouvel outil d'intelligence artificielle capable de détecter des signes précoces de maladies cardiovasculaires. Une technologie qui pourrait aider les médecins à anticiper certains risques plusieurs années avant l'apparition de complications graves.",
-      "image": "https://www.01net.com/app/uploads/2023/06/irwan-tweetbyirwan-rbDE93-0hHs-unsplash-1-1360x1020.jpg",
-      "category": "IA & Tech",
-      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/des-chercheurs-developpent-une-ia-capable-d-anticiper-les-risques-cardio-b5f0c581d1.html"
     }
   ]
 }
