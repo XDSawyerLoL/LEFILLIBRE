@@ -1,15 +1,168 @@
 {
-  "updatedAt": "2027-01-02T05:59:09.665Z",
+  "updatedAt": "2027-01-02T13:11:28.769Z",
   "items": [
     {
-      "title": "Corée du Sud: les exportations s'envolent grâce à l'essor de l'intelligence artificielle",
-      "url": "https://www.rfi.fr/fr/asie-pacifique/20270102-cor%C3%A9e-du-sud-les-exportations-s-envolent-gr%C3%A2ce-%C3%A0-l-essor-de-l-intelligence-artificielle",
-      "source": "RFI",
-      "publishedAt": "2027-01-02T05:01:59.000Z",
-      "summary": "La Corée du Sud profite pleinement de l'essor spectaculaire de l'intelligence artificielle. Dopées par les ventes de puces électroniques dont la demande mondiale ne cesse de progresser, les exportations du pays ont bondi, en 2026, de plus de 68%, leur plus forte progression depuis 53 ans.",
-      "image": "https://s.rfi.fr/media/display/5bb29d52-d6a1-11f1-aa47-695cb59fade5/w:1024/p:16x9/AP26289259936992.jpg",
+      "title": "J’ai roulé en vélo électrique pliant Honor : 81 km d’autonomie et boîte auto à 1 700 € face à Brompton",
+      "url": "https://www.frandroid.com/survoltes/velo-electrique/3379741_jai-roule-en-velo-electrique-pliant-honor-81-km-dautonomie-et-boite-auto-a-1-700-e-face-a-brompton",
+      "source": "Frandroid",
+      "publishedAt": "2027-01-02T13:01:00.000Z",
+      "summary": "Clone de l'ADO Air 20 Pro distribué par Honor, ce vélo électrique pliant mise sur un équipement complet, une transmission par courroie et un moteur Bafang à boîte auto 2 vitesses, le tout à un tarif alléchant. S’il déçoit côté pliage et transport, il surprend par son autonomie.",
+      "image": "https://img.frandroid.com/images.frandroid.com/wp-content/uploads/2026/12/honor-ado-air-20-pro-prix.jpg?resize=1200,675&key=4506b9cb",
       "category": "IA & Tech",
-      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/coree-du-sud-les-exportations-s-envolent-grace-a-l-essor-de-l-intelligen-310de7fa45.html"
+      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/j-ai-roule-en-velo-electrique-pliant-honor-81-km-d-autonomie-et-boite-au-a951eb583e.html"
+    },
+    {
+      "title": "Quand RED by SFR fait mieux que B&You : les 120 Go de 5G coûtent moins de 13 € par mois",
+      "url": "https://www.frandroid.com/bons-plans/3381083_quand-red-by-sfr-fait-mieux-que-byou-les-120-go-de-5g-coutent-moins-de-13-e-par-mois",
+      "source": "Frandroid",
+      "publishedAt": "2027-01-02T12:41:00.000Z",
+      "summary": "RED by SFR propose un forfait mobile très intéressant, en cette fin d'année : son forfait 5G avec une enveloppe de 120 Go coûte 12,99 euros par mois. L'opérateur low-cost fait donc mieux que B&You, dont le forfait 5G de 100 Go est affiché à 13,99 euros par mois.",
+      "image": "https://img.frandroid.com/images.frandroid.com/wp-content/uploads/2026/10/redbysfrrefund.png?resize=1200,675&key=744637c3",
+      "category": "IA & Tech",
+      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/quand-red-by-sfr-fait-mieux-que-b-you-les-120-go-de-5g-coutent-moins-de--1b5fe606b3.html"
+    },
+    {
+      "title": "Moyen-Orient : les sites nucléaires iraniens visés, Téhéran menace le pétrole du Golfe",
+      "url": "https://fr.euronews.com/2027/01/02/moyen-orient-les-sites-nucleaires-iraniens-vises-teheran-menace-le-petrole-du-golfe",
+      "source": "Euronews",
+      "publishedAt": "2027-01-02T12:41:46.000Z",
+      "summary": "La guerre avec l'Iran se propage rapidement dans la région après que les États-Unis et Israël ont lancé de grandes opérations militaires en Iran, visant sa direction, tandis que le sort de l'ayatollah Khamenei alimente de vives spéculations.",
+      "image": "https://images.euronews.com/articles/stories/10/05/56/41/696x392_cmsv2_72a4ceef-b172-5e7e-afb8-418a6e6614ca-10055641.jpg",
+      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/moyen-orient-les-sites-nucleaires-iraniens-vises-teheran-menace-le-petro-ce2e24fd73.html"
+    },
+    {
+      "title": "Iran : au moins 97 morts dans les frappes israélo-américaines, le site nucléaire de Natanz visé",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20270102-iran-au-moins-97-morts-dans-les-frappes-isra%C3%A9lo-am%C3%A9ricaines-le-site-nucl%C3%A9aire-de-natanz-vis%C3%A9",
+      "source": "France 24",
+      "publishedAt": "2027-01-02T12:40:21.000Z",
+      "summary": "Les bombardements israélo-américains se poursuivent en Iran, où le ministère iranien de la Santé fait état d’au moins 97 morts et 389 blessés. Le site nucléaire de Natanz figure parmi les cibles de cette nouvelle offensive, qui marque une nouvelle escalade militaire au Moyen-Orient. Explications avec Mariam Pirzadeh, r",
+      "image": "https://s.france24.com/media/display/7e7f4c78-06a7-11f2-8257-595a5dbdf734/w:1024/p:16x9/FR-20270102-130201-130544-CS.jpg",
+      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/iran-au-moins-97-morts-dans-les-frappes-israelo-americaines-le-site-nucl-8d897a4cbe.html"
+    },
+    {
+      "title": "Frappes meurtrières en Irak : colère après la destruction d’un centre chiite",
+      "url": "https://fr.euronews.com/video/2027/01/02/lirak-compte-morts-et-blesses-apres-des-frappes-imputees-aux-etats-unis-et-a-israel-a-karb",
+      "source": "Euronews",
+      "publishedAt": "2027-01-02T12:02:40.000Z",
+      "summary": "À Karbala, les secouristes s’affairent dans les décombres d’un centre religieux chiite détruit par une frappe ce samedi 2 janvier 2027. La reprise des attaques américano-israéliennes contre l'Iran frappe l'Irak de plein fouet : le bilan avancé par les autorités fait état d'au moins 28 morts.",
+      "image": "https://images.euronews.com/articles/stories/10/05/56/60/696x392_cmsv2_739bbd57-f00a-5986-8540-476440fcc026-10055660.jpg",
+      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/frappes-meurtrieres-en-irak-colere-apres-la-destruction-d-un-centre-chii-76d4dd5b88.html"
+    },
+    {
+      "title": "🔴 En direct : 97 morts et 389 blessés en Iran selon le ministère de la Santé",
+      "url": "https://www.france24.com/fr/moyen-orient/20270102-%F0%9F%94%B4-en-direct-etats-unis-israel-frappent-nouveau-iran-donald-trump-eisenkot-hezbollah",
+      "source": "France 24",
+      "publishedAt": "2027-01-02T11:37:54.000Z",
+      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/en-direct-97-morts-et-389-blesses-en-iran-selon-le-ministere-de-la-sante-41fbf5445a.html"
+    },
+    {
+      "title": "États-Unis: la Californie frappée par une tempête et des inondations",
+      "url": "https://www.rfi.fr/fr/am%C3%A9riques/20270102-%C3%A9tats-unis-la-californie-frapp%C3%A9e-par-une-temp%C3%AAte-et-des-inondations",
+      "source": "RFI",
+      "publishedAt": "2027-01-02T11:37:04.000Z",
+      "summary": "La nouvelle année a débuté sous des pluies torrentielles en Californie. Une puissante tempête, accompagnée de tornades, a provoqué des inondations et des glissements de terrain, notamment dans le sud de cet État de la côte ouest américaine. Une nouvelle tempête est attendue dimanche.",
+      "image": "https://s.rfi.fr/media/display/37e0e440-06a0-11f2-8836-dda51d11c6f2/w:1024/p:16x9/AP27002009279612.jpg",
+      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/etats-unis-la-californie-frappee-par-une-tempete-et-des-inondations-8538df0840.html"
+    },
+    {
+      "title": "Frappes en Iran : Israël confirme avoir visé Mojtaba Khamenei",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20270102-frappes-en-iran-isra%C3%ABl-confirme-avoir-vis%C3%A9-mojtaba-khamenei",
+      "source": "France 24",
+      "publishedAt": "2027-01-02T11:28:21.000Z",
+      "summary": "Israël a confirmé samedi avoir visé le guide suprême iranien Mojtaba Khamenei dans le cadre de l’offensive menée conjointement avec les États-Unis. Aucune information n’a pour l’heure été communiquée sur son état de santé. Déjà blessé lors des frappes de février 2026, le guide suprême dirige un pays où les Gardiens de ",
+      "image": "https://s.france24.com/media/display/4e055388-069f-11f2-9133-dda51d11c6f2/w:1024/p:16x9/FR-20270102-120242-121139-CS.jpg",
+      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/frappes-en-iran-israel-confirme-avoir-vise-mojtaba-khamenei-cade10991e.html"
+    },
+    {
+      "title": "Les 9 smartphones les plus attendus en 2027 : entre grandes refontes et flambée des prix",
+      "url": "https://www.01net.com/actualites/les-9-smartphones-les-plus-attendus-en-2027-entre-grandes-refontes-et-flambee-des-prix.html",
+      "source": "01net",
+      "publishedAt": "2027-01-02T11:03:57.000Z",
+      "summary": "Nouveau calendrier chez Apple, édition anniversaire pour les 20 ans de l’iPhone, changement de cap sur le Galaxy S27 Ultra, offensive sur les pliants et avenir incertain du prochain photophone extrême de Xiaomi : l’année 2027 s’annonce particulièrement dense sur le marché du smartphone, dans un contexte économique pour",
+      "image": "https://www.01net.com/app/uploads/2026/08/Galaxy-S27-ultra-rendu-3D-2-1344x896.jpg",
+      "category": "IA & Tech",
+      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/les-9-smartphones-les-plus-attendus-en-2027-entre-grandes-refontes-et-fl-b611d98626.html"
+    },
+    {
+      "title": "Frappes israélo-américaines sur l’Iran, l’incertitude règne à Téhéran",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20270102-frappes-isra%C3%A9lo-am%C3%A9ricaines-sur-l-iran-l-incertitude-r%C3%A8gne-%C3%A0-t%C3%A9h%C3%A9ran",
+      "source": "France 24",
+      "publishedAt": "2027-01-02T10:55:31.000Z",
+      "summary": "Les États-Unis et Israël ont mené une intense offensive contre l’Iran, visant des infrastructures militaires et des figures du régime. Un premier bilan fait état de huit morts, tandis que le sort du guide suprême reste incertain. Si la reprise des hostilités était pressentie, la durée de cette nouvelle offensive suscit",
+      "image": "https://s.france24.com/media/display/4df31cbe-0699-11f2-886f-dda51d11c6f2/w:1024/p:16x9/FR-20270102-100058-100500-CS.jpg",
+      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/frappes-israelo-americaines-sur-l-iran-l-incertitude-regne-a-teheran-85845332dc.html"
+    },
+    {
+      "title": "Frappes sur l’Iran : Téhéran annonce 25 morts et affirme qu’il ne cédera pas",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20270102-frappes-sur-l-iran-t%C3%A9h%C3%A9ran-annonce-25-morts-et-affirme-qu-il-ne-c%C3%A9dera-pas",
+      "source": "France 24",
+      "publishedAt": "2027-01-02T10:50:55.000Z",
+      "summary": "La situation semble relativement calme après une nuit de frappes américaines contre l’Iran, mais l’offensive devrait se poursuivre. Les bombardements ont notamment visé des infrastructures militaires et des figures du régime iranien. Selon les médias iraniens, au moins 25 personnes ont été tuées. Le président iranien a",
+      "image": "https://s.france24.com/media/display/a508b744-0698-11f2-aad5-dda51d11c6f2/w:1024/p:16x9/FR-20270102-110121-110239-CS.jpg",
+      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/frappes-sur-l-iran-teheran-annonce-25-morts-et-affirme-qu-il-ne-cedera-p-78c7247617.html"
+    },
+    {
+      "title": "Nouvelle escalade au Moyen-Orient après les frappes israélo-américaines et la riposte iranienne",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20270102-nouvelle-escalade-au-moyen-orient-apr%C3%A8s-les-frappes-isra%C3%A9lo-am%C3%A9ricaines-et-la-riposte-iranienne",
+      "source": "France 24",
+      "publishedAt": "2027-01-02T10:45:42.000Z",
+      "summary": "Les États-Unis et Israël ont lancé une nouvelle offensive contre l’Iran, visant notamment le sommet du régime iranien, tandis que Téhéran mène une riposte d’ampleur dans la région. Après la \"guerre des 40 jours\" de février 2026 et les affrontements concentrés autour du détroit d’Ormuz, cette nouvelle offensive est vécu",
+      "image": "https://s.france24.com/media/display/9fba5e0e-0699-11f2-a9a4-b345180e84f4/w:1024/p:16x9/capture-7648dda0.jpg",
+      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/nouvelle-escalade-au-moyen-orient-apres-les-frappes-israelo-americaines--f1b9017a63.html"
+    },
+    {
+      "title": "Cuba affirme que les drones visés par les frappes américaines étaient défensifs",
+      "url": "https://fr.euronews.com/2027/01/02/cuba-affirme-que-les-drones-vises-par-les-frappes-americaines-etaient-defensifs",
+      "source": "Euronews",
+      "publishedAt": "2027-01-02T10:38:43.000Z",
+      "summary": "Trump a averti que les États-Unis \"pourraient aller jusqu'au bout\" à Cuba, suggérant une possible action pour renverser le gouvernement de l'île.",
+      "image": "https://images.euronews.com/articles/stories/10/05/55/32/696x392_cmsv2_4f5ff0b7-2f07-577e-a42e-290247814df1-10055532.jpg",
+      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/cuba-affirme-que-les-drones-vises-par-les-frappes-americaines-etaient-de-653ec9ecfa.html"
+    },
+    {
+      "title": "Cuba: après la frappe américaine, les opposants craignent un durcissement de la répression",
+      "url": "https://www.rfi.fr/fr/am%C3%A9riques/20270102-cuba-apr%C3%A8s-la-frappe-am%C3%A9ricaine-les-opposants-craignent-un-durcissement-de-la-r%C3%A9pression",
+      "source": "RFI",
+      "publishedAt": "2027-01-02T10:26:36.000Z",
+      "summary": "Au moins sept opposants ont été arrêtés à Cuba depuis la frappe américaine du 28 décembre, selon des organisations de défense des droits humains. Sous pression de Washington, le pouvoir cubain cherche également à contenir toute contestation intérieure.",
+      "image": "https://s.rfi.fr/media/display/bbc0bb46-0696-11f2-b7d4-59ec80bf33d0/w:1024/p:16x9/AP26365699949549.jpg",
+      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/cuba-apres-la-frappe-americaine-les-opposants-craignent-un-durcissement--67a0d1c32f.html"
+    },
+    {
+      "title": "Moscou et Kiev s’accusent de violations de la trêve du Nouvel An",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20270102-moscou-et-kiev-s-accusent-de-violations-de-la-tr%C3%AAve-du-nouvel-an",
+      "source": "France 24",
+      "publishedAt": "2027-01-02T09:59:12.000Z",
+      "summary": "La fragile trêve du Nouvel An a pris fin en Ukraine. Si les grandes villes ukrainiennes semblent avoir été épargnées par les attaques de grande ampleur, les zones proches du front, notamment Kharkiv, n’ont pas échappé aux violences. Au moins six civils ont été tués et 44 blessés, tandis que l’état-major ukrainien rappo",
+      "image": "https://s.france24.com/media/display/1538096a-0690-11f2-b548-dda51d11c6f2/w:1024/p:16x9/FR-20270102-084833-085056-CS.jpg",
+      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/moscou-et-kiev-s-accusent-de-violations-de-la-treve-du-nouvel-an-e510d6ba98.html"
+    },
+    {
+      "title": "L’Iran riposte après une nouvelle offensive des États-Unis et d’Israël",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20270102-l-iran-riposte-apr%C3%A8s-une-nouvelle-offensive-des-%C3%A9tats-unis-et-d-isra%C3%ABl",
+      "source": "France 24",
+      "publishedAt": "2027-01-02T09:57:34.000Z",
+      "summary": "Les États-Unis et Israël ont lancé samedi une nouvelle série de bombardements d’envergure contre l’Iran. Téhéran a riposté en visant plusieurs pays de la région et promis de \"mettre à genoux\" ses ennemis. Récit d’Olivier Faissolle.",
+      "image": "https://s.france24.com/media/display/cc16832a-068e-11f2-9947-59ec80bf33d0/w:1024/p:16x9/FR-20270102-090223-090436-CS.jpg",
+      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/l-iran-riposte-apres-une-nouvelle-offensive-des-etats-unis-et-d-israel-44ed5306bb.html"
+    },
+    {
+      "title": "Iran : Donald Trump justifie la reprise des hostilités et défie les démocrates au Congrès",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20270102-iran-donald-trump-justifie-la-reprise-des-hostilit%C3%A9s-et-d%C3%A9fie-les-d%C3%A9mocrates-au-congr%C3%A8s",
+      "source": "France 24",
+      "publishedAt": "2027-01-02T09:56:24.000Z",
+      "summary": "Donald Trump s’efforce de présenter l’offensive contre l’Iran comme un \"acte de légitime défense\". Dans un réquisitoire contre le régime iranien, le président américain accuse Téhéran de préparer des attentats contre lui-même et des membres du Congrès, ainsi que de développer des armes chimiques et nucléaires. Des accu",
+      "image": "https://s.france24.com/media/display/995c1b06-068f-11f2-bffa-595a5dbdf734/w:1024/p:16x9/FR-20270102-083633-084008-CS.jpg",
+      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/iran-donald-trump-justifie-la-reprise-des-hostilites-et-defie-les-democr-fbe2a85c45.html"
+    },
+    {
+      "title": "L’Irak touché par l’escalade régionale après les frappes israélo-américaines sur l’Iran",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20270102-l-irak-touch%C3%A9-par-l-escalade-r%C3%A9gionale-apr%C3%A8s-les-frappes-isra%C3%A9lo-am%C3%A9ricaines-sur-l-iran",
+      "source": "France 24",
+      "publishedAt": "2027-01-02T09:51:23.000Z",
+      "summary": "Les États-Unis et Israël ont lancé samedi 2 janvier une nouvelle offensive contre l’Iran, qui a riposté en visant plusieurs pays de la région. En Irak, deux explosions ont été entendues aux abords de l’aéroport international d’Erbil, dans le Kurdistan irakien. Le point sur la situation sécuritaire et les perturbations ",
+      "image": "https://s.france24.com/media/display/42dbc67e-068e-11f2-a8a4-595a5dbdf734/w:1024/p:16x9/FR-20270102-084009-084356-CS.jpg",
+      "articleUrl": "https://xdsawyerlol.github.io/LEFILLIBRE/articles/l-irak-touche-par-l-escalade-regionale-apres-les-frappes-israelo-america-7b09c5e35c.html"
     }
   ]
 }
